@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Before/After Compare | Geek UI Lab</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="stage">
+      <div class="cmp" style="--p: 50%">
+        <div class="img day"></div>
+        <div class="img night"></div>
+        <span class="l">Day</span>
+        <span class="r">Night</span>
+        <input
+          type="range"
+          min="0"
+          max="100"
+          value="50"
+          aria-label="Compare day and night"
+        />
+      </div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

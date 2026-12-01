@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Popover Share Sheet | Geek UI Lab</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="stage">
+      <button class="trigger" popovertarget="share">Share post</button>
+      <div id="share" popover class="sheet">
+        <h4>Share to</h4>
+        <div class="row">
+          <a href="#" style="--c: #e1306c" aria-label="Instagram">IG</a>
+          <a href="#" style="--c: #111" aria-label="X">X</a>
+          <a href="#" style="--c: #25d366" aria-label="WhatsApp">WA</a>
+          <a href="#" style="--c: #0a66c2" aria-label="LinkedIn">in</a>
+        </div>
+        <button class="close" popovertarget="share" popovertargetaction="hide">
+          Close
+        </button>
+      </div>
+    </main>
+  </body>
+</html>

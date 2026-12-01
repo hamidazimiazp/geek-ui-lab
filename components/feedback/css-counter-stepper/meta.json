@@ -1,0 +1,31 @@
+{
+  "id": "css-counter-stepper",
+  "name": "CSS Counter Stepper",
+  "fa": "مراحل خرید با شمارنده‌های CSS",
+  "category": "feedback",
+  "summary": "Checkout stepper numbered by CSS counters.",
+  "techniques": [
+    "counter-reset",
+    "counter()",
+    "::before"
+  ],
+  "js": true,
+  "files": [
+    "index.html",
+    "style.css",
+    "script.js"
+  ],
+  "use_when": [
+    "Checkout, onboarding and multi-step forms"
+  ],
+  "customize": [
+    "Colors: #16a34a for done and current steps",
+    "Step labels: plain <li> text; numbers come from counter()"
+  ],
+  "a11y": [
+    "The current step carries aria-current=\"step\"",
+    "In a real flow steps are usually display-only; the click handler is for the demo"
+  ],
+  "support": "Widely available",
+  "added": "2026-12-01"
+}

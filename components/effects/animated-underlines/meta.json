@@ -1,0 +1,30 @@
+{
+  "id": "animated-underlines",
+  "name": "Animated Underlines",
+  "fa": "زیرخط متحرک لینک‌ها",
+  "category": "effects",
+  "summary": "Link underlines drawn with background-size gradients.",
+  "techniques": [
+    "background-size",
+    "linear-gradient",
+    "transition"
+  ],
+  "js": false,
+  "files": [
+    "index.html",
+    "style.css"
+  ],
+  "use_when": [
+    "Navigation links and inline text links",
+    "A highlighter effect for links inside paragraphs"
+  ],
+  "customize": [
+    "Line color and thickness: the gradient color and 3px in background-size",
+    "Highlighter: the .para a rules"
+  ],
+  "a11y": [
+    "The effect also runs on :focus-visible for keyboard users"
+  ],
+  "support": "Widely available",
+  "added": "2026-12-01"
+}

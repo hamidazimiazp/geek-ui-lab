@@ -1,0 +1,89 @@
+/* Demo stage: only centers the demo on the page */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+.stage {
+  height: 100vh;
+  height: 100dvh;
+  container-type: size;
+  overflow: hidden;
+  background: #fafafa;
+  display: grid;
+  place-items: center;
+  font-family: system-ui, sans-serif;
+}
+
+/* Component */
+
+.trigger {
+  font:
+    600 15px system-ui,
+    sans-serif;
+  padding: 12px 24px;
+  border: 0;
+  border-radius: 999px;
+  background: #111;
+  color: #fff;
+  cursor: pointer;
+}
+.sheet {
+  border: 0;
+  border-radius: 18px;
+  padding: 20px;
+  width: 280px;
+  box-shadow: 0 20px 60px #0004;
+  font-family: system-ui, sans-serif;
+  opacity: 0;
+  transform: translateY(16px) scale(0.96);
+  transition:
+    opacity 0.25s,
+    transform 0.25s,
+    display 0.25s allow-discrete,
+    overlay 0.25s allow-discrete;
+}
+.sheet:popover-open {
+  opacity: 1;
+  transform: none;
+}
+@starting-style {
+  .sheet:popover-open {
+    opacity: 0;
+    transform: translateY(16px) scale(0.96);
+  }
+}
+.sheet::backdrop {
+  background: #0003;
+}
+h4 {
+  margin: 0 0 12px;
+}
+.row {
+  display: flex;
+  gap: 10px;
+}
+.row a {
+  text-decoration: none;
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: var(--c);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+}
+.close {
+  margin-top: 14px;
+  width: 100%;
+  padding: 10px;
+  border: 0;
+  border-radius: 10px;
+  background: #eee;
+  cursor: pointer;
+  font: inherit;
+}

@@ -1,0 +1,1449 @@
+{
+  "schedule": {
+    "start": "2026-12-05",
+    "reelDays": [
+      0,
+      4
+    ],
+    "carouselDay": 2,
+    "carouselEvery": 2,
+    "note": "Week starts on Saturday. reelDays/carouselDay are offsets from the week start."
+  },
+  "categories": [
+    {
+      "id": "buttons",
+      "name": "Buttons",
+      "fa": "دکمه‌ها"
+    },
+    {
+      "id": "cards",
+      "name": "Cards",
+      "fa": "کارت‌ها"
+    },
+    {
+      "id": "forms",
+      "name": "Forms",
+      "fa": "فرم‌ها"
+    },
+    {
+      "id": "navigation",
+      "name": "Navigation",
+      "fa": "ناوبری"
+    },
+    {
+      "id": "overlays",
+      "name": "Overlays",
+      "fa": "پاپ‌آپ و مودال"
+    },
+    {
+      "id": "feedback",
+      "name": "Feedback",
+      "fa": "بازخورد و وضعیت"
+    },
+    {
+      "id": "data-display",
+      "name": "Data display",
+      "fa": "نمایش داده"
+    },
+    {
+      "id": "layout",
+      "name": "Layout",
+      "fa": "چیدمان"
+    },
+    {
+      "id": "effects",
+      "name": "Effects",
+      "fa": "افکت‌ها"
+    },
+    {
+      "id": "text",
+      "name": "Text",
+      "fa": "تایپوگرافی"
+    }
+  ],
+  "reels": [
+    {
+      "id": "container-query-card",
+      "category": "cards",
+      "name": "Container Query Card",
+      "fa": "کارتی که به جعبه‌ی خودش نگاه می‌کنه",
+      "summary": "A card that changes layout from the width of its container, not the screen.",
+      "techniques": [
+        "container-type",
+        "@container"
+      ],
+      "js": false,
+      "hook": "ریسپانسیو، بدون media query",
+      "show": "جعبه بزرگ و کوچیک میشه و چیدمان کارت عوض میشه.",
+      "quiz": {
+        "q": "@container به کدوم عنصر نگاه می‌کنه؟",
+        "a": "نزدیک‌ترین والدی که container-type داره"
+      },
+      "tip": "container-type: inline-size فقط عرض رو اندازه می‌گیره."
+    },
+    {
+      "id": "details-faq",
+      "category": "data-display",
+      "name": "Details FAQ",
+      "fa": "آکاردئون سوالات متداول فقط با HTML",
+      "summary": "Exclusive accordion with <details name>, zero JavaScript.",
+      "techniques": [
+        "<details name>",
+        "::marker",
+        "[open]"
+      ],
+      "js": false,
+      "hook": "یکی باز، بقیه بسته؛ صفر خط JS",
+      "show": "روی سوال‌ها کلیک کن؛ هر بار فقط یکی بازه.",
+      "quiz": {
+        "q": "ویژگی name روی details چی کار می‌کنه؟",
+        "a": "فقط یکی از گروه باز می‌مونه"
+      },
+      "tip": "با ::details-content میشه باز شدن رو انیمیت کرد."
+    },
+    {
+      "id": "spotlight-cards",
+      "category": "cards",
+      "name": "Spotlight Cards",
+      "fa": "کارت‌هایی با نور دنبال موس",
+      "summary": "Dark cards with a radial light that follows the pointer across the grid.",
+      "techniques": [
+        "radial-gradient",
+        "custom properties",
+        "pointermove"
+      ],
+      "js": true,
+      "hook": "نور دنبال موس میاد",
+      "show": "موس رو آروم روی کارت‌ها بچرخون.",
+      "quiz": {
+        "q": "مختصات موس چطور به CSS میرسه؟",
+        "a": "با متغیر CSS و setProperty"
+      },
+      "tip": "pointermove هم برای موس کار می‌کنه هم برای لمس."
+    },
+    {
+      "id": "floating-labels",
+      "category": "forms",
+      "name": "Floating Labels",
+      "fa": "لیبل شناور و اعتبارسنجی با CSS",
+      "summary": "Inputs whose labels float up, with CSS-only validation colors.",
+      "techniques": [
+        ":placeholder-shown",
+        ":valid / :invalid",
+        "sibling selector +"
+      ],
+      "js": true,
+      "hook": "فرم ورود حرفه‌ای، فقط CSS",
+      "show": "یه ایمیل غلط تایپ کن، بعد درستش کن تا بوردر سبز بشه.",
+      "quiz": {
+        "q": "چرا placeholder رو یه فاصله می‌ذاریم؟",
+        "a": "تا :placeholder-shown کار کنه"
+      },
+      "tip": ":user-invalid فقط بعد از تعامل کاربر قرمز میشه، نه از اول."
+    },
+    {
+      "id": "animated-underlines",
+      "category": "effects",
+      "name": "Animated Underlines",
+      "fa": "زیرخط متحرک لینک‌ها",
+      "summary": "Link underlines drawn with background-size gradients.",
+      "techniques": [
+        "background-size",
+        "linear-gradient",
+        "transition"
+      ],
+      "js": false,
+      "hook": "این زیرخط یه گرادیانه",
+      "show": "آروم روی لینک‌ها هاور کن، از چپ به راست.",
+      "quiz": {
+        "q": "زیرخط با کدوم پراپرتی انیمیت میشه؟",
+        "a": "background-size"
+      },
+      "tip": "transition رو روی حالت عادی بنویس تا موقع خروج هم نرم باشه."
+    },
+    {
+      "id": "popover-share-sheet",
+      "category": "overlays",
+      "name": "Popover Share Sheet",
+      "fa": "پنجره‌ی Share با Popover API",
+      "summary": "Share sheet built with the Popover API and an entry animation.",
+      "techniques": [
+        "popover",
+        "popovertarget",
+        "@starting-style"
+      ],
+      "js": false,
+      "hook": "پاپ‌آپ بدون یه خط JS",
+      "show": "روی Share کلیک کن، بعد بیرونش بزن تا بسته بشه.",
+      "quiz": {
+        "q": "popover با کلیک بیرونش بسته میشه؟",
+        "a": "بله، حالت auto خودش می‌بنده"
+      },
+      "tip": "انیمیشن باز شدن رو با @starting-style بنویس."
+    },
+    {
+      "id": "bento-grid",
+      "category": "layout",
+      "name": "Bento Grid",
+      "fa": "چیدمان Bento با grid-template-areas",
+      "summary": "Dashboard bento layout from grid-template-areas, remapped in small containers.",
+      "techniques": [
+        "grid-template-areas",
+        "@container",
+        "minmax()"
+      ],
+      "js": false,
+      "hook": "داشبورد بنتو با چند خط CSS",
+      "show": "جعبه کوچیک میشه و نقشه‌ی گرید عوض میشه.",
+      "quiz": {
+        "q": "توی grid-template-areas خونه‌ی خالی رو با چی می‌نویسیم؟",
+        "a": "با نقطه (.)"
+      },
+      "tip": "توی موبایل فقط نقشه رو عوض کن، نه کل CSS رو."
+    },
+    {
+      "id": "stacked-toasts",
+      "category": "feedback",
+      "name": "Stacked Toasts",
+      "fa": "اعلان‌های روی هم که باز میشن",
+      "summary": "Toast stack that fans out on hover, driven by one --i variable.",
+      "techniques": [
+        "custom properties",
+        "calc()",
+        "transition"
+      ],
+      "js": false,
+      "hook": "سه اعلان، یه متغیر CSS",
+      "show": "روی دسته‌ی اعلان‌ها هاور کن تا باز بشن.",
+      "quiz": {
+        "q": "calc(var(--i) * 10px) برای --i: 2 چند میشه؟",
+        "a": "20px"
+      },
+      "tip": "یه متغیر --i روی هر آیتم کل چیدمان رو کنترل می‌کنه."
+    },
+    {
+      "id": "before-after-compare",
+      "category": "data-display",
+      "name": "Before/After Compare",
+      "fa": "مقایسه‌ی قبل و بعد",
+      "summary": "Image compare slider powered by clip-path and a range input.",
+      "techniques": [
+        "clip-path: inset()",
+        "input[type=range]",
+        "custom properties"
+      ],
+      "js": true,
+      "hook": "قبل یا بعد؟ بکش ببین",
+      "show": "دستگیره رو چپ و راست بکش.",
+      "quiz": {
+        "q": "clip-path: inset() چی رو می‌بُره؟",
+        "a": "از چهار طرف عنصر"
+      },
+      "tip": "input range شفاف، کیبورد و لمس رو مجانی بهت میده."
+    },
+    {
+      "id": "rotating-gradient-border",
+      "category": "cards",
+      "name": "Rotating Gradient Border",
+      "fa": "بوردر گرادیانی چرخان",
+      "summary": "A card with an animated conic-gradient border.",
+      "techniques": [
+        "conic-gradient",
+        "@keyframes",
+        "inset"
+      ],
+      "js": false,
+      "hook": "بوردر نمی‌چرخه؛ پشتش می‌چرخه",
+      "show": "چند ثانیه نگاه کن، بعد هاور تا سریع‌تر بچرخه.",
+      "quiz": {
+        "q": "conic-gradient با linear-gradient چه فرقی داره؟",
+        "a": "رنگ‌ها دور یه نقطه می‌چرخن"
+      },
+      "tip": "با @property می‌تونی زاویه‌ی گرادیان رو هم انیمیت کنی."
+    },
+    {
+      "id": "logo-marquee",
+      "category": "effects",
+      "name": "Logo Marquee",
+      "fa": "نوار لوگوی بی‌پایان",
+      "summary": "Infinite logo strip with faded edges and pause on hover.",
+      "techniques": [
+        "@keyframes",
+        "mask-image",
+        "animation-play-state"
+      ],
+      "js": false,
+      "hook": "این نوار هیچ‌وقت تموم نمیشه",
+      "show": "چند ثانیه حرکت، بعد هاور تا وایسه.",
+      "quiz": {
+        "q": "چرا لیست مارکی دو بار تکرار شده؟",
+        "a": "تا حلقه بدون پرش دوباره شروع بشه"
+      },
+      "tip": "mask-image با گرادیان لبه‌ها رو محو می‌کنه."
+    },
+    {
+      "id": "css-counter-stepper",
+      "category": "feedback",
+      "name": "CSS Counter Stepper",
+      "fa": "مراحل خرید با شمارنده‌های CSS",
+      "summary": "Checkout stepper numbered by CSS counters.",
+      "techniques": [
+        "counter-reset",
+        "counter()",
+        "::before"
+      ],
+      "js": true,
+      "hook": "این شماره‌ها رو CSS می‌شمره",
+      "show": "روی مرحله‌ها یکی یکی کلیک کن تا تیک بخورن.",
+      "quiz": {
+        "q": "counter-increment کجا نوشته میشه؟",
+        "a": "روی هر آیتمی که باید شمرده بشه"
+      },
+      "tip": "counter() فقط داخل content کار می‌کنه."
+    },
+    {
+      "id": "magnetic-button",
+      "category": "buttons",
+      "name": "Magnetic Button",
+      "fa": "دکمه‌ی مغناطیسی",
+      "summary": "A button that leans toward the cursor and snaps back.",
+      "techniques": [
+        "pointermove",
+        "translate",
+        "custom properties"
+      ],
+      "js": true,
+      "hook": "این دکمه دنبال موس میاد",
+      "show": "موس رو نزدیک دکمه ببر و دورش بچرخون.",
+      "quiz": {
+        "q": "پراپرتی translate جدا از transform کار می‌کنه؟",
+        "a": "بله، translate یه پراپرتی مستقله"
+      },
+      "tip": "برای حرکت نرم، transition رو روی translate بذار، نه کل transform."
+    },
+    {
+      "id": "flip-card",
+      "category": "cards",
+      "name": "Flip Card",
+      "fa": "کارت دورو",
+      "summary": "A 3D card that flips to show its back on hover or focus.",
+      "techniques": [
+        "perspective",
+        "backface-visibility",
+        "rotateY"
+      ],
+      "js": false,
+      "hook": "پشت این کارت چیه؟",
+      "show": "روی کارت هاور کن تا برگرده.",
+      "quiz": {
+        "q": "backface-visibility: hidden چی کار می‌کنه؟",
+        "a": "پشت عنصرِ چرخیده رو مخفی می‌کنه"
+      },
+      "tip": "perspective رو روی والد بذار، نه روی خود کارت."
+    },
+    {
+      "id": "otp-input",
+      "category": "forms",
+      "name": "OTP Input",
+      "fa": "ورودی کد تایید ۶ رقمی",
+      "summary": "Six-digit code input with auto-advance, backspace and paste support.",
+      "techniques": [
+        "inputmode",
+        "autocomplete=one-time-code",
+        "paste event"
+      ],
+      "js": true,
+      "hook": "کد رو بچسبون، خودش پخش میشه",
+      "show": "کد رو تایپ کن، بعد یه کد کامل پیست کن.",
+      "quiz": {
+        "q": "autocomplete مناسب برای کد پیامکی چیه؟",
+        "a": "one-time-code"
+      },
+      "tip": "inputmode=\"numeric\" کیبورد عددی موبایل رو باز می‌کنه."
+    },
+    {
+      "id": "bottom-nav",
+      "category": "navigation",
+      "name": "Bottom Navigation",
+      "fa": "نوار پایین موبایل با نشانگر متحرک",
+      "summary": "App-style bottom tab bar with a moving indicator.",
+      "techniques": [
+        ":has()",
+        "radio inputs",
+        "env(safe-area-inset-bottom)"
+      ],
+      "js": false,
+      "hook": "نوار پایین مثل اپ‌ها",
+      "show": "بین تب‌ها کلیک کن.",
+      "quiz": {
+        "q": "env(safe-area-inset-bottom) برای چیه؟",
+        "a": "فاصله از نوار پایین گوشی‌های بدون دکمه"
+      },
+      "tip": "هر آیکون رو حداقل ۴۴ پیکسل بذار تا راحت لمس بشه."
+    },
+    {
+      "id": "dialog-modal",
+      "category": "overlays",
+      "name": "Dialog Modal",
+      "fa": "مودال با تگ dialog",
+      "summary": "Accessible modal using <dialog>, showModal() and ::backdrop.",
+      "techniques": [
+        "<dialog>",
+        "showModal()",
+        "::backdrop"
+      ],
+      "js": true,
+      "hook": "مودال واقعی با یه تگ HTML",
+      "show": "دکمه رو بزن، بعد Esc تا بسته بشه.",
+      "quiz": {
+        "q": "::backdrop چیه؟",
+        "a": "لایه‌ی پشت مودال"
+      },
+      "tip": "showModal() فوکوس رو داخل مودال نگه می‌داره."
+    },
+    {
+      "id": "skeleton-loader",
+      "category": "feedback",
+      "name": "Skeleton Loader",
+      "fa": "اسکلتون لودینگ با درخشش",
+      "summary": "Shimmering skeleton that respects reduced motion.",
+      "techniques": [
+        "linear-gradient",
+        "background-position",
+        "prefers-reduced-motion"
+      ],
+      "js": false,
+      "hook": "قبل از لود، اسکلت",
+      "show": "اسکلتون می‌درخشه، بعد محتوا میاد.",
+      "quiz": {
+        "q": "prefers-reduced-motion برای کیه؟",
+        "a": "کسایی که حرکت اذیتشون می‌کنه"
+      },
+      "tip": "شکل اسکلتون رو دقیقاً مثل محتوای واقعی بساز."
+    },
+    {
+      "id": "responsive-table",
+      "category": "data-display",
+      "name": "Responsive Table",
+      "fa": "جدولی که توی موبایل کارت میشه",
+      "summary": "Table that turns into stacked cards in narrow containers.",
+      "techniques": [
+        "@container",
+        "data-label",
+        "attr()"
+      ],
+      "js": false,
+      "hook": "جدول توی موبایل؟ کارت!",
+      "show": "عرض جعبه کم میشه و جدول کارت میشه.",
+      "quiz": {
+        "q": "content: attr(data-label) چی رو نشون میده؟",
+        "a": "مقدار همون اتریبیوت رو"
+      },
+      "tip": "توی حالت کارت هم role‌های جدول رو نگه دار."
+    },
+    {
+      "id": "masonry-columns",
+      "category": "layout",
+      "name": "Masonry Columns",
+      "fa": "چیدمان آجری با columns",
+      "summary": "Pinterest-style masonry with CSS multi-column.",
+      "techniques": [
+        "columns",
+        "break-inside: avoid"
+      ],
+      "js": false,
+      "hook": "چیدمان پینترستی با یه خط",
+      "show": "عرض عوض میشه و ستون‌ها کم و زیاد میشن.",
+      "quiz": {
+        "q": "break-inside: avoid برای چیه؟",
+        "a": "تا کارت وسط دو ستون نشکنه"
+      },
+      "tip": "ترتیب توی columns از بالا به پایینه، نه چپ به راست."
+    },
+    {
+      "id": "scroll-reveal",
+      "category": "effects",
+      "name": "Scroll Reveal",
+      "fa": "ظاهر شدن با اسکرول بدون JS",
+      "summary": "Elements fade and rise into view with view() timelines.",
+      "techniques": [
+        "animation-timeline: view()",
+        "animation-range: entry"
+      ],
+      "js": false,
+      "hook": "ظاهر شدن با اسکرول، صفر JS",
+      "show": "اسکرول کن، کارت‌ها یکی یکی میان.",
+      "quiz": {
+        "q": "view() با scroll() چه فرقی داره؟",
+        "a": "view() به دیده شدن خود عنصر نگاه می‌کنه"
+      },
+      "tip": "animation-fill-mode: both یادت نره."
+    },
+    {
+      "id": "balanced-headings",
+      "category": "text",
+      "name": "Balanced Headings",
+      "fa": "تیترهای متعادل با text-wrap",
+      "summary": "Before/after of text-wrap: balance and pretty.",
+      "techniques": [
+        "text-wrap: balance",
+        "text-wrap: pretty"
+      ],
+      "js": false,
+      "hook": "یه کلمه تنها ته تیتر؟ دیگه نه",
+      "show": "قبل و بعد text-wrap: balance کنار هم.",
+      "quiz": {
+        "q": "text-wrap: pretty برای چیه؟",
+        "a": "جلوگیری از کلمه‌ی تنها ته پاراگراف"
+      },
+      "tip": "balance رو فقط روی تیترها بذار؛ برای متن بلند pretty."
+    },
+    {
+      "id": "rolling-text-button",
+      "category": "buttons",
+      "name": "Rolling Text Button",
+      "fa": "دکمه‌ای که متنش قل می‌خوره",
+      "summary": "Hover rolls the label up and a copy slides in from below.",
+      "techniques": [
+        "overflow: clip",
+        "translate",
+        "transition-delay"
+      ],
+      "js": false,
+      "hook": "هاور کن، متن قل می‌خوره",
+      "show": "آروم روی دکمه‌ها هاور کن.",
+      "quiz": {
+        "q": "فرق overflow: clip با hidden چیه؟",
+        "a": "clip اسکرول‌کانتینر نمی‌سازه"
+      },
+      "tip": "با کمی transition-delay برای هر حرف، حرکت موجی میشه."
+    },
+    {
+      "id": "stacking-cards",
+      "category": "cards",
+      "name": "Stacking Cards",
+      "fa": "کارت‌هایی که با اسکرول روی هم میشینن",
+      "summary": "Cards that stick and stack on top of each other while scrolling.",
+      "techniques": [
+        "position: sticky",
+        "calc()",
+        "scale"
+      ],
+      "js": false,
+      "hook": "اسکرول کن، کارت‌ها روی هم جمع میشن",
+      "show": "آروم اسکرول کن.",
+      "quiz": {
+        "q": "sticky نسبت به چی می‌چسبه؟",
+        "a": "نزدیک‌ترین والد اسکرول‌شونده"
+      },
+      "tip": "اگه sticky کار نکرد، overflow والدها رو چک کن."
+    },
+    {
+      "id": "password-strength",
+      "category": "forms",
+      "name": "Password Strength Meter",
+      "fa": "نوار قدرت رمز عبور",
+      "summary": "A meter that scores the password as you type.",
+      "techniques": [
+        "input event",
+        "data-level",
+        "transition"
+      ],
+      "js": true,
+      "hook": "رمزت چقدر قویه؟",
+      "show": "یه رمز ضعیف بنویس و قوی‌ترش کن.",
+      "quiz": {
+        "q": "طول رمز مهم‌تره یا کاراکتر خاص؟",
+        "a": "طول"
+      },
+      "tip": "سطح رو با data-level بده و رنگ‌ها رو فقط با CSS بساز."
+    },
+    {
+      "id": "breadcrumb",
+      "category": "navigation",
+      "name": "Collapsing Breadcrumb",
+      "fa": "مسیر صفحه که خودش جمع میشه",
+      "summary": "Breadcrumb that collapses middle steps when its container is narrow.",
+      "techniques": [
+        "@container",
+        "aria-current",
+        "::before"
+      ],
+      "js": false,
+      "hook": "مسیر بلند؟ خودش جمع میشه",
+      "show": "عرض جعبه کم و زیاد میشه.",
+      "quiz": {
+        "q": "aria-current=\"page\" کجا میره؟",
+        "a": "روی آخرین آیتم، یعنی صفحه‌ی فعلی"
+      },
+      "tip": "جداکننده‌ها رو با ::before بساز تا صفحه‌خوان نخونتشون."
+    },
+    {
+      "id": "anchor-tooltip",
+      "category": "overlays",
+      "name": "Anchor Tooltip",
+      "fa": "تولتیپ با Anchor Positioning",
+      "summary": "Tooltips positioned with CSS anchor positioning and fallbacks.",
+      "techniques": [
+        "anchor-name",
+        "position-anchor",
+        "position-try"
+      ],
+      "js": false,
+      "hook": "تولتیپی که خودش جاشو پیدا می‌کنه",
+      "show": "روی آیکون‌ها هاور کن، حتی نزدیک لبه.",
+      "quiz": {
+        "q": "position-try برای چیه؟",
+        "a": "جای جایگزین وقتی جا کمه"
+      },
+      "tip": "Anchor Positioning جدیده؛ با @supports حالت جایگزین بذار."
+    },
+    {
+      "id": "badge-bump",
+      "category": "feedback",
+      "name": "Badge Bump",
+      "fa": "بج اعلان که می‌پره",
+      "summary": "Notification badge that bumps when its count changes.",
+      "techniques": [
+        "@keyframes",
+        "animation restart",
+        "aria-live"
+      ],
+      "js": true,
+      "hook": "یه پیام جدید داری",
+      "show": "روی دکمه کلیک کن تا عدد بالا بره.",
+      "quiz": {
+        "q": "aria-live=\"polite\" چی کار می‌کنه؟",
+        "a": "تغییر رو بدون قطع کردن به صفحه‌خوان میگه"
+      },
+      "tip": "برای اجرای دوباره‌ی انیمیشن، کلاس رو بردار و دوباره بذار."
+    },
+    {
+      "id": "avatar-stack",
+      "category": "data-display",
+      "name": "Avatar Stack",
+      "fa": "آواتارهای روی هم",
+      "summary": "Overlapping avatars that spread out on hover.",
+      "techniques": [
+        "negative margin",
+        "outline",
+        ":hover"
+      ],
+      "js": false,
+      "hook": "+۱۲ نفر دیگه",
+      "show": "روی آواتارها هاور کن تا باز بشن.",
+      "quiz": {
+        "q": "margin منفی توی flex مجازه؟",
+        "a": "بله"
+      },
+      "tip": "با outline هم‌رنگ پس‌زمینه، بین آواتارها فاصله بنداز."
+    },
+    {
+      "id": "auto-fit-grid",
+      "category": "layout",
+      "name": "Auto-fit Grid",
+      "fa": "گرید ریسپانسیو بدون media query",
+      "summary": "Responsive card grid from one repeat(auto-fit, minmax()) line.",
+      "techniques": [
+        "repeat(auto-fit)",
+        "minmax()",
+        "min()"
+      ],
+      "js": false,
+      "hook": "یک خط CSS، همه‌ی سایزها",
+      "show": "جعبه بزرگ و کوچیک میشه.",
+      "quiz": {
+        "q": "فرق auto-fit و auto-fill چیه؟",
+        "a": "auto-fit ستون‌های خالی رو جمع می‌کنه"
+      },
+      "tip": "minmax(min(200px, 100%), 1fr) جلوی سرریز موبایل رو می‌گیره."
+    },
+    {
+      "id": "view-transition-gallery",
+      "category": "effects",
+      "name": "View Transition Gallery",
+      "fa": "گالری با View Transitions",
+      "summary": "Thumbnails that fly into a large view with the View Transitions API.",
+      "techniques": [
+        "startViewTransition()",
+        "view-transition-name"
+      ],
+      "js": true,
+      "hook": "عکس از جاش پرواز می‌کنه",
+      "show": "روی یه عکس کلیک کن تا بزرگ بشه.",
+      "quiz": {
+        "q": "view-transition-name باید چه ویژگی‌ای داشته باشه؟",
+        "a": "توی صفحه یکتا باشه"
+      },
+      "tip": "اگه startViewTransition نبود، فقط DOM رو آپدیت کن."
+    },
+    {
+      "id": "drop-cap",
+      "category": "text",
+      "name": "Drop Cap",
+      "fa": "حرف اول بزرگ مجله‌ای",
+      "summary": "Magazine drop cap with initial-letter.",
+      "techniques": [
+        "initial-letter",
+        "::first-letter"
+      ],
+      "js": false,
+      "hook": "حرف اول مثل مجله‌ها",
+      "show": "پاراگراف با حرف اول بزرگ ظاهر میشه.",
+      "quiz": {
+        "q": "initial-letter: 3 یعنی چی؟",
+        "a": "حرف اول هم‌قد سه خط"
+      },
+      "tip": "::first-letter برای متن فارسی رفتار متفاوتی داره؛ حتماً تست کن."
+    },
+    {
+      "id": "hold-to-confirm",
+      "category": "buttons",
+      "name": "Hold to Confirm",
+      "fa": "دکمه‌ی نگه دار تا حذف بشه",
+      "summary": "A destructive button that fills while held and fires only when full.",
+      "techniques": [
+        ":active",
+        "transform-origin",
+        "transitionend"
+      ],
+      "js": true,
+      "hook": "برای حذف، نگهش دار",
+      "show": "دکمه رو نگه دار تا پر بشه؛ وسطش ول کن تا برگرده.",
+      "quiz": {
+        "q": "کدوم رویداد میگه transition تموم شد؟",
+        "a": "transitionend"
+      },
+      "tip": "transform-origin تعیین می‌کنه پر شدن از کدوم طرف شروع بشه."
+    },
+    {
+      "id": "product-swatch-card",
+      "category": "cards",
+      "name": "Product Swatch Card",
+      "fa": "کارت محصول با انتخاب رنگ",
+      "summary": "Product card that recolors itself from the chosen swatch.",
+      "techniques": [
+        ":has()",
+        "radio inputs",
+        "custom properties"
+      ],
+      "js": false,
+      "hook": "رنگ رو عوض کن، کل کارت عوض میشه",
+      "show": "روی دایره‌های رنگی کلیک کن.",
+      "quiz": {
+        "q": "با :has() میشه رنگ والد رو از روی radio تیک‌خورده عوض کرد؟",
+        "a": "بله، مثلاً ‎.card:has(#red:checked)"
+      },
+      "tip": "رنگ هر گزینه رو توی متغیر --c روی خودش نگه دار."
+    },
+    {
+      "id": "search-clear",
+      "category": "forms",
+      "name": "Search with Clear",
+      "fa": "سرچ با دکمه‌ی پاک کردن",
+      "summary": "Search field whose clear button only appears when there is text.",
+      "techniques": [
+        ":placeholder-shown",
+        "type=reset",
+        ":focus-within"
+      ],
+      "js": false,
+      "hook": "ضربدر فقط وقتی لازمه میاد",
+      "show": "تایپ کن، ضربدر ظاهر میشه، بزنش تا پاک بشه.",
+      "quiz": {
+        "q": "دکمه‌ی type=reset چی کار می‌کنه؟",
+        "a": "فرم رو به حالت اول برمی‌گردونه"
+      },
+      "tip": "با :placeholder-shown می‌فهمی ورودی خالیه یا نه."
+    },
+    {
+      "id": "scroll-progress",
+      "category": "navigation",
+      "name": "Scroll Progress Bar",
+      "fa": "نوار پیشرفت اسکرول بدون JS",
+      "summary": "Reading progress bar driven by scroll-timeline.",
+      "techniques": [
+        "animation-timeline: scroll()",
+        "scaleX",
+        "transform-origin"
+      ],
+      "js": false,
+      "hook": "این نوار با اسکرول پر میشه",
+      "show": "صفحه رو اسکرول کن.",
+      "quiz": {
+        "q": "animation-timeline: scroll() زمان انیمیشن رو از کجا می‌گیره؟",
+        "a": "از مقدار اسکرول"
+      },
+      "tip": "برای مرورگرهای قدیمی با @supports یه حالت ساده بذار."
+    },
+    {
+      "id": "side-drawer",
+      "category": "overlays",
+      "name": "Side Drawer",
+      "fa": "منوی کشویی کنار صفحه",
+      "summary": "Off-canvas drawer built on popover, with slide animation.",
+      "techniques": [
+        "popover",
+        "translate",
+        "@starting-style"
+      ],
+      "js": false,
+      "hook": "منوی کشویی، صفر خط JS",
+      "show": "دکمه‌ی منو رو بزن، بعد بیرون کلیک کن.",
+      "quiz": {
+        "q": "overscroll-behavior: contain چی کار می‌کنه؟",
+        "a": "اسکرول به صفحه‌ی پشتی نمی‌رسه"
+      },
+      "tip": "Esc رو خود popover بهت میده؛ لازم نیست بنویسیش."
+    },
+    {
+      "id": "dismiss-banner",
+      "category": "feedback",
+      "name": "Dismissible Banner",
+      "fa": "بنری که نرم جمع میشه",
+      "summary": "Announcement banner that collapses smoothly to height 0.",
+      "techniques": [
+        "interpolate-size",
+        "height: auto",
+        "transition-behavior"
+      ],
+      "js": true,
+      "hook": "بالاخره height: auto انیمیت میشه",
+      "show": "روی ضربدر بزن تا بنر جمع بشه.",
+      "quiz": {
+        "q": "interpolate-size: allow-keywords چی رو ممکن می‌کنه؟",
+        "a": "انیمیشن به height: auto"
+      },
+      "tip": "interpolate-size رو روی :root بذار تا همه‌جا کار کنه."
+    },
+    {
+      "id": "count-up-stats",
+      "category": "data-display",
+      "name": "Count-up Stats",
+      "fa": "عددهایی که خودشون می‌شمرن",
+      "summary": "Stats that count up using @property and CSS counters.",
+      "techniques": [
+        "@property",
+        "counter()",
+        "<integer>"
+      ],
+      "js": false,
+      "hook": "این عدد رو CSS می‌شمره",
+      "show": "عددها از صفر تا آخر شمرده میشن.",
+      "quiz": {
+        "q": "چرا برای انیمیت عدد @property لازمه؟",
+        "a": "تا مرورگر بدونه متغیر یه عدده"
+      },
+      "tip": "syntax: '<integer>' عدد رو بدون اعشار نگه می‌داره."
+    },
+    {
+      "id": "sticky-sidebar",
+      "category": "layout",
+      "name": "Sticky Sidebar",
+      "fa": "سایدبار چسبان",
+      "summary": "Grid layout with a sidebar that sticks while content scrolls.",
+      "techniques": [
+        "position: sticky",
+        "align-self: start",
+        "grid"
+      ],
+      "js": false,
+      "hook": "سایدبار همراهت میاد",
+      "show": "صفحه رو اسکرول کن.",
+      "quiz": {
+        "q": "چرا توی grid برای sticky باید align-self: start بدیم؟",
+        "a": "وگرنه سایدبار هم‌قد ستون کشیده میشه"
+      },
+      "tip": "top رو با یه متغیر بده تا زیر هدر نره."
+    },
+    {
+      "id": "grain-gradient",
+      "category": "effects",
+      "name": "Grain Gradient",
+      "fa": "گرادیان دانه‌دار",
+      "summary": "Mesh-style gradient background with an SVG noise layer.",
+      "techniques": [
+        "radial-gradient",
+        "feTurbulence",
+        "mix-blend-mode"
+      ],
+      "js": false,
+      "hook": "گرادیان مات و دانه‌دار",
+      "show": "پس‌زمینه آروم رنگ عوض می‌کنه.",
+      "quiz": {
+        "q": "feTurbulence چی می‌سازه؟",
+        "a": "نویز، یعنی بافت تصادفی"
+      },
+      "tip": "نویز رو data URI بذار تا درخواست اضافه نداشته باشی."
+    },
+    {
+      "id": "read-more-clamp",
+      "category": "text",
+      "name": "Read More Clamp",
+      "fa": "ادامه‌ی مطلب با line-clamp",
+      "summary": "Three-line clamp with a CSS-only read more toggle.",
+      "techniques": [
+        "line-clamp",
+        ":has(:checked)",
+        "interpolate-size"
+      ],
+      "js": false,
+      "hook": "سه خط، بعد ادامه‌ی مطلب",
+      "show": "روی ادامه‌ی مطلب کلیک کن.",
+      "quiz": {
+        "q": "-webkit-line-clamp بدون display: -webkit-box کار می‌کنه؟",
+        "a": "نه"
+      },
+      "tip": "برای باز شدن نرم، interpolate-size رو امتحان کن."
+    },
+    {
+      "id": "copy-button",
+      "category": "buttons",
+      "name": "Copy Button",
+      "fa": "دکمه‌ی کپی با تیک",
+      "summary": "Copies text to the clipboard and morphs the icon into a check.",
+      "techniques": [
+        "navigator.clipboard",
+        "data-state",
+        "stroke-dashoffset"
+      ],
+      "js": true,
+      "hook": "کپی شد ✓",
+      "show": "روی دکمه‌ی کپی کلیک کن و تیک رو ببین.",
+      "quiz": {
+        "q": "navigator.clipboard روی http ساده کار می‌کنه؟",
+        "a": "نه، فقط روی https یا localhost"
+      },
+      "tip": "حالت دکمه رو با data-state نگه دار و توی CSS استایلش کن."
+    },
+    {
+      "id": "file-drop-zone",
+      "category": "forms",
+      "name": "File Drop Zone",
+      "fa": "باکس آپلود با کشیدن و رها کردن",
+      "summary": "Drag-and-drop upload area that lists the dropped files.",
+      "techniques": [
+        "dragover",
+        "DataTransfer",
+        ":focus-within"
+      ],
+      "js": true,
+      "hook": "فایل رو بنداز اینجا",
+      "show": "یه فایل بکش روی باکس.",
+      "quiz": {
+        "q": "برای اینکه drop کار کنه، کدوم رویداد باید preventDefault بشه؟",
+        "a": "dragover"
+      },
+      "tip": "input فایل رو حذف نکن؛ روی کل باکس پهنش کن تا کیبورد هم کار کنه."
+    },
+    {
+      "id": "shrinking-header",
+      "category": "navigation",
+      "name": "Shrinking Header",
+      "fa": "هدری که با اسکرول کوچیک میشه",
+      "summary": "Sticky header that shrinks as you scroll, no JavaScript.",
+      "techniques": [
+        "animation-timeline: scroll()",
+        "animation-range",
+        "position: sticky"
+      ],
+      "js": false,
+      "hook": "اسکرول کن، هدر جمع میشه",
+      "show": "آروم اسکرول کن.",
+      "quiz": {
+        "q": "animation-range چی رو تعیین می‌کنه؟",
+        "a": "از کجا تا کجای اسکرول انیمیشن اجرا بشه"
+      },
+      "tip": "padding رو انیمیت کن، نه height، تا محتوا نپره."
+    },
+    {
+      "id": "command-palette",
+      "category": "overlays",
+      "name": "Command Palette",
+      "fa": "پالت فرمان مثل ⌘K",
+      "summary": "Keyboard-first command palette with live filtering.",
+      "techniques": [
+        "<dialog>",
+        "keydown",
+        "aria-activedescendant"
+      ],
+      "js": true,
+      "hook": "⌘K بزن",
+      "show": "⌘K بزن، تایپ کن، با فلش انتخاب کن.",
+      "quiz": {
+        "q": "aria-activedescendant برای چیه؟",
+        "a": "نشون دادن گزینه‌ی فعال بدون جابه‌جا کردن فوکوس"
+      },
+      "tip": "میانبر رو برای Ctrl+K هم بنویس تا ویندوزی‌ها هم داشته باشن."
+    },
+    {
+      "id": "success-check",
+      "category": "feedback",
+      "name": "Success Check",
+      "fa": "تیک موفقیت SVG",
+      "summary": "Animated SVG checkmark for success states.",
+      "techniques": [
+        "stroke-dasharray",
+        "stroke-dashoffset",
+        "pathLength"
+      ],
+      "js": false,
+      "hook": "پرداخت موفق ✓",
+      "show": "تیک کشیده میشه.",
+      "quiz": {
+        "q": "stroke-dashoffset چطور خط رو می‌کشه؟",
+        "a": "خط‌چین رو جابه‌جا می‌کنه تا کم‌کم دیده بشه"
+      },
+      "tip": "pathLength=\"1\" حساب طول خط رو راحت می‌کنه."
+    },
+    {
+      "id": "fluid-type",
+      "category": "layout",
+      "name": "Fluid Type Scale",
+      "fa": "تایپوگرافی سیال با clamp",
+      "summary": "Headings that scale smoothly with clamp() and container units.",
+      "techniques": [
+        "clamp()",
+        "cqi",
+        "rem"
+      ],
+      "js": false,
+      "hook": "سایز فونت بدون breakpoint",
+      "show": "عرض عوض میشه و تیتر نرم بزرگ و کوچیک میشه.",
+      "quiz": {
+        "q": "clamp(1rem, 4vw, 3rem) سه عددش چیه؟",
+        "a": "کمینه، ایده‌آل، بیشینه"
+      },
+      "tip": "وسط clamp رو با rem جمع کن تا زوم مرورگر هم کار کنه."
+    },
+    {
+      "id": "morphing-blob",
+      "category": "effects",
+      "name": "Morphing Blob",
+      "fa": "حباب شکل‌عوض‌کن",
+      "summary": "Organic blob animated with eight-value border-radius.",
+      "techniques": [
+        "border-radius",
+        "@keyframes",
+        "filter: blur()"
+      ],
+      "js": false,
+      "hook": "این شکل فقط یه border-radius ـه",
+      "show": "حباب مدام شکل عوض می‌کنه.",
+      "quiz": {
+        "q": "border-radius چند مقدار می‌تونه بگیره؟",
+        "a": "هشت تا، با /"
+      },
+      "tip": "با ابزار Fancy Border Radius شکل دلخواهت رو پیدا کن."
+    },
+    {
+      "id": "segmented-control",
+      "category": "buttons",
+      "name": "Segmented Control",
+      "fa": "سوییچ چندگزینه‌ای بدون JS",
+      "summary": "Radio-based segmented control with a sliding indicator driven by :has().",
+      "techniques": [
+        ":has()",
+        "radio inputs",
+        "calc()"
+      ],
+      "js": false,
+      "hook": "این سوییچ یه خط JS نداره",
+      "show": "بین روزانه، هفتگی و ماهانه کلیک کن.",
+      "quiz": {
+        "q": ":has() چه کاری می‌کنه؟",
+        "a": "والد رو بر اساس فرزندش انتخاب می‌کنه"
+      },
+      "tip": "گزینه‌ها رو با radio بساز تا کیبورد و فلش‌ها خودشون کار کنن."
+    },
+    {
+      "id": "auto-grow-textarea",
+      "category": "forms",
+      "name": "Auto-grow Textarea",
+      "fa": "تکست‌اریایی که خودش بزرگ میشه",
+      "summary": "A textarea that grows with its content using one CSS line.",
+      "techniques": [
+        "field-sizing: content",
+        "max-height"
+      ],
+      "js": false,
+      "hook": "یه خط CSS، بدون JS",
+      "show": "توی کادر چند خط بنویس.",
+      "quiz": {
+        "q": "field-sizing: content چی کار می‌کنه؟",
+        "a": "اندازه‌ی فیلد رو با محتوا تنظیم می‌کنه"
+      },
+      "tip": "max-height بذار تا بی‌نهایت بزرگ نشه."
+    },
+    {
+      "id": "scroll-spy-toc",
+      "category": "navigation",
+      "name": "Scroll-spy Table of Contents",
+      "fa": "فهرست مطالبی که بخش فعلی رو نشون میده",
+      "summary": "Sticky table of contents that highlights the section in view.",
+      "techniques": [
+        "IntersectionObserver",
+        "aria-current",
+        "position: sticky"
+      ],
+      "js": true,
+      "hook": "همیشه می‌دونی کجای مقاله‌ای",
+      "show": "مقاله رو اسکرول کن و فهرست رو ببین.",
+      "quiz": {
+        "q": "IntersectionObserver چی رو گزارش میده؟",
+        "a": "دیده شدن یا نشدن یه عنصر"
+      },
+      "tip": "rootMargin منفی نقطه‌ی فعال شدن رو جابه‌جا می‌کنه."
+    },
+    {
+      "id": "loading-button",
+      "category": "buttons",
+      "name": "Loading Button",
+      "fa": "دکمه‌ای که لود میشه و تیک می‌خوره",
+      "summary": "Submit button with idle, loading and done states.",
+      "techniques": [
+        "aria-busy",
+        "@keyframes",
+        "conic-gradient"
+      ],
+      "js": true,
+      "hook": "کلیک، صبر، تمام",
+      "show": "روی ارسال کلیک کن: لودینگ، بعد تیک سبز.",
+      "quiz": {
+        "q": "aria-busy به کی کمک می‌کنه؟",
+        "a": "به صفحه‌خوان‌ها"
+      },
+      "tip": "عرض دکمه رو ثابت نگه دار تا موقع لود نپره."
+    },
+    {
+      "id": "filter-chips",
+      "category": "forms",
+      "name": "Filter Chips",
+      "fa": "چیپ‌های فیلتر بدون JS",
+      "summary": "Checkbox chips that filter a list with :has().",
+      "techniques": [
+        ":has()",
+        "checkbox",
+        "label"
+      ],
+      "js": false,
+      "hook": "فیلتر بدون جاوااسکریپت",
+      "show": "روی چیپ‌ها کلیک کن تا لیست فیلتر بشه.",
+      "quiz": {
+        "q": "با CSS خالی میشه آیتم‌های یه لیست رو فیلتر کرد؟",
+        "a": "بله، با :has() روی والد"
+      },
+      "tip": "چیپ‌ها رو با label و checkbox بساز تا دسترس‌پذیر باشن."
+    }
+  ],
+  "carousels": [
+    {
+      "title": "۸ ویژگی جدید CSS که جای جاوااسکریپت رو می‌گیرن",
+      "slides": [
+        "کاور: JS کمتر، CSS بیشتر",
+        "<code>:has()</code> برای انتخاب والد",
+        "<code>popover</code> برای پاپ‌آپ",
+        "<code>details name</code> برای آکاردئون",
+        "<code>@container</code> برای کامپوننت ریسپانسیو",
+        "<code>animation-timeline</code> برای انیمیشن اسکرول",
+        "<code>field-sizing</code> و <code>interpolate-size</code>",
+        "ذخیره کن + لینک کیت توی بیو"
+      ]
+    },
+    {
+      "title": "Container Query یا Media Query؟",
+      "slides": [
+        "کاور: کدوم رو کی؟",
+        "Media Query: به صفحه نگاه می‌کنه",
+        "Container Query: به جعبه نگاه می‌کنه",
+        "مثال: یه کارت در سایدبار و وسط صفحه",
+        "واحدهای <code>cqi</code> و <code>cqh</code>",
+        "قانون: صفحه با media، کامپوننت با container"
+      ]
+    },
+    {
+      "title": "تقلب‌نامه‌ی grid-template-areas",
+      "slides": [
+        "کاور: نقشه‌ی گرید با متن",
+        "هر رشته یعنی یه ردیف",
+        "هر کلمه یعنی یه خونه",
+        "نقطه یعنی خونه‌ی خالی",
+        "<code>grid-area</code> روی فرزندها",
+        "موبایل: فقط نقشه رو عوض کن"
+      ]
+    },
+    {
+      "title": "۶ کاربرد :has() که نمی‌دونستی",
+      "slides": [
+        "کاور: انتخاب‌گر والد",
+        "کارت با عکس، بدون عکس",
+        "فرم با فیلد خالی",
+        "تم دارک با یه چک‌باکس",
+        "فیلتر لیست بدون JS",
+        "قفل اسکرول وقتی مودال بازه"
+      ]
+    },
+    {
+      "title": "popover یا dialog؟",
+      "slides": [
+        "کاور: دو تا پاپ‌آپ بومی",
+        "popover: منو، تولتیپ، شیت",
+        "dialog: فرم و تایید مهم",
+        "کلیک بیرون و Esc",
+        "<code>::backdrop</code> برای هر دو",
+        "جدول مقایسه + لینک کیت"
+      ]
+    },
+    {
+      "title": "۶ قانون فرم دسترس‌پذیر",
+      "slides": [
+        "کاور: فرمی که همه بتونن پر کنن",
+        "هر input یه label",
+        "خطا با متن، نه فقط رنگ",
+        "<code>autocomplete</code> درست",
+        "<code>inputmode</code> برای موبایل",
+        "<code>:user-invalid</code> به جای <code>:invalid</code>"
+      ]
+    },
+    {
+      "title": "واحدهای CSS: کدوم کجا؟",
+      "slides": [
+        "کاور: px, rem, em, vw, cqi, dvh",
+        "rem برای فونت",
+        "em برای فاصله‌ی داخلی دکمه",
+        "vw و cqi برای تایپوگرافی سیال",
+        "dvh برای موبایل",
+        "جدول خلاصه"
+      ]
+    },
+    {
+      "title": "انیمیشن با اسکرول، بدون JS",
+      "slides": [
+        "کاور: scroll() و view()",
+        "<code>animation-timeline: scroll()</code>",
+        "<code>animation-timeline: view()</code>",
+        "<code>animation-range</code>",
+        "پشتیبانی و <code>@supports</code>",
+        "۳ مثال از کیت"
+      ]
+    },
+    {
+      "title": "۸ ابزار رایگان برای فرانت‌کار",
+      "slides": [
+        "کاور: بوکمارک کن",
+        "Can I Use",
+        "Utopia",
+        "SVGOMG",
+        "Realtime Colors",
+        "cubic-bezier.com",
+        "Squoosh",
+        "Excalidraw"
+      ]
+    },
+    {
+      "title": "Flex یا Grid؟",
+      "slides": [
+        "کاور: سوال همیشگی",
+        "Flex: یک بعد، محتوا محور",
+        "Grid: دو بعد، چیدمان محور",
+        "مثال نوار ناوبری",
+        "مثال داشبورد",
+        "قانون ساده برای انتخاب"
+      ]
+    },
+    {
+      "title": "رنگ در CSS مدرن",
+      "slides": [
+        "کاور: oklch و دوستان",
+        "<code>oklch()</code> رنگ یکدست",
+        "<code>color-mix()</code>",
+        "<code>light-dark()</code>",
+        "متغیرهای رنگ برند",
+        "پالت geek.with.me"
+      ]
+    },
+    {
+      "title": "۵ قانون انیمیشن خوب",
+      "slides": [
+        "کاور: انیمیشنی که اذیت نکنه",
+        "مدت: ۱۵۰ تا ۳۰۰ میلی‌ثانیه",
+        "easing درست",
+        "فقط transform و opacity",
+        "<code>prefers-reduced-motion</code>",
+        "یه حرکت، یه هدف"
+      ]
+    },
+    {
+      "title": "۶ نکته‌ی تایپوگرافی وب",
+      "slides": [
+        "کاور: متنی که خونده بشه",
+        "طول خط ۶۰ تا ۷۵ کاراکتر",
+        "<code>line-height</code> متن ۱٫۶",
+        "<code>text-wrap: balance</code>",
+        "سلسله‌مراتب با وزن، نه فقط سایز",
+        "فونت فارسی: Vazirmatn"
+      ]
+    },
+    {
+      "title": "چک‌لیست کامپوننت حرفه‌ای",
+      "slides": [
+        "کاور: قبل از تحویل چک کن",
+        "hover و focus-visible",
+        "disabled و loading",
+        "خالی و خطا",
+        "کیبورد و صفحه‌خوان",
+        "موبایل و دارک‌مود"
+      ]
+    }
+  ],
+  "stories": {
+    "pattern": [
+      "quiz:A",
+      "tip:A",
+      "tool",
+      "poll",
+      "quiz:B",
+      "tip:B",
+      "vote:next"
+    ],
+    "tools": [
+      {
+        "name": "Can I Use",
+        "fa": "ببین هر ویژگی CSS توی کدوم مرورگرها کار می‌کنه."
+      },
+      {
+        "name": "Utopia",
+        "fa": "مقیاس فونت و فاصله‌ی سیال با clamp بساز."
+      },
+      {
+        "name": "SVGOMG",
+        "fa": "فایل SVG رو بدون افت کیفیت سبک کن."
+      },
+      {
+        "name": "Realtime Colors",
+        "fa": "رنگ‌ها رو روی یه سایت واقعی امتحان کن."
+      },
+      {
+        "name": "cubic-bezier.com",
+        "fa": "منحنی انیمیشن رو با دست بکش."
+      },
+      {
+        "name": "Squoosh",
+        "fa": "عکس‌های سایت رو فشرده کن."
+      },
+      {
+        "name": "CSS Grid Generator",
+        "fa": "چیدمان گرید رو بکش، کد رو بگیر."
+      },
+      {
+        "name": "Coolors",
+        "fa": "پالت رنگ رو در چند ثانیه بساز."
+      },
+      {
+        "name": "Easings.net",
+        "fa": "همه‌ی easingها با نمونه‌ی زنده."
+      },
+      {
+        "name": "Shadow Palette Generator",
+        "fa": "سایه‌های نرم و واقعی بساز."
+      },
+      {
+        "name": "Clippy",
+        "fa": "شکل clip-path رو بکش و کپی کن."
+      },
+      {
+        "name": "Fancy Border Radius",
+        "fa": "شکل border-radius هشت‌مقداری رو پیدا کن."
+      },
+      {
+        "name": "Haikei",
+        "fa": "پس‌زمینه‌ی موجی و حبابی SVG بساز."
+      },
+      {
+        "name": "fffuel",
+        "fa": "گرادیان، نویز و الگوی SVG رایگان."
+      },
+      {
+        "name": "Lucide",
+        "fa": "آیکون‌های تمیز و متن‌باز."
+      },
+      {
+        "name": "Phosphor Icons",
+        "fa": "آیکون با شش وزن مختلف."
+      },
+      {
+        "name": "WebAIM Contrast Checker",
+        "fa": "کنتراست رنگ متن رو چک کن."
+      },
+      {
+        "name": "Responsively App",
+        "fa": "سایتت رو هم‌زمان توی چند سایز ببین."
+      },
+      {
+        "name": "Excalidraw",
+        "fa": "اسکچ سریع ایده و وایرفریم."
+      },
+      {
+        "name": "CodePen",
+        "fa": "دموی سریع و ساخت نمونه."
+      },
+      {
+        "name": "Baseline (web.dev)",
+        "fa": "ببین کدوم ویژگی‌ها امن هستن."
+      },
+      {
+        "name": "Animista",
+        "fa": "انیمیشن آماده‌ی CSS، کپی کن."
+      },
+      {
+        "name": "Type Scale",
+        "fa": "مقیاس سایز فونت رو ببین و انتخاب کن."
+      },
+      {
+        "name": "Fontjoy",
+        "fa": "جفت فونت هماهنگ پیدا کن."
+      },
+      {
+        "name": "OKLCH Color Picker",
+        "fa": "رنگ رو با oklch انتخاب کن."
+      },
+      {
+        "name": "Hero Patterns",
+        "fa": "الگوی SVG برای پس‌زمینه."
+      },
+      {
+        "name": "MDN Playground",
+        "fa": "کد رو همون‌جا امتحان کن."
+      }
+    ],
+    "polls": [
+      "Flex یا Grid؟",
+      "px یا rem؟",
+      "Tailwind یا CSS خالص؟",
+      "VS Code یا Cursor؟",
+      "دارک‌مود یا لایت‌مود؟",
+      "اول فیگما یا مستقیم کد؟",
+      "Chrome یا Firefox برای دیباگ؟",
+      "BEM یا کلاس‌های utility؟",
+      "SVG یا فونت آیکون؟",
+      "margin یا gap؟",
+      "Sass یا CSS nesting؟",
+      "React یا Vue؟",
+      "animation یا transition؟",
+      "فونت گوگل یا فونت لوکال؟",
+      "Vazirmatn یا IRANSans؟",
+      "CSS Modules یا CSS-in-JS؟",
+      "موبایل‌اول یا دسکتاپ‌اول؟",
+      "افکت زیاد یا مینیمال؟",
+      "شب کد بزنی یا صبح؟",
+      "تب یا اسپیس؟",
+      "گرادیان یا رنگ ساده؟",
+      "انیمیشن با CSS یا GSAP؟",
+      "کامپوننت خودت یا کتابخونه؟",
+      "ویدیو آموزشی یا مستندات؟",
+      "گیت با ترمینال یا GUI؟",
+      "گرد یا گوشه‌تیز؟",
+      "Figma یا Penpot؟"
+    ]
+  }
+}

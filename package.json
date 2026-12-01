@@ -1,0 +1,14 @@
+{
+  "name": "geek-ui-lab",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A categorized kit of modern, dependency-free UI components that people and AI agents can use.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "new": "node scripts/new.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

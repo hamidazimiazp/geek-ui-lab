@@ -1,0 +1,24 @@
+# Geek UI Lab
+
+> A categorized kit of modern, dependency-free UI components (HTML, CSS, minimal JS). Each component has index.html, style.css, optional script.js, README.md and meta.json. Copy the markup inside <main class="stage"> and the CSS under /* Component */.
+
+## How to use
+
+- [SKILL.md](https://github.com/hamidazimiazp/geek-ui-lab/blob/master/SKILL.md): instructions for AI agents
+- [catalog.json](https://github.com/hamidazimiazp/geek-ui-lab/blob/master/catalog.json): every ready component with metadata
+- [tokens/tokens.css](https://github.com/hamidazimiazp/geek-ui-lab/blob/master/tokens/tokens.css): design tokens
+
+## Components
+
+- [Container Query Card](https://github.com/hamidazimiazp/geek-ui-lab/tree/master/components/cards/container-query-card): A card that changes layout from the width of its container, not the screen.
+- [Rotating Gradient Border](https://github.com/hamidazimiazp/geek-ui-lab/tree/master/components/cards/rotating-gradient-border): A card with an animated conic-gradient border.
+- [Spotlight Cards](https://github.com/hamidazimiazp/geek-ui-lab/tree/master/components/cards/spotlight-cards): Dark cards with a radial light that follows the pointer across the grid.
+- [Before/After Compare](https://github.com/hamidazimiazp/geek-ui-lab/tree/master/components/data-display/before-after-compare): Image compare slider powered by clip-path and a range input.
+- [Details FAQ](https://github.com/hamidazimiazp/geek-ui-lab/tree/master/components/data-display/details-faq): Exclusive accordion with <details name>, zero JavaScript.
+- [Animated Underlines](https://github.com/hamidazimiazp/geek-ui-lab/tree/master/components/effects/animated-underlines): Link underlines drawn with background-size gradients.
+- [Logo Marquee](https://github.com/hamidazimiazp/geek-ui-lab/tree/master/components/effects/logo-marquee): Infinite logo strip with faded edges and pause on hover.
+- [CSS Counter Stepper](https://github.com/hamidazimiazp/geek-ui-lab/tree/master/components/feedback/css-counter-stepper): Checkout stepper numbered by CSS counters.
+- [Stacked Toasts](https://github.com/hamidazimiazp/geek-ui-lab/tree/master/components/feedback/stacked-toasts): Toast stack that fans out on hover, driven by one --i variable.
+- [Floating Labels](https://github.com/hamidazimiazp/geek-ui-lab/tree/master/components/forms/floating-labels): Inputs whose labels float up, with CSS-only validation colors.
+- [Bento Grid](https://github.com/hamidazimiazp/geek-ui-lab/tree/master/components/layout/bento-grid): Dashboard bento layout from grid-template-areas, remapped in small containers.
+- [Popover Share Sheet](https://github.com/hamidazimiazp/geek-ui-lab/tree/master/components/overlays/popover-share-sheet): Share sheet built with the Popover API and an entry animation.

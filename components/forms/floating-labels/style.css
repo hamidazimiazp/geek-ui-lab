@@ -1,0 +1,78 @@
+/* Demo stage: only centers the demo on the page */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+.stage {
+  height: 100vh;
+  height: 100dvh;
+  container-type: size;
+  overflow: hidden;
+  background: #eef2ff;
+  display: grid;
+  place-items: center;
+  font-family: system-ui, sans-serif;
+}
+
+/* Component */
+
+.f {
+  display: grid;
+  gap: 12px;
+  width: min(300px, 86cqw);
+}
+.fl {
+  position: relative;
+  display: block;
+}
+.fl input {
+  width: 100%;
+  box-sizing: border-box;
+  font-size: 16px;
+  padding: 20px 12px 6px;
+  border: 2px solid #c7d2fe;
+  border-radius: 10px;
+  background: #fff;
+  outline: none;
+  transition: border-color 0.2s;
+}
+.fl span {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  translate: 0 -50%;
+  color: #6b7280;
+  pointer-events: none;
+  transition: all 0.2s;
+  font-size: 15px;
+}
+.fl input:focus {
+  border-color: #4f46e5;
+}
+.fl input:focus + span,
+.fl input:not(:placeholder-shown) + span {
+  top: 13px;
+  font-size: 11px;
+  color: #4f46e5;
+}
+.fl input:not(:placeholder-shown):invalid {
+  border-color: #ef4444;
+}
+.fl input:not(:placeholder-shown):valid {
+  border-color: #22c55e;
+}
+button {
+  padding: 12px;
+  border: 0;
+  border-radius: 10px;
+  background: #4f46e5;
+  color: #fff;
+  font:
+    600 15px system-ui,
+    sans-serif;
+  cursor: pointer;
+}

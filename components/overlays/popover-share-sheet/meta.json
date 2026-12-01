@@ -1,0 +1,30 @@
+{
+  "id": "popover-share-sheet",
+  "name": "Popover Share Sheet",
+  "fa": "پنجره‌ی Share با Popover API",
+  "category": "overlays",
+  "summary": "Share sheet built with the Popover API and an entry animation.",
+  "techniques": [
+    "popover",
+    "popovertarget",
+    "@starting-style"
+  ],
+  "js": false,
+  "files": [
+    "index.html",
+    "style.css"
+  ],
+  "use_when": [
+    "Share menus, small action sheets and menus that close on outside click"
+  ],
+  "customize": [
+    "Targets: the links in .row (each sets its own --c color)",
+    "Animation: the transition on .sheet and the @starting-style block"
+  ],
+  "a11y": [
+    "Popover gives outside click and Esc dismissal for free",
+    "Each target is a real link with an aria-label"
+  ],
+  "support": "Popover API and @starting-style: Baseline 2024",
+  "added": "2026-12-01"
+}

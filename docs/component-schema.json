@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Geek UI Lab component meta.json",
+  "type": "object",
+  "required": ["id", "name", "category", "summary", "techniques", "js", "files", "use_when", "a11y", "support"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "Same as the folder name" },
+    "name": { "type": "string" },
+    "fa": { "type": "string", "description": "Persian title used in reels and the content panel" },
+    "category": {
+      "enum": ["buttons", "cards", "forms", "navigation", "overlays", "feedback", "data-display", "layout", "effects", "text"]
+    },
+    "summary": { "type": "string", "description": "One sentence: what it is" },
+    "techniques": { "type": "array", "items": { "type": "string" }, "description": "Key HTML/CSS/JS features it teaches" },
+    "js": { "type": "boolean", "description": "true when the component needs script.js" },
+    "files": { "type": "array", "items": { "type": "string" } },
+    "use_when": { "type": "array", "items": { "type": "string" }, "description": "Situations where an agent should pick it" },
+    "customize": { "type": "array", "items": { "type": "string" }, "description": "Where to change colors, sizes, timing" },
+    "a11y": { "type": "array", "items": { "type": "string" }, "description": "Accessibility features to keep when adapting" },
+    "support": { "type": "string", "description": "Browser support note, Baseline year when relevant" },
+    "added": { "type": "string", "format": "date" }
+  }
+}

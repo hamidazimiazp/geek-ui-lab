@@ -1,0 +1,65 @@
+/* Demo stage: only centers the demo on the page */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+.stage {
+  height: 100vh;
+  height: 100dvh;
+  container-type: size;
+  overflow: hidden;
+  background: #fef6e4;
+  display: grid;
+  place-items: center;
+  font-family: system-ui, sans-serif;
+}
+
+/* Component */
+
+.faq {
+  width: min(420px, 90cqw);
+  display: grid;
+  gap: 8px;
+}
+details {
+  background: #fff;
+  border-radius: 12px;
+  border: 2px solid #172c66;
+  padding: 0 14px;
+  transition: background 0.2s;
+}
+summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 11px 0;
+  font-weight: 700;
+  color: #172c66;
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 14px;
+}
+summary::-webkit-details-marker {
+  display: none;
+}
+summary::after {
+  content: "+";
+  transition: rotate 0.2s;
+  font-size: 20px;
+  line-height: 1;
+}
+details[open] {
+  background: #f3d2c1;
+}
+details[open] summary::after {
+  rotate: 45deg;
+}
+details p {
+  margin: 0 0 12px;
+  color: #333;
+  font-size: 13px;
+}

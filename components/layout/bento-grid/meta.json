@@ -1,0 +1,29 @@
+{
+  "id": "bento-grid",
+  "name": "Bento Grid",
+  "fa": "چیدمان Bento با grid-template-areas",
+  "category": "layout",
+  "summary": "Dashboard bento layout from grid-template-areas, remapped in small containers.",
+  "techniques": [
+    "grid-template-areas",
+    "@container",
+    "minmax()"
+  ],
+  "js": false,
+  "files": [
+    "index.html",
+    "style.css"
+  ],
+  "use_when": [
+    "Dashboards, feature overviews and portfolio sections"
+  ],
+  "customize": [
+    "Layout map: the grid-template-areas strings on .bento",
+    "Small layout: the @container rule; the parent must be a container (container-type)"
+  ],
+  "a11y": [
+    "Keep the DOM order meaningful; the grid map only changes visual order"
+  ],
+  "support": "Grid: widely available. Container queries: Baseline 2023",
+  "added": "2026-12-01"
+}

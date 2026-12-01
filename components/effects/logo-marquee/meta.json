@@ -1,0 +1,31 @@
+{
+  "id": "logo-marquee",
+  "name": "Logo Marquee",
+  "fa": "نوار لوگوی بی‌پایان",
+  "category": "effects",
+  "summary": "Infinite logo strip with faded edges and pause on hover.",
+  "techniques": [
+    "@keyframes",
+    "mask-image",
+    "animation-play-state"
+  ],
+  "js": false,
+  "files": [
+    "index.html",
+    "style.css"
+  ],
+  "use_when": [
+    "Client logos, tech stacks, testimonials strips"
+  ],
+  "customize": [
+    "Speed: 14s in .track animation",
+    "Gap: 14px (the keyframe uses half of it)",
+    "Edge fade: the mask-image gradient"
+  ],
+  "a11y": [
+    "The duplicated items are aria-hidden",
+    "Pauses on hover and stops for reduced motion"
+  ],
+  "support": "Widely available",
+  "added": "2026-12-01"
+}

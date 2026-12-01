@@ -1,0 +1,29 @@
+{
+  "id": "stacked-toasts",
+  "name": "Stacked Toasts",
+  "fa": "اعلان‌های روی هم که باز میشن",
+  "category": "feedback",
+  "summary": "Toast stack that fans out on hover, driven by one --i variable.",
+  "techniques": [
+    "custom properties",
+    "calc()",
+    "transition"
+  ],
+  "js": false,
+  "files": [
+    "index.html",
+    "style.css"
+  ],
+  "use_when": [
+    "Notification stacks and recent-activity widgets"
+  ],
+  "customize": [
+    "Stacked offset and scale: 10px and .05 in the .t transform",
+    "Expanded spacing: 70px in the :hover rule"
+  ],
+  "a11y": [
+    "The stack is a role=status live region; new toasts are announced"
+  ],
+  "support": "Widely available",
+  "added": "2026-12-01"
+}

@@ -1,0 +1,60 @@
+/*
+  Geek UI Lab design tokens.
+  Components ship with their own demo colors. When you adapt a component,
+  map its colors to these tokens (or to your project's tokens).
+*/
+:root {
+  color-scheme: light dark;
+
+  /* Color */
+  --gk-bg: light-dark(#ffffff, #0e0f12);
+  --gk-surface: light-dark(#f5f6f8, #17191e);
+  --gk-surface-2: light-dark(#eceef2, #20232a);
+  --gk-text: light-dark(#0b0c0f, #f1f2f4);
+  --gk-text-muted: light-dark(#5c6370, #a1a7b3);
+  --gk-border: light-dark(#e3e5ea, #2a2e36);
+  --gk-accent: light-dark(#4f46e5, #8b85ff);
+  --gk-accent-contrast: #ffffff;
+  --gk-pink: #f472b6;
+  --gk-success: light-dark(#16a34a, #4ade80);
+  --gk-warning: light-dark(#d97706, #fbbf24);
+  --gk-danger: light-dark(#dc2626, #f87171);
+
+  /* Type */
+  --gk-font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --gk-font-fa: Vazirmatn, Tahoma, sans-serif;
+  --gk-font-mono: ui-monospace, "SF Mono", Menlo, monospace;
+  --gk-text-sm: 0.875rem;
+  --gk-text-md: 1rem;
+  --gk-text-lg: clamp(1.25rem, 1rem + 1vw, 1.5rem);
+  --gk-text-xl: clamp(1.75rem, 1.2rem + 2.5vw, 2.75rem);
+
+  /* Space */
+  --gk-space-1: 4px;
+  --gk-space-2: 8px;
+  --gk-space-3: 12px;
+  --gk-space-4: 16px;
+  --gk-space-6: 24px;
+  --gk-space-8: 32px;
+
+  /* Shape */
+  --gk-radius-sm: 8px;
+  --gk-radius-md: 12px;
+  --gk-radius-lg: 18px;
+  --gk-radius-full: 999px;
+  --gk-shadow: 0 8px 24px rgb(0 0 0 / 0.12);
+
+  /* Motion */
+  --gk-ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --gk-fast: 150ms;
+  --gk-normal: 250ms;
+  --gk-slow: 400ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --gk-fast: 0ms;
+    --gk-normal: 0ms;
+    --gk-slow: 0ms;
+  }
+}

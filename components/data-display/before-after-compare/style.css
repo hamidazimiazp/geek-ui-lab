@@ -1,0 +1,85 @@
+/* Demo stage: only centers the demo on the page */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+.stage {
+  height: 100vh;
+  height: 100dvh;
+  container-type: size;
+  overflow: hidden;
+  background: #111;
+  display: grid;
+  place-items: center;
+  font-family: system-ui, sans-serif;
+}
+
+/* Component */
+
+.cmp {
+  position: relative;
+  width: min(460px, 90cqw);
+  aspect-ratio: 16/9;
+  border-radius: 14px;
+  overflow: hidden;
+}
+.img {
+  position: absolute;
+  inset: 0;
+}
+.day {
+  background: radial-gradient(circle at 75% 30%, #ffe066 0 9%, transparent 9.5%),
+    linear-gradient(transparent 64%, #4caf50 64%), linear-gradient(#87ceeb, #e0f6ff);
+}
+.night {
+  background: radial-gradient(circle at 75% 30%, #f5f3ce 0 8%, transparent 8.5%),
+    radial-gradient(circle at 20% 20%, #fff 0 1px, transparent 2px),
+    radial-gradient(circle at 40% 38%, #fff 0 1px, transparent 2px),
+    radial-gradient(circle at 58% 14%, #fff 0 1px, transparent 2px),
+    radial-gradient(circle at 90% 50%, #fff 0 1px, transparent 2px),
+    linear-gradient(transparent 64%, #1b3a1d 64%), linear-gradient(#0b1033, #2a2f6b);
+  clip-path: inset(0 0 0 var(--p));
+}
+.cmp::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: var(--p);
+  width: 3px;
+  margin-left: -1.5px;
+  background: #fff;
+  pointer-events: none;
+  box-shadow: 0 0 8px #0008;
+}
+.l,
+.r {
+  position: absolute;
+  bottom: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: #0006;
+  color: #fff;
+  pointer-events: none;
+}
+.l {
+  left: 8px;
+}
+.r {
+  right: 8px;
+}
+input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: ew-resize;
+  margin: 0;
+}

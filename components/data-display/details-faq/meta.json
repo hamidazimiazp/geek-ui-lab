@@ -1,0 +1,31 @@
+{
+  "id": "details-faq",
+  "name": "Details FAQ",
+  "fa": "آکاردئون سوالات متداول فقط با HTML",
+  "category": "data-display",
+  "summary": "Exclusive accordion with <details name>, zero JavaScript.",
+  "techniques": [
+    "<details name>",
+    "::marker",
+    "[open]"
+  ],
+  "js": false,
+  "files": [
+    "index.html",
+    "style.css"
+  ],
+  "use_when": [
+    "FAQ or settings sections where only one panel should be open",
+    "Any accordion, with zero JavaScript"
+  ],
+  "customize": [
+    "Group: the name attribute; each accordion group needs its own name",
+    "Icon: summary::after content and rotate",
+    "Colors: border #172c66 and open background #f3d2c1"
+  ],
+  "a11y": [
+    "Native details/summary: keyboard and screen readers work out of the box"
+  ],
+  "support": "details[name] exclusive accordion: Baseline 2024. Older browsers simply allow several open panels",
+  "added": "2026-12-01"
+}

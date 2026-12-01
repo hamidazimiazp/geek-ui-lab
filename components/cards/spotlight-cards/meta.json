@@ -1,0 +1,31 @@
+{
+  "id": "spotlight-cards",
+  "name": "Spotlight Cards",
+  "fa": "کارت‌هایی با نور دنبال موس",
+  "category": "cards",
+  "summary": "Dark cards with a radial light that follows the pointer across the grid.",
+  "techniques": [
+    "radial-gradient",
+    "custom properties",
+    "pointermove"
+  ],
+  "js": true,
+  "files": [
+    "index.html",
+    "style.css",
+    "script.js"
+  ],
+  "use_when": [
+    "Feature or pricing grids on dark backgrounds",
+    "A subtle hover effect that follows the pointer"
+  ],
+  "customize": [
+    "Light size and color: radial-gradient(200px circle ..., #a78bfa66 ...) in .c::before",
+    "Columns: grid-template-columns on .grid"
+  ],
+  "a11y": [
+    "Purely decorative; it adds no information, so keyboard users miss nothing"
+  ],
+  "support": "Widely available",
+  "added": "2026-12-01"
+}

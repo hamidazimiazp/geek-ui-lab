@@ -1,0 +1,25 @@
+/* Demo stage: only centers the demo on the page */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+.stage {
+  height: 100vh;
+  height: 100dvh;
+  container-type: size;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  background: #f5f6f8;
+  font-family: system-ui, sans-serif;
+}
+
+/* Component */
+
+/* Respect reduced motion for any looping animation */
+@media (prefers-reduced-motion: reduce) {
+}

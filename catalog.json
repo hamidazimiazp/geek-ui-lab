@@ -1,0 +1,497 @@
+{
+  "name": "geek-ui-lab",
+  "description": "Modern, dependency-free UI components. Copy the markup inside <main class=\"stage\"> and the CSS under /* Component */.",
+  "repository": "https://github.com/hamidazimiazp/geek-ui-lab",
+  "counts": {
+    "ready": 12,
+    "planned": 42
+  },
+  "categories": [
+    {
+      "id": "buttons",
+      "name": "Buttons",
+      "fa": "دکمه‌ها",
+      "count": 0
+    },
+    {
+      "id": "cards",
+      "name": "Cards",
+      "fa": "کارت‌ها",
+      "count": 3
+    },
+    {
+      "id": "forms",
+      "name": "Forms",
+      "fa": "فرم‌ها",
+      "count": 1
+    },
+    {
+      "id": "navigation",
+      "name": "Navigation",
+      "fa": "ناوبری",
+      "count": 0
+    },
+    {
+      "id": "overlays",
+      "name": "Overlays",
+      "fa": "پاپ‌آپ و مودال",
+      "count": 1
+    },
+    {
+      "id": "feedback",
+      "name": "Feedback",
+      "fa": "بازخورد و وضعیت",
+      "count": 2
+    },
+    {
+      "id": "data-display",
+      "name": "Data display",
+      "fa": "نمایش داده",
+      "count": 2
+    },
+    {
+      "id": "layout",
+      "name": "Layout",
+      "fa": "چیدمان",
+      "count": 1
+    },
+    {
+      "id": "effects",
+      "name": "Effects",
+      "fa": "افکت‌ها",
+      "count": 2
+    },
+    {
+      "id": "text",
+      "name": "Text",
+      "fa": "تایپوگرافی",
+      "count": 0
+    }
+  ],
+  "components": [
+    {
+      "id": "container-query-card",
+      "name": "Container Query Card",
+      "fa": "کارتی که به جعبه‌ی خودش نگاه می‌کنه",
+      "category": "cards",
+      "summary": "A card that changes layout from the width of its container, not the screen.",
+      "techniques": [
+        "container-type",
+        "@container"
+      ],
+      "js": false,
+      "files": [
+        "index.html",
+        "style.css"
+      ],
+      "use_when": [
+        "A card that sits in slots of different widths (sidebar, main column, modal)",
+        "You want component-level responsiveness instead of page breakpoints"
+      ],
+      "customize": [
+        "Breakpoints: the two @container rules (320px and 460px)",
+        "Container: any parent with container-type: inline-size works; the animated .box is only for the demo",
+        "The inline script only prints the box width; drop it in production"
+      ],
+      "a11y": [
+        "The thumbnail is decorative; real images need alt text"
+      ],
+      "support": "Container size queries: Baseline 2023",
+      "added": "2026-12-01",
+      "path": "components/cards/container-query-card",
+      "reel": {
+        "number": 1,
+        "date": "2026-12-05"
+      }
+    },
+    {
+      "id": "rotating-gradient-border",
+      "name": "Rotating Gradient Border",
+      "fa": "بوردر گرادیانی چرخان",
+      "category": "cards",
+      "summary": "A card with an animated conic-gradient border.",
+      "techniques": [
+        "conic-gradient",
+        "@keyframes",
+        "inset"
+      ],
+      "js": false,
+      "files": [
+        "index.html",
+        "style.css"
+      ],
+      "use_when": [
+        "Highlighting one plan, card or call to action"
+      ],
+      "customize": [
+        "Colors: the conic-gradient stops",
+        "Speed: 4s (1.2s on hover)",
+        "Border width: padding on .card"
+      ],
+      "a11y": [
+        "The spin stops for users who prefer reduced motion"
+      ],
+      "support": "Widely available",
+      "added": "2026-12-01",
+      "path": "components/cards/rotating-gradient-border",
+      "reel": {
+        "number": 10,
+        "date": "2027-01-06"
+      }
+    },
+    {
+      "id": "spotlight-cards",
+      "name": "Spotlight Cards",
+      "fa": "کارت‌هایی با نور دنبال موس",
+      "category": "cards",
+      "summary": "Dark cards with a radial light that follows the pointer across the grid.",
+      "techniques": [
+        "radial-gradient",
+        "custom properties",
+        "pointermove"
+      ],
+      "js": true,
+      "files": [
+        "index.html",
+        "style.css",
+        "script.js"
+      ],
+      "use_when": [
+        "Feature or pricing grids on dark backgrounds",
+        "A subtle hover effect that follows the pointer"
+      ],
+      "customize": [
+        "Light size and color: radial-gradient(200px circle ..., #a78bfa66 ...) in .c::before",
+        "Columns: grid-template-columns on .grid"
+      ],
+      "a11y": [
+        "Purely decorative; it adds no information, so keyboard users miss nothing"
+      ],
+      "support": "Widely available",
+      "added": "2026-12-01",
+      "path": "components/cards/spotlight-cards",
+      "reel": {
+        "number": 3,
+        "date": "2026-12-12"
+      }
+    },
+    {
+      "id": "before-after-compare",
+      "name": "Before/After Compare",
+      "fa": "مقایسه‌ی قبل و بعد",
+      "category": "data-display",
+      "summary": "Image compare slider powered by clip-path and a range input.",
+      "techniques": [
+        "clip-path: inset()",
+        "input[type=range]",
+        "custom properties"
+      ],
+      "js": true,
+      "files": [
+        "index.html",
+        "style.css",
+        "script.js"
+      ],
+      "use_when": [
+        "Before/after photos, theme previews, image edits"
+      ],
+      "customize": [
+        "Swap .day and .night backgrounds for real images (background-image or <img> with object-fit)",
+        "Start position: --p and the input value"
+      ],
+      "a11y": [
+        "A real range input: keyboard arrows and touch work; aria-label describes it"
+      ],
+      "support": "Widely available",
+      "added": "2026-12-01",
+      "path": "components/data-display/before-after-compare",
+      "reel": {
+        "number": 9,
+        "date": "2027-01-02"
+      }
+    },
+    {
+      "id": "details-faq",
+      "name": "Details FAQ",
+      "fa": "آکاردئون سوالات متداول فقط با HTML",
+      "category": "data-display",
+      "summary": "Exclusive accordion with <details name>, zero JavaScript.",
+      "techniques": [
+        "<details name>",
+        "::marker",
+        "[open]"
+      ],
+      "js": false,
+      "files": [
+        "index.html",
+        "style.css"
+      ],
+      "use_when": [
+        "FAQ or settings sections where only one panel should be open",
+        "Any accordion, with zero JavaScript"
+      ],
+      "customize": [
+        "Group: the name attribute; each accordion group needs its own name",
+        "Icon: summary::after content and rotate",
+        "Colors: border #172c66 and open background #f3d2c1"
+      ],
+      "a11y": [
+        "Native details/summary: keyboard and screen readers work out of the box"
+      ],
+      "support": "details[name] exclusive accordion: Baseline 2024. Older browsers simply allow several open panels",
+      "added": "2026-12-01",
+      "path": "components/data-display/details-faq",
+      "reel": {
+        "number": 2,
+        "date": "2026-12-09"
+      }
+    },
+    {
+      "id": "animated-underlines",
+      "name": "Animated Underlines",
+      "fa": "زیرخط متحرک لینک‌ها",
+      "category": "effects",
+      "summary": "Link underlines drawn with background-size gradients.",
+      "techniques": [
+        "background-size",
+        "linear-gradient",
+        "transition"
+      ],
+      "js": false,
+      "files": [
+        "index.html",
+        "style.css"
+      ],
+      "use_when": [
+        "Navigation links and inline text links",
+        "A highlighter effect for links inside paragraphs"
+      ],
+      "customize": [
+        "Line color and thickness: the gradient color and 3px in background-size",
+        "Highlighter: the .para a rules"
+      ],
+      "a11y": [
+        "The effect also runs on :focus-visible for keyboard users"
+      ],
+      "support": "Widely available",
+      "added": "2026-12-01",
+      "path": "components/effects/animated-underlines",
+      "reel": {
+        "number": 5,
+        "date": "2026-12-19"
+      }
+    },
+    {
+      "id": "logo-marquee",
+      "name": "Logo Marquee",
+      "fa": "نوار لوگوی بی‌پایان",
+      "category": "effects",
+      "summary": "Infinite logo strip with faded edges and pause on hover.",
+      "techniques": [
+        "@keyframes",
+        "mask-image",
+        "animation-play-state"
+      ],
+      "js": false,
+      "files": [
+        "index.html",
+        "style.css"
+      ],
+      "use_when": [
+        "Client logos, tech stacks, testimonials strips"
+      ],
+      "customize": [
+        "Speed: 14s in .track animation",
+        "Gap: 14px (the keyframe uses half of it)",
+        "Edge fade: the mask-image gradient"
+      ],
+      "a11y": [
+        "The duplicated items are aria-hidden",
+        "Pauses on hover and stops for reduced motion"
+      ],
+      "support": "Widely available",
+      "added": "2026-12-01",
+      "path": "components/effects/logo-marquee",
+      "reel": {
+        "number": 11,
+        "date": "2027-01-09"
+      }
+    },
+    {
+      "id": "css-counter-stepper",
+      "name": "CSS Counter Stepper",
+      "fa": "مراحل خرید با شمارنده‌های CSS",
+      "category": "feedback",
+      "summary": "Checkout stepper numbered by CSS counters.",
+      "techniques": [
+        "counter-reset",
+        "counter()",
+        "::before"
+      ],
+      "js": true,
+      "files": [
+        "index.html",
+        "style.css",
+        "script.js"
+      ],
+      "use_when": [
+        "Checkout, onboarding and multi-step forms"
+      ],
+      "customize": [
+        "Colors: #16a34a for done and current steps",
+        "Step labels: plain <li> text; numbers come from counter()"
+      ],
+      "a11y": [
+        "The current step carries aria-current=\"step\"",
+        "In a real flow steps are usually display-only; the click handler is for the demo"
+      ],
+      "support": "Widely available",
+      "added": "2026-12-01",
+      "path": "components/feedback/css-counter-stepper",
+      "reel": {
+        "number": 12,
+        "date": "2027-01-13"
+      }
+    },
+    {
+      "id": "stacked-toasts",
+      "name": "Stacked Toasts",
+      "fa": "اعلان‌های روی هم که باز میشن",
+      "category": "feedback",
+      "summary": "Toast stack that fans out on hover, driven by one --i variable.",
+      "techniques": [
+        "custom properties",
+        "calc()",
+        "transition"
+      ],
+      "js": false,
+      "files": [
+        "index.html",
+        "style.css"
+      ],
+      "use_when": [
+        "Notification stacks and recent-activity widgets"
+      ],
+      "customize": [
+        "Stacked offset and scale: 10px and .05 in the .t transform",
+        "Expanded spacing: 70px in the :hover rule"
+      ],
+      "a11y": [
+        "The stack is a role=status live region; new toasts are announced"
+      ],
+      "support": "Widely available",
+      "added": "2026-12-01",
+      "path": "components/feedback/stacked-toasts",
+      "reel": {
+        "number": 8,
+        "date": "2026-12-30"
+      }
+    },
+    {
+      "id": "floating-labels",
+      "name": "Floating Labels",
+      "fa": "لیبل شناور و اعتبارسنجی با CSS",
+      "category": "forms",
+      "summary": "Inputs whose labels float up, with CSS-only validation colors.",
+      "techniques": [
+        ":placeholder-shown",
+        ":valid / :invalid",
+        "sibling selector +"
+      ],
+      "js": true,
+      "files": [
+        "index.html",
+        "style.css",
+        "script.js"
+      ],
+      "use_when": [
+        "Login, signup and contact forms",
+        "Compact forms where the label must stay visible after typing"
+      ],
+      "customize": [
+        "Brand color: #4f46e5",
+        "Valid and invalid border colors: #22c55e and #ef4444"
+      ],
+      "a11y": [
+        "The label wraps the input, so the floating text is the accessible name",
+        "placeholder is a single space and never replaces the label"
+      ],
+      "support": "Widely available",
+      "added": "2026-12-01",
+      "path": "components/forms/floating-labels",
+      "reel": {
+        "number": 4,
+        "date": "2026-12-16"
+      }
+    },
+    {
+      "id": "bento-grid",
+      "name": "Bento Grid",
+      "fa": "چیدمان Bento با grid-template-areas",
+      "category": "layout",
+      "summary": "Dashboard bento layout from grid-template-areas, remapped in small containers.",
+      "techniques": [
+        "grid-template-areas",
+        "@container",
+        "minmax()"
+      ],
+      "js": false,
+      "files": [
+        "index.html",
+        "style.css"
+      ],
+      "use_when": [
+        "Dashboards, feature overviews and portfolio sections"
+      ],
+      "customize": [
+        "Layout map: the grid-template-areas strings on .bento",
+        "Small layout: the @container rule; the parent must be a container (container-type)"
+      ],
+      "a11y": [
+        "Keep the DOM order meaningful; the grid map only changes visual order"
+      ],
+      "support": "Grid: widely available. Container queries: Baseline 2023",
+      "added": "2026-12-01",
+      "path": "components/layout/bento-grid",
+      "reel": {
+        "number": 7,
+        "date": "2026-12-26"
+      }
+    },
+    {
+      "id": "popover-share-sheet",
+      "name": "Popover Share Sheet",
+      "fa": "پنجره‌ی Share با Popover API",
+      "category": "overlays",
+      "summary": "Share sheet built with the Popover API and an entry animation.",
+      "techniques": [
+        "popover",
+        "popovertarget",
+        "@starting-style"
+      ],
+      "js": false,
+      "files": [
+        "index.html",
+        "style.css"
+      ],
+      "use_when": [
+        "Share menus, small action sheets and menus that close on outside click"
+      ],
+      "customize": [
+        "Targets: the links in .row (each sets its own --c color)",
+        "Animation: the transition on .sheet and the @starting-style block"
+      ],
+      "a11y": [
+        "Popover gives outside click and Esc dismissal for free",
+        "Each target is a real link with an aria-label"
+      ],
+      "support": "Popover API and @starting-style: Baseline 2024",
+      "added": "2026-12-01",
+      "path": "components/overlays/popover-share-sheet",
+      "reel": {
+        "number": 6,
+        "date": "2026-12-23"
+      }
+    }
+  ]
+}

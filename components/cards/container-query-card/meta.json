@@ -1,0 +1,30 @@
+{
+  "id": "container-query-card",
+  "name": "Container Query Card",
+  "fa": "کارتی که به جعبه‌ی خودش نگاه می‌کنه",
+  "category": "cards",
+  "summary": "A card that changes layout from the width of its container, not the screen.",
+  "techniques": [
+    "container-type",
+    "@container"
+  ],
+  "js": false,
+  "files": [
+    "index.html",
+    "style.css"
+  ],
+  "use_when": [
+    "A card that sits in slots of different widths (sidebar, main column, modal)",
+    "You want component-level responsiveness instead of page breakpoints"
+  ],
+  "customize": [
+    "Breakpoints: the two @container rules (320px and 460px)",
+    "Container: any parent with container-type: inline-size works; the animated .box is only for the demo",
+    "The inline script only prints the box width; drop it in production"
+  ],
+  "a11y": [
+    "The thumbnail is decorative; real images need alt text"
+  ],
+  "support": "Container size queries: Baseline 2023",
+  "added": "2026-12-01"
+}

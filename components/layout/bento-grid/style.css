@@ -1,0 +1,88 @@
+/* Demo stage: only centers the demo on the page */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+.stage {
+  height: 100vh;
+  height: 100dvh;
+  container-type: size;
+  overflow: hidden;
+  background: #f4f1ea;
+  display: grid;
+  place-items: center;
+  padding: 14px;
+  font-family: system-ui, sans-serif;
+}
+
+/* Component */
+
+.bento {
+  width: 100%;
+  max-width: 520px;
+  height: min(calc(100cqh - 28px), 440px);
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(3, minmax(0, 1fr));
+  grid-template-areas: "hero hero stat stat" "hero hero img chat" "list list img chat";
+}
+.b {
+  border-radius: 14px;
+  padding: 10px;
+  overflow: hidden;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  font-size: 13px;
+  color: #333;
+  transition: transform 0.25s;
+}
+.b:hover {
+  transform: translateY(-3px);
+}
+.b b {
+  font-size: 20px;
+  color: #111;
+}
+.hero {
+  grid-area: hero;
+  background: #1f1d1a;
+  color: #cfc9bd;
+}
+.hero small {
+  margin-bottom: auto;
+  opacity: 0.7;
+}
+.hero b {
+  font-size: 28px;
+  color: #f4f1ea;
+}
+.stat {
+  grid-area: stat;
+  background: #ffcf5c;
+}
+.img {
+  grid-area: img;
+  background: linear-gradient(160deg, #7cc4ff, #3a6ff7);
+  color: #fff;
+}
+.chat {
+  grid-area: chat;
+  background: #ff8a65;
+}
+.list {
+  grid-area: list;
+}
+@container (max-width:380px) {
+  .bento {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: repeat(3, minmax(0, 1fr));
+    grid-template-areas: "hero hero" "stat img" "list chat";
+  }
+}

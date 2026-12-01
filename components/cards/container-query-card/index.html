@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Container Query Card | Geek UI Lab</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="stage">
+      <p class="label">@container</p>
+
+      <div class="box" id="box">
+        <article class="card">
+          <div class="thumb"></div>
+          <div class="content">
+            <span class="tag">CSS</span>
+            <h2>Container Queries</h2>
+            <p>This card reads the width of its box, not the screen.</p>
+            <a href="#">Read more →</a>
+          </div>
+        </article>
+      </div>
+
+      <p class="width"><span id="w">0</span>px</p>
+      <p class="brand">geek.with.me</p>
+    </main>
+
+    <script>
+      // Only shows the box width on screen. The layout itself is pure CSS.
+      const box = document.getElementById("box");
+      const out = document.getElementById("w");
+      new ResizeObserver(([entry]) => {
+        out.textContent = Math.round(entry.contentRect.width);
+      }).observe(box);
+    </script>
+  </body>
+</html>

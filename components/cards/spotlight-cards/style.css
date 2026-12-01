@@ -1,0 +1,67 @@
+/* Demo stage: only centers the demo on the page */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+.stage {
+  height: 100vh;
+  height: 100dvh;
+  container-type: size;
+  overflow: hidden;
+  background: #0a0a0a;
+  display: grid;
+  place-items: center;
+  font-family: system-ui, sans-serif;
+}
+
+/* Component */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  width: min(520px, 92cqw);
+}
+.c {
+  position: relative;
+  border-radius: 14px;
+  padding: 18px 14px;
+  background: #161616;
+  color: #eee;
+  overflow: hidden;
+  border: 1px solid #262626;
+  min-height: 140px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+.c::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    200px circle at var(--x, 50%) var(--y, 50%),
+    #a78bfa66,
+    transparent 60%
+  );
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.grid:hover .c::before {
+  opacity: 1;
+}
+.c h4 {
+  margin: 0 0 4px;
+  position: relative;
+  font-size: 17px;
+}
+.c p {
+  margin: 0;
+  color: #a3a3a3;
+  font-size: 12px;
+  position: relative;
+}

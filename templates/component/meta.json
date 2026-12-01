@@ -1,0 +1,15 @@
+{
+  "id": "__ID__",
+  "name": "__NAME__",
+  "fa": "__FA__",
+  "category": "__CATEGORY__",
+  "summary": "__SUMMARY__",
+  "techniques": [],
+  "js": false,
+  "files": ["index.html", "style.css"],
+  "use_when": [],
+  "customize": [],
+  "a11y": [],
+  "support": "",
+  "added": "__DATE__"
+}

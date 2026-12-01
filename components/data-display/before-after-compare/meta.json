@@ -1,0 +1,30 @@
+{
+  "id": "before-after-compare",
+  "name": "Before/After Compare",
+  "fa": "مقایسه‌ی قبل و بعد",
+  "category": "data-display",
+  "summary": "Image compare slider powered by clip-path and a range input.",
+  "techniques": [
+    "clip-path: inset()",
+    "input[type=range]",
+    "custom properties"
+  ],
+  "js": true,
+  "files": [
+    "index.html",
+    "style.css",
+    "script.js"
+  ],
+  "use_when": [
+    "Before/after photos, theme previews, image edits"
+  ],
+  "customize": [
+    "Swap .day and .night backgrounds for real images (background-image or <img> with object-fit)",
+    "Start position: --p and the input value"
+  ],
+  "a11y": [
+    "A real range input: keyboard arrows and touch work; aria-label describes it"
+  ],
+  "support": "Widely available",
+  "added": "2026-12-01"
+}

@@ -1,0 +1,30 @@
+{
+  "id": "rotating-gradient-border",
+  "name": "Rotating Gradient Border",
+  "fa": "بوردر گرادیانی چرخان",
+  "category": "cards",
+  "summary": "A card with an animated conic-gradient border.",
+  "techniques": [
+    "conic-gradient",
+    "@keyframes",
+    "inset"
+  ],
+  "js": false,
+  "files": [
+    "index.html",
+    "style.css"
+  ],
+  "use_when": [
+    "Highlighting one plan, card or call to action"
+  ],
+  "customize": [
+    "Colors: the conic-gradient stops",
+    "Speed: 4s (1.2s on hover)",
+    "Border width: padding on .card"
+  ],
+  "a11y": [
+    "The spin stops for users who prefer reduced motion"
+  ],
+  "support": "Widely available",
+  "added": "2026-12-01"
+}

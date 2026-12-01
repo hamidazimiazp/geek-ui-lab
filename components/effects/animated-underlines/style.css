@@ -1,0 +1,59 @@
+/* Demo stage: only centers the demo on the page */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+.stage {
+  height: 100vh;
+  height: 100dvh;
+  container-type: size;
+  overflow: hidden;
+  background: #fffdf7;
+  display: grid;
+  place-content: center;
+  gap: 28px;
+  font-family: Georgia, serif;
+  text-align: center;
+}
+
+/* Component */
+
+.links {
+  display: flex;
+  gap: 26px;
+  justify-content: center;
+  font:
+    600 19px system-ui,
+    sans-serif;
+}
+a {
+  color: #111;
+  text-decoration: none;
+}
+.links a {
+  background: linear-gradient(#ff5470, #ff5470) no-repeat right bottom/0 3px;
+  transition: background-size 0.35s;
+}
+.links a:hover,
+.links a:focus-visible {
+  background-size: 100% 3px;
+  background-position: left bottom;
+}
+.para {
+  font-size: 18px;
+  max-width: 28ch;
+  margin: 0;
+  line-height: 1.7;
+}
+.para a {
+  background: linear-gradient(#ffd166, #ffd166) no-repeat left 92%/100% 28%;
+  transition: background-size 0.3s;
+}
+.para a:hover,
+.para a:focus-visible {
+  background-size: 100% 90%;
+}
