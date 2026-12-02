@@ -16,6 +16,7 @@ A card that changes layout from the width of its container, not the screen.
 
 ## Customize
 
+- The `.size` label under the card only shows which layout is active (small, medium, large); remove it in production
 - Breakpoints: the two @container rules (320px and 460px)
 - Container: any parent with container-type: inline-size works; the animated .box is only for the demo
 - The inline script only prints the box width; drop it in production
