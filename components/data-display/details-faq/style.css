@@ -21,6 +21,7 @@ body {
 /* Component */
 
 .faq {
+  interpolate-size: allow-keywords;
   width: min(420px, 90cqw);
   display: grid;
   gap: 8px;
@@ -52,8 +53,29 @@ summary::after {
   font-size: 20px;
   line-height: 1;
 }
+summary:focus-visible {
+  outline: 3px solid #f582ae;
+  outline-offset: 4px;
+  border-radius: 6px;
+}
 details[open] {
   background: #f3d2c1;
+}
+
+/* Smooth open/close where ::details-content is supported; elsewhere it just snaps */
+details::details-content {
+  block-size: 0;
+  overflow-y: clip;
+  transition: block-size 0.3s ease, content-visibility 0.3s allow-discrete;
+}
+details[open]::details-content {
+  block-size: auto;
+}
+@media (prefers-reduced-motion: reduce) {
+  details::details-content,
+  summary::after {
+    transition: none;
+  }
 }
 details[open] summary::after {
   rotate: 45deg;
