@@ -393,11 +393,12 @@
       "name": "Floating Labels",
       "fa": "لیبل شناور و اعتبارسنجی با CSS",
       "category": "forms",
-      "summary": "Inputs whose labels float up, with CSS-only validation colors.",
+      "summary": "Inputs whose labels float up, with CSS-only validation colors, a check mark and an error hint.",
       "techniques": [
         ":placeholder-shown",
-        ":valid / :invalid",
-        "sibling selector +"
+        ":user-invalid / :user-valid",
+        ":has()",
+        "sibling selector + ~"
       ],
       "js": true,
       "files": [
@@ -410,12 +411,15 @@
         "Compact forms where the label must stay visible after typing"
       ],
       "customize": [
-        "Brand color: #4f46e5",
-        "Valid and invalid border colors: #22c55e and #ef4444"
+        "Brand color: --brand (#4f46e5)",
+        "Valid and invalid colors: --ok (#16a34a) and --bad (#dc2626)",
+        "Hint text inside each .fl-hint"
       ],
       "a11y": [
         "The label wraps the input, so the floating text is the accessible name",
-        "placeholder is a single space and never replaces the label"
+        "placeholder is a single space and never replaces the label",
+        "The hint is linked with aria-describedby",
+        "Fields only turn red after the user has typed and left them (:user-invalid)"
       ],
       "support": "Widely available",
       "added": "2026-12-01",
