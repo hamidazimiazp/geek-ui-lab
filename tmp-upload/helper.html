@@ -1,0 +1,10 @@
+<!doctype html><meta charset="utf-8"><body>sending...<script>
+(async () => {
+  const base = location.href.replace(/helper\.html.*$/, '');
+  for (const [name, type] of [['reel-04.mp4', 'video/mp4'], ['cover-04.png', 'image/png']]) {
+    const b = await (await fetch(base + name)).blob();
+    window.opener.postMessage({ kind: 'gwm-file', name, blob: new Blob([b], { type }) }, 'https://www.instagram.com');
+  }
+  document.body.textContent = 'done';
+})();
+</script>
