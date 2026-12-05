@@ -9,15 +9,18 @@
   <body>
     <main class="stage">
       <form class="f">
+        <h1 class="f-title">Welcome back</h1>
         <label class="fl">
-          <input type="email" placeholder=" " required />
-          <span>Email address</span>
+          <input type="email" name="email" placeholder=" " required autocomplete="email" aria-describedby="email-hint" />
+          <span class="fl-label">Email address</span>
+          <small class="fl-hint" id="email-hint">Enter a valid email, like you@site.com</small>
         </label>
         <label class="fl">
-          <input type="password" placeholder=" " required minlength="6" />
-          <span>Password (6+)</span>
+          <input type="password" name="password" placeholder=" " required minlength="6" autocomplete="current-password" aria-describedby="pass-hint" />
+          <span class="fl-label">Password</span>
+          <small class="fl-hint" id="pass-hint">At least 6 characters</small>
         </label>
-        <button>Sign in</button>
+        <button class="f-btn">Sign in</button>
       </form>
     </main>
     <script src="script.js"></script>

@@ -19,6 +19,6 @@
 - [Logo Marquee](https://github.com/hamidazimiazp/geek-ui-lab/tree/master/components/effects/logo-marquee): Infinite logo strip with faded edges and pause on hover.
 - [CSS Counter Stepper](https://github.com/hamidazimiazp/geek-ui-lab/tree/master/components/feedback/css-counter-stepper): Checkout stepper numbered by CSS counters.
 - [Stacked Toasts](https://github.com/hamidazimiazp/geek-ui-lab/tree/master/components/feedback/stacked-toasts): Toast stack that fans out on hover, driven by one --i variable.
-- [Floating Labels](https://github.com/hamidazimiazp/geek-ui-lab/tree/master/components/forms/floating-labels): Inputs whose labels float up, with CSS-only validation colors.
+- [Floating Labels](https://github.com/hamidazimiazp/geek-ui-lab/tree/master/components/forms/floating-labels): Inputs whose labels float up, with CSS-only validation colors, a check mark and an error hint.
 - [Bento Grid](https://github.com/hamidazimiazp/geek-ui-lab/tree/master/components/layout/bento-grid): Dashboard bento layout from grid-template-areas, remapped in small containers.
 - [Popover Share Sheet](https://github.com/hamidazimiazp/geek-ui-lab/tree/master/components/overlays/popover-share-sheet): Share sheet built with the Popover API and an entry animation.

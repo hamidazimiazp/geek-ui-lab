@@ -21,58 +21,141 @@ body {
 /* Component */
 
 .f {
+  --brand: #4f46e5;
+  --ok: #16a34a;
+  --bad: #dc2626;
   display: grid;
-  gap: 12px;
-  width: min(300px, 86cqw);
+  gap: 14px;
+  width: min(340px, 88cqw);
+  padding: 28px;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 20px 50px -20px rgb(79 70 229 / 0.35);
 }
+.f-title {
+  margin: 0 0 6px;
+  font-size: 22px;
+  color: #111827;
+}
+
 .fl {
   position: relative;
   display: block;
 }
 .fl input {
   width: 100%;
-  box-sizing: border-box;
+  font: inherit;
   font-size: 16px;
-  padding: 20px 12px 6px;
-  border: 2px solid #c7d2fe;
-  border-radius: 10px;
+  padding: 22px 40px 8px 14px;
+  border: 2px solid #d1d5db;
+  border-radius: 12px;
   background: #fff;
   outline: none;
-  transition: border-color 0.2s;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
 }
-.fl span {
+
+/* The label sits inside the field like a placeholder... */
+.fl-label {
   position: absolute;
-  left: 12px;
-  top: 50%;
+  left: 14px;
+  top: 26px;
   translate: 0 -50%;
   color: #6b7280;
+  font-size: 16px;
   pointer-events: none;
-  transition: all 0.2s;
-  font-size: 15px;
+  transform-origin: left center;
+  transition:
+    top 0.2s,
+    scale 0.2s,
+    color 0.2s;
+}
+
+/* ...and floats up on focus, or once there is text.
+   placeholder=" " (one space) is what makes :placeholder-shown work. */
+.fl input:focus + .fl-label,
+.fl input:not(:placeholder-shown) + .fl-label {
+  top: 15px;
+  scale: 0.75;
+  color: var(--brand);
 }
 .fl input:focus {
-  border-color: #4f46e5;
+  border-color: var(--brand);
+  box-shadow: 0 0 0 4px rgb(79 70 229 / 0.15);
 }
-.fl input:focus + span,
-.fl input:not(:placeholder-shown) + span {
-  top: 13px;
-  font-size: 11px;
-  color: #4f46e5;
+
+/* Validation colors. :user-invalid waits until the user has typed and left
+   the field, so an empty form never starts out red. */
+.fl input:user-invalid {
+  border-color: var(--bad);
 }
-.fl input:not(:placeholder-shown):invalid {
-  border-color: #ef4444;
+.fl input:user-invalid + .fl-label {
+  color: var(--bad);
 }
-.fl input:not(:placeholder-shown):valid {
-  border-color: #22c55e;
+.fl input:user-valid {
+  border-color: var(--ok);
 }
-button {
-  padding: 12px;
+.fl input:user-valid + .fl-label {
+  color: var(--ok);
+}
+
+/* A check mark for valid fields */
+.fl::after {
+  content: "✓";
+  position: absolute;
+  right: 14px;
+  top: 26px;
+  translate: 0 -50%;
+  color: var(--ok);
+  font-weight: 700;
+  opacity: 0;
+  scale: 0.5;
+  transition:
+    opacity 0.2s,
+    scale 0.2s;
+}
+.fl:has(input:user-valid)::after {
+  opacity: 1;
+  scale: 1;
+}
+
+/* The hint slides open only while the field is invalid */
+.fl-hint {
+  display: block;
+  max-height: 0;
+  overflow: hidden;
+  color: var(--bad);
+  font-size: 13px;
+  transition:
+    max-height 0.2s,
+    padding-top 0.2s;
+}
+.fl input:user-invalid ~ .fl-hint {
+  max-height: 3em;
+  padding-top: 6px;
+}
+
+.f-btn {
+  margin-top: 4px;
+  padding: 14px;
   border: 0;
-  border-radius: 10px;
-  background: #4f46e5;
+  border-radius: 12px;
+  background: var(--brand);
   color: #fff;
   font:
-    600 15px system-ui,
+    600 16px system-ui,
     sans-serif;
   cursor: pointer;
+}
+.f-btn:focus-visible {
+  outline: 3px solid #a5b4fc;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fl *,
+  .fl::after {
+    transition: none;
+  }
 }
