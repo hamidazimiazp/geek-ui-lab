@@ -2,6 +2,8 @@
 
 > کارتی که به جعبه‌ی خودش نگاه می‌کنه
 
+**Live demo:** [open on CodePen](https://codepen.io/thegeekwithme/pen/vEmPjbN)
+
 A card that changes layout from the width of its container, not the screen.
 
 ## Key techniques

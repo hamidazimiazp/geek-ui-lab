@@ -2,6 +2,8 @@
 
 > آکاردئون سوالات متداول فقط با HTML
 
+**Live demo:** [open on CodePen](https://codepen.io/thegeekwithme/pen/PwmLeVb)
+
 Exclusive accordion with <details name>, zero JavaScript.
 
 ## Key techniques

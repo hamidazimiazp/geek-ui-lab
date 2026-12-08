@@ -97,8 +97,8 @@ const skillIndex = byCat(components).filter((c) => c.items.length).map((c) =>
 // README sections
 const readmeProgress = `**${components.length} ready** · ${reels.length - components.length} planned · ${categories.length} categories. Full plan: [docs/ROADMAP.md](docs/ROADMAP.md)`;
 const readmeComponents = byCat(components).filter((c) => c.items.length).map((c) =>
-  `### ${c.name} · ${c.fa}\n\n| Component | What you learn | JS |\n| --- | --- | --- |\n` +
-  c.items.map((x) => `| [${x.name}](${x.path}) | ${x.techniques.map((t) => `\`${t.replace(/\|/g, "\\|")}\``).join(", ")} | ${x.js ? "a few lines" : "none"} |`).join("\n")
+  `### ${c.name} · ${c.fa}\n\n| Component | What you learn | JS | Demo |\n| --- | --- | --- | --- |\n` +
+  c.items.map((x) => `| [${x.name}](${x.path}) | ${x.techniques.map((t) => `\`${t.replace(/\|/g, "\\|")}\``).join(", ")} | ${x.js ? "a few lines" : "none"} | ${x.codepen ? `[CodePen](${x.codepen})` : ""} |`).join("\n")
 ).join("\n\n");
 const readmeCategories = `| Category | Ready | Planned |\n| --- | --- | --- |\n` + categories.map((c) => {
   const all = reels.filter((r) => r.category === c.id);

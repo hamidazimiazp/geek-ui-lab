@@ -2,6 +2,8 @@
 
 > لیبل شناور و اعتبارسنجی با CSS
 
+**Live demo:** [open on CodePen](https://codepen.io/thegeekwithme/pen/EamMLrr)
+
 Inputs whose labels float up, with CSS-only validation colors, a check mark and an error hint.
 
 ## Key techniques

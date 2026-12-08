@@ -28,5 +28,6 @@
     "prefers-reduced-motion: dots sit still and never fly or scatter"
   ],
   "support": "Widely available (canvas 2D)",
+  "codepen": "https://codepen.io/thegeekwithme/pen/ogWVdVv",
   "added": "2026-12-08"
 }

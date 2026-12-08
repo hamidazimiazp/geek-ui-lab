@@ -98,6 +98,7 @@
         "The thumbnail is decorative; real images need alt text"
       ],
       "support": "Container size queries: Baseline 2023",
+      "codepen": "https://codepen.io/thegeekwithme/pen/vEmPjbN",
       "added": "2026-12-01",
       "path": "components/cards/container-query-card",
       "reel": {
@@ -133,6 +134,7 @@
         "The spin stops for users who prefer reduced motion"
       ],
       "support": "Widely available",
+      "codepen": "https://codepen.io/thegeekwithme/pen/qEmvYgz",
       "added": "2026-12-01",
       "path": "components/cards/rotating-gradient-border",
       "reel": {
@@ -169,6 +171,7 @@
         "Purely decorative; it adds no information, so keyboard users miss nothing"
       ],
       "support": "Widely available",
+      "codepen": "https://codepen.io/thegeekwithme/pen/yybwjZj",
       "added": "2026-12-01",
       "path": "components/cards/spotlight-cards",
       "reel": {
@@ -243,6 +246,7 @@
         "Visible focus ring on summary; animation turns off with prefers-reduced-motion"
       ],
       "support": "details[name] exclusive accordion: Baseline 2024. Older browsers simply allow several open panels. Smooth animation (::details-content, interpolate-size) is Chromium-only for now and degrades to an instant toggle",
+      "codepen": "https://codepen.io/thegeekwithme/pen/PwmLeVb",
       "added": "2026-12-01",
       "path": "components/data-display/details-faq",
       "reel": {
@@ -278,6 +282,7 @@
         "The effect also runs on :focus-visible for keyboard users"
       ],
       "support": "Widely available",
+      "codepen": "https://codepen.io/thegeekwithme/pen/JoNzvxq",
       "added": "2026-12-01",
       "path": "components/effects/animated-underlines",
       "reel": {
@@ -355,6 +360,7 @@
         "prefers-reduced-motion: dots sit still and never fly or scatter"
       ],
       "support": "Widely available (canvas 2D)",
+      "codepen": "https://codepen.io/thegeekwithme/pen/ogWVdVv",
       "added": "2026-12-08",
       "path": "components/effects/particle-text",
       "reel": null
@@ -463,6 +469,7 @@
         "Fields only turn red after the user has typed and left them (:user-invalid)"
       ],
       "support": "Widely available",
+      "codepen": "https://codepen.io/thegeekwithme/pen/EamMLrr",
       "added": "2026-12-01",
       "path": "components/forms/floating-labels",
       "reel": {

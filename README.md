@@ -3,6 +3,8 @@
 A categorized kit of modern UI components from the [@geek.with.me](https://www.instagram.com/geek.with.me/) reels.
 Plain HTML and CSS, a few lines of JavaScript only when it is really needed, no build step and no dependencies.
 
+Live demos: [codepen.io/thegeekwithme](https://codepen.io/thegeekwithme) · Telegram: [@thegeekwithme](https://t.me/thegeekwithme) · YouTube: [@thegeekwithme](https://www.youtube.com/@thegeekwithme)
+
 It works two ways:
 
 - **For people:** open a component folder, open `index.html`, read the code, copy what you need.
@@ -36,51 +38,51 @@ It works two ways:
 <!-- components:start -->
 ### Cards · کارت‌ها
 
-| Component | What you learn | JS |
-| --- | --- | --- |
-| [Container Query Card](components/cards/container-query-card) | `container-type`, `@container` | none |
-| [Rotating Gradient Border](components/cards/rotating-gradient-border) | `conic-gradient`, `@keyframes`, `inset` | none |
-| [Spotlight Cards](components/cards/spotlight-cards) | `radial-gradient`, `custom properties`, `pointermove` | a few lines |
+| Component | What you learn | JS | Demo |
+| --- | --- | --- | --- |
+| [Container Query Card](components/cards/container-query-card) | `container-type`, `@container` | none | [CodePen](https://codepen.io/thegeekwithme/pen/vEmPjbN) |
+| [Rotating Gradient Border](components/cards/rotating-gradient-border) | `conic-gradient`, `@keyframes`, `inset` | none | [CodePen](https://codepen.io/thegeekwithme/pen/qEmvYgz) |
+| [Spotlight Cards](components/cards/spotlight-cards) | `radial-gradient`, `custom properties`, `pointermove` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/yybwjZj) |
 
 ### Forms · فرم‌ها
 
-| Component | What you learn | JS |
-| --- | --- | --- |
-| [Floating Labels](components/forms/floating-labels) | `:placeholder-shown`, `:user-invalid / :user-valid`, `:has()`, `sibling selector + ~` | a few lines |
+| Component | What you learn | JS | Demo |
+| --- | --- | --- | --- |
+| [Floating Labels](components/forms/floating-labels) | `:placeholder-shown`, `:user-invalid / :user-valid`, `:has()`, `sibling selector + ~` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/EamMLrr) |
 
 ### Overlays · پاپ‌آپ و مودال
 
-| Component | What you learn | JS |
-| --- | --- | --- |
-| [Popover Share Sheet](components/overlays/popover-share-sheet) | `popover`, `popovertarget`, `@starting-style` | none |
+| Component | What you learn | JS | Demo |
+| --- | --- | --- | --- |
+| [Popover Share Sheet](components/overlays/popover-share-sheet) | `popover`, `popovertarget`, `@starting-style` | none |  |
 
 ### Feedback · بازخورد و وضعیت
 
-| Component | What you learn | JS |
-| --- | --- | --- |
-| [CSS Counter Stepper](components/feedback/css-counter-stepper) | `counter-reset`, `counter()`, `::before` | a few lines |
-| [Stacked Toasts](components/feedback/stacked-toasts) | `custom properties`, `calc()`, `transition` | none |
+| Component | What you learn | JS | Demo |
+| --- | --- | --- | --- |
+| [CSS Counter Stepper](components/feedback/css-counter-stepper) | `counter-reset`, `counter()`, `::before` | a few lines |  |
+| [Stacked Toasts](components/feedback/stacked-toasts) | `custom properties`, `calc()`, `transition` | none |  |
 
 ### Data display · نمایش داده
 
-| Component | What you learn | JS |
-| --- | --- | --- |
-| [Before/After Compare](components/data-display/before-after-compare) | `clip-path: inset()`, `input[type=range]`, `custom properties` | a few lines |
-| [Details FAQ](components/data-display/details-faq) | `<details name>`, `[open]`, `::details-content`, `interpolate-size` | none |
+| Component | What you learn | JS | Demo |
+| --- | --- | --- | --- |
+| [Before/After Compare](components/data-display/before-after-compare) | `clip-path: inset()`, `input[type=range]`, `custom properties` | a few lines |  |
+| [Details FAQ](components/data-display/details-faq) | `<details name>`, `[open]`, `::details-content`, `interpolate-size` | none | [CodePen](https://codepen.io/thegeekwithme/pen/PwmLeVb) |
 
 ### Layout · چیدمان
 
-| Component | What you learn | JS |
-| --- | --- | --- |
-| [Bento Grid](components/layout/bento-grid) | `grid-template-areas`, `@container`, `minmax()` | none |
+| Component | What you learn | JS | Demo |
+| --- | --- | --- | --- |
+| [Bento Grid](components/layout/bento-grid) | `grid-template-areas`, `@container`, `minmax()` | none |  |
 
 ### Effects · افکت‌ها
 
-| Component | What you learn | JS |
-| --- | --- | --- |
-| [Animated Underlines](components/effects/animated-underlines) | `background-size`, `linear-gradient`, `transition` | none |
-| [Logo Marquee](components/effects/logo-marquee) | `@keyframes`, `mask-image`, `animation-play-state` | none |
-| [Particle Text](components/effects/particle-text) | `canvas fillText`, `getImageData`, `spring physics`, `requestAnimationFrame` | a few lines |
+| Component | What you learn | JS | Demo |
+| --- | --- | --- | --- |
+| [Animated Underlines](components/effects/animated-underlines) | `background-size`, `linear-gradient`, `transition` | none | [CodePen](https://codepen.io/thegeekwithme/pen/JoNzvxq) |
+| [Logo Marquee](components/effects/logo-marquee) | `@keyframes`, `mask-image`, `animation-play-state` | none |  |
+| [Particle Text](components/effects/particle-text) | `canvas fillText`, `getImageData`, `spring physics`, `requestAnimationFrame` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/ogWVdVv) |
 <!-- components:end -->
 
 ## Use it with AI

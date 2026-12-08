@@ -2,6 +2,8 @@
 
 > بوردر گرادیانی چرخان
 
+**Live demo:** [open on CodePen](https://codepen.io/thegeekwithme/pen/qEmvYgz)
+
 A card with an animated conic-gradient border.
 
 ## Key techniques

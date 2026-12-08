@@ -2,6 +2,8 @@
 
 > متنی که از هزاران نقطه ساخته شده
 
+**Live demo:** [open on CodePen](https://codepen.io/thegeekwithme/pen/ogWVdVv)
+
 Text drawn as canvas particles that scatter from the pointer, spring back, and morph into a new word.
 
 ## How it works
