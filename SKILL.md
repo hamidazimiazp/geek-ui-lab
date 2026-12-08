@@ -40,7 +40,7 @@ A kit of small, framework-free UI components. Each one is a folder with plain `i
 
 ### Forms
 
-- `floating-labels` (components/forms/floating-labels): Inputs whose labels float up, with CSS-only validation colors.
+- `floating-labels` (components/forms/floating-labels): Inputs whose labels float up, with CSS-only validation colors, a check mark and an error hint.
 
 ### Overlays
 

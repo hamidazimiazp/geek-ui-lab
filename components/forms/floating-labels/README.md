@@ -2,13 +2,14 @@
 
 > لیبل شناور و اعتبارسنجی با CSS
 
-Inputs whose labels float up, with CSS-only validation colors.
+Inputs whose labels float up, with CSS-only validation colors, a check mark and an error hint.
 
 ## Key techniques
 
 - `:placeholder-shown`
-- `:valid / :invalid`
-- `sibling selector +`
+- `:user-invalid / :user-valid`
+- `:has()`
+- `sibling selector + ~`
 
 ## Use it when
 
@@ -17,13 +18,16 @@ Inputs whose labels float up, with CSS-only validation colors.
 
 ## Customize
 
-- Brand color: #4f46e5
-- Valid and invalid border colors: #22c55e and #ef4444
+- Brand color: --brand (#4f46e5)
+- Valid and invalid colors: --ok (#16a34a) and --bad (#dc2626)
+- Hint text inside each .fl-hint
 
 ## Accessibility
 
 - The label wraps the input, so the floating text is the accessible name
 - placeholder is a single space and never replaces the label
+- The hint is linked with aria-describedby
+- Fields only turn red after the user has typed and left them (:user-invalid)
 
 ## Browser support
 

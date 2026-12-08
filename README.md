@@ -46,7 +46,7 @@ It works two ways:
 
 | Component | What you learn | JS |
 | --- | --- | --- |
-| [Floating Labels](components/forms/floating-labels) | `:placeholder-shown`, `:valid / :invalid`, `sibling selector +` | a few lines |
+| [Floating Labels](components/forms/floating-labels) | `:placeholder-shown`, `:user-invalid / :user-valid`, `:has()`, `sibling selector + ~` | a few lines |
 
 ### Overlays · پاپ‌آپ و مودال
 
