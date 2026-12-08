@@ -66,7 +66,7 @@ It works two ways:
 | Component | What you learn | JS |
 | --- | --- | --- |
 | [Before/After Compare](components/data-display/before-after-compare) | `clip-path: inset()`, `input[type=range]`, `custom properties` | a few lines |
-| [Details FAQ](components/data-display/details-faq) | `<details name>`, `::marker`, `[open]` | none |
+| [Details FAQ](components/data-display/details-faq) | `<details name>`, `[open]`, `::details-content`, `interpolate-size` | none |
 
 ### Layout · چیدمان
 
