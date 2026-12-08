@@ -11,7 +11,7 @@ It works two ways:
 > کیت کامپوننت‌های رابط کاربری پیج geek.with.me. هر کامپوننت یک پوشه است: `index.html` رو باز کن و کد رو بخون. همین ریپو یک اسکیل هم هست که هوش مصنوعی‌ها (Claude، Codex، Gemini) می‌تونن نصبش کنن و از کامپوننت‌هاش استفاده کنن.
 
 <!-- progress:start -->
-**12 ready** · 42 planned · 10 categories. Full plan: [docs/ROADMAP.md](docs/ROADMAP.md)
+**13 ready** · 41 planned · 10 categories. Full plan: [docs/ROADMAP.md](docs/ROADMAP.md)
 <!-- progress:end -->
 
 ## Categories
@@ -27,7 +27,7 @@ It works two ways:
 | Feedback · بازخورد و وضعیت | 2 | 4 |
 | Data display · نمایش داده | 2 | 3 |
 | Layout · چیدمان | 1 | 4 |
-| Effects · افکت‌ها | 2 | 4 |
+| Effects · افکت‌ها | 3 | 4 |
 | Text · تایپوگرافی | 0 | 3 |
 <!-- categories:end -->
 
@@ -80,6 +80,7 @@ It works two ways:
 | --- | --- | --- |
 | [Animated Underlines](components/effects/animated-underlines) | `background-size`, `linear-gradient`, `transition` | none |
 | [Logo Marquee](components/effects/logo-marquee) | `@keyframes`, `mask-image`, `animation-play-state` | none |
+| [Particle Text](components/effects/particle-text) | `canvas fillText`, `getImageData`, `spring physics`, `requestAnimationFrame` | a few lines |
 <!-- components:end -->
 
 ## Use it with AI

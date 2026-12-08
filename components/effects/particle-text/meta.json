@@ -1,0 +1,32 @@
+{
+  "id": "particle-text",
+  "name": "Particle Text",
+  "fa": "متنی که از هزاران نقطه ساخته شده",
+  "category": "effects",
+  "summary": "Text drawn as canvas particles that scatter from the pointer, spring back, and morph into a new word.",
+  "techniques": [
+    "canvas fillText",
+    "getImageData",
+    "spring physics",
+    "requestAnimationFrame"
+  ],
+  "js": true,
+  "files": ["index.html", "style.css", "script.js"],
+  "use_when": [
+    "A hero title or 404 page that people want to play with",
+    "Morphing between short words, numbers or a logo mark"
+  ],
+  "customize": [
+    "Dot density: GAP in script.js (smaller = more dots, more CPU)",
+    "Push strength and range: RADIUS and the force factor in tick()",
+    "Colors: --pt-from and --pt-to on .particle-text",
+    "Words: the buttons in .pt-words, or call setText() yourself"
+  ],
+  "a11y": [
+    "The canvas has role=img and an aria-label that always holds the current word",
+    "Word buttons are real buttons with aria-pressed and a visible focus ring",
+    "prefers-reduced-motion: dots sit still and never fly or scatter"
+  ],
+  "support": "Widely available (canvas 2D)",
+  "added": "2026-12-08"
+}

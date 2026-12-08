@@ -17,6 +17,7 @@
 - [Details FAQ](https://github.com/hamidazimiazp/geek-ui-lab/tree/master/components/data-display/details-faq): Exclusive accordion with <details name>, zero JavaScript.
 - [Animated Underlines](https://github.com/hamidazimiazp/geek-ui-lab/tree/master/components/effects/animated-underlines): Link underlines drawn with background-size gradients.
 - [Logo Marquee](https://github.com/hamidazimiazp/geek-ui-lab/tree/master/components/effects/logo-marquee): Infinite logo strip with faded edges and pause on hover.
+- [Particle Text](https://github.com/hamidazimiazp/geek-ui-lab/tree/master/components/effects/particle-text): Text drawn as canvas particles that scatter from the pointer, spring back, and morph into a new word.
 - [CSS Counter Stepper](https://github.com/hamidazimiazp/geek-ui-lab/tree/master/components/feedback/css-counter-stepper): Checkout stepper numbered by CSS counters.
 - [Stacked Toasts](https://github.com/hamidazimiazp/geek-ui-lab/tree/master/components/feedback/stacked-toasts): Toast stack that fans out on hover, driven by one --i variable.
 - [Floating Labels](https://github.com/hamidazimiazp/geek-ui-lab/tree/master/components/forms/floating-labels): Inputs whose labels float up, with CSS-only validation colors.
