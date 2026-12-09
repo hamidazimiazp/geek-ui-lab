@@ -83,7 +83,7 @@ It works two ways:
 | [Animated Underlines](components/effects/animated-underlines) | `background-size`, `linear-gradient`, `transition` | none | [CodePen](https://codepen.io/thegeekwithme/pen/JoNzvxq) |
 | [Logo Marquee](components/effects/logo-marquee) | `@keyframes`, `mask-image`, `animation-play-state` | none |  |
 | [Particle Text](components/effects/particle-text) | `canvas fillText`, `getImageData`, `spring physics`, `requestAnimationFrame` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/ogWVdVv) |
-| [Tearable Cloth](components/effects/tearable-cloth) | `canvas 2D`, `Verlet integration`, `distance constraints`, `pointer events` | a few lines |  |
+| [Tearable Cloth](components/effects/tearable-cloth) | `canvas 2D`, `Verlet integration`, `distance constraints`, `pointer events` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/pvPYBqa) |
 <!-- components:end -->
 
 ## Use it with AI

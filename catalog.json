@@ -399,7 +399,7 @@
         "prefers-reduced-motion: no animation loop; the cloth is drawn at rest and only changes after an action"
       ],
       "support": "Widely available (canvas 2D, pointer events)",
-      "codepen": "",
+      "codepen": "https://codepen.io/thegeekwithme/pen/pvPYBqa",
       "added": "2026-12-09",
       "path": "components/effects/tearable-cloth",
       "reel": null

@@ -2,6 +2,8 @@
 
 > پارچه‌ای که با موس پاره می‌شه
 
+**Live demo:** [open on CodePen](https://codepen.io/thegeekwithme/pen/pvPYBqa)
+
 A hanging cloth mesh simulated with Verlet physics: drag to pull it, swipe fast to tear it apart.
 
 ## How it works
