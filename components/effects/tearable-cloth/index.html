@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tearable Cloth | Geek UI Lab</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="stage">
+      <div class="cloth">
+        <canvas class="cloth-canvas" role="img" aria-label="A hanging cloth mesh. Drag to pull it, swipe fast to tear it."></canvas>
+        <p class="cloth-hint">Drag to pull · swipe fast or hold Shift to tear</p>
+        <div class="cloth-actions">
+          <button type="button" data-action="cut">Cut it</button>
+          <button type="button" data-action="reset">Reset</button>
+        </div>
+      </div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

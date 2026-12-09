@@ -1,0 +1,33 @@
+{
+  "id": "tearable-cloth",
+  "name": "Tearable Cloth",
+  "fa": "پارچه‌ای که با موس پاره می‌شه",
+  "category": "effects",
+  "summary": "A hanging cloth mesh simulated with Verlet physics: drag to pull it, swipe fast to tear it apart.",
+  "techniques": [
+    "canvas 2D",
+    "Verlet integration",
+    "distance constraints",
+    "pointer events"
+  ],
+  "js": true,
+  "files": ["index.html", "style.css", "script.js"],
+  "use_when": [
+    "A playful hero, 404 or empty state that rewards the visitor for touching it",
+    "Teaching game-style physics with very little code"
+  ],
+  "customize": [
+    "Cloth size and detail: COLS and ROWS in script.js",
+    "Weight and stiffness: GRAVITY and ITERATIONS",
+    "How easily it tears: TEAR_AT and FAST_SWIPE",
+    "Colors: --cloth-top, --cloth-bottom and --cloth-pin on .cloth"
+  ],
+  "a11y": [
+    "The canvas has role=img and an aria-label that explains the interaction",
+    "Cut it and Reset are real buttons with a visible focus ring, so the demo works from the keyboard",
+    "prefers-reduced-motion: no animation loop; the cloth is drawn at rest and only changes after an action"
+  ],
+  "support": "Widely available (canvas 2D, pointer events)",
+  "codepen": "",
+  "added": "2026-12-09"
+}
