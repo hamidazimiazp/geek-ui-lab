@@ -324,7 +324,7 @@
         "prefers-reduced-motion: no animation loop and no idle drift; the bent grid is solved to rest and drawn once after each action"
       ],
       "support": "Widely available (canvas 2D, pointer events)",
-      "codepen": "",
+      "codepen": "https://codepen.io/thegeekwithme/pen/WbjWMNE",
       "added": "2026-12-11",
       "path": "components/effects/black-hole-grid",
       "reel": null
