@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Black Hole Grid | Geek UI Lab</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="stage">
+      <div class="warp">
+        <canvas
+          class="warp-canvas"
+          tabindex="0"
+          role="img"
+          aria-label="A grid that bends toward a black hole. Move the pointer or use the arrow keys to move it, click or press Enter for a shockwave."
+        ></canvas>
+        <p class="warp-hint">Move = gravity · click = shockwave</p>
+        <div class="warp-actions">
+          <button type="button" data-action="wave">Shockwave</button>
+          <button type="button" data-action="mass">Heavier</button>
+        </div>
+      </div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

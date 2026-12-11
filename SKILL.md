@@ -63,6 +63,7 @@ A kit of small, framework-free UI components. Each one is a folder with plain `i
 ### Effects
 
 - `animated-underlines` (components/effects/animated-underlines): Link underlines drawn with background-size gradients.
+- `black-hole-grid` (components/effects/black-hole-grid): A spacetime grid that bends toward a black hole under the pointer, with a click shockwave, built from gravity plus springs on a canvas.
 - `logo-marquee` (components/effects/logo-marquee): Infinite logo strip with faded edges and pause on hover.
 - `particle-text` (components/effects/particle-text): Text drawn as canvas particles that scatter from the pointer, spring back, and morph into a new word.
 - `tearable-cloth` (components/effects/tearable-cloth): A hanging cloth mesh simulated with Verlet physics: drag to pull it, swipe fast to tear it apart.

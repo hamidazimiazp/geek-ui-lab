@@ -13,7 +13,7 @@ It works two ways:
 > کیت کامپوننت‌های رابط کاربری پیج geek.with.me. هر کامپوننت یک پوشه است: `index.html` رو باز کن و کد رو بخون. همین ریپو یک اسکیل هم هست که هوش مصنوعی‌ها (Claude، Codex، Gemini) می‌تونن نصبش کنن و از کامپوننت‌هاش استفاده کنن.
 
 <!-- progress:start -->
-**14 ready** · 40 planned · 10 categories. Full plan: [docs/ROADMAP.md](docs/ROADMAP.md)
+**15 ready** · 39 planned · 10 categories. Full plan: [docs/ROADMAP.md](docs/ROADMAP.md)
 <!-- progress:end -->
 
 ## Categories
@@ -29,7 +29,7 @@ It works two ways:
 | Feedback · بازخورد و وضعیت | 2 | 4 |
 | Data display · نمایش داده | 2 | 3 |
 | Layout · چیدمان | 1 | 4 |
-| Effects · افکت‌ها | 4 | 4 |
+| Effects · افکت‌ها | 5 | 4 |
 | Text · تایپوگرافی | 0 | 3 |
 <!-- categories:end -->
 
@@ -81,6 +81,7 @@ It works two ways:
 | Component | What you learn | JS | Demo |
 | --- | --- | --- | --- |
 | [Animated Underlines](components/effects/animated-underlines) | `background-size`, `linear-gradient`, `transition` | none | [CodePen](https://codepen.io/thegeekwithme/pen/JoNzvxq) |
+| [Black Hole Grid](components/effects/black-hole-grid) | `canvas 2D`, `inverse-square gravity`, `spring physics`, `pointer and keyboard events` | a few lines |  |
 | [Logo Marquee](components/effects/logo-marquee) | `@keyframes`, `mask-image`, `animation-play-state` | none |  |
 | [Particle Text](components/effects/particle-text) | `canvas fillText`, `getImageData`, `spring physics`, `requestAnimationFrame` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/ogWVdVv) |
 | [Tearable Cloth](components/effects/tearable-cloth) | `canvas 2D`, `Verlet integration`, `distance constraints`, `pointer events` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/pvPYBqa) |

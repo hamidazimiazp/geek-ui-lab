@@ -3,7 +3,7 @@
   "description": "Modern, dependency-free UI components. Copy the markup inside <main class=\"stage\"> and the CSS under /* Component */.",
   "repository": "https://github.com/hamidazimiazp/geek-ui-lab",
   "counts": {
-    "ready": 14,
+    "ready": 15,
     "planned": 42
   },
   "categories": [
@@ -59,7 +59,7 @@
       "id": "effects",
       "name": "Effects",
       "fa": "افکت‌ها",
-      "count": 4
+      "count": 5
     },
     {
       "id": "text",
@@ -289,6 +289,45 @@
         "number": 5,
         "date": "2026-12-19"
       }
+    },
+    {
+      "id": "black-hole-grid",
+      "name": "Black Hole Grid",
+      "fa": "شبکه‌ای که سیاه‌چاله خمش می‌کنه",
+      "category": "effects",
+      "summary": "A spacetime grid that bends toward a black hole under the pointer, with a click shockwave, built from gravity plus springs on a canvas.",
+      "techniques": [
+        "canvas 2D",
+        "inverse-square gravity",
+        "spring physics",
+        "pointer and keyboard events"
+      ],
+      "js": true,
+      "files": [
+        "index.html",
+        "style.css",
+        "script.js"
+      ],
+      "use_when": [
+        "A space, science or dark-theme hero that reacts to the cursor",
+        "Teaching forces, springs and damping with a few lines of code"
+      ],
+      "customize": [
+        "Grid density: CELL in script.js",
+        "Pull strength and wobble: MASS, SPRING and DAMPING",
+        "Shockwave speed: WAVE_SPEED",
+        "Colors (hex): --warp-calm, --warp-hot and --warp-ring on .warp"
+      ],
+      "a11y": [
+        "The canvas has role=img, an aria-label and tabindex=0: arrow keys move the hole (Shift = faster), Enter or Space sends a shockwave",
+        "Shockwave and Heavier are real buttons with a visible focus ring",
+        "prefers-reduced-motion: no animation loop and no idle drift; the bent grid is solved to rest and drawn once after each action"
+      ],
+      "support": "Widely available (canvas 2D, pointer events)",
+      "codepen": "",
+      "added": "2026-12-11",
+      "path": "components/effects/black-hole-grid",
+      "reel": null
     },
     {
       "id": "logo-marquee",
