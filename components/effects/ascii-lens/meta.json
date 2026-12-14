@@ -12,7 +12,11 @@
     "getUserMedia"
   ],
   "js": true,
-  "files": ["index.html", "style.css", "script.js"],
+  "files": [
+    "index.html",
+    "style.css",
+    "script.js"
+  ],
   "use_when": [
     "A hacker, retro or terminal style hero that turns a portrait or product shot into text",
     "Teaching how images are just numbers: pixels, brightness and getImageData"
@@ -30,5 +34,6 @@
     "prefers-reduced-motion: no animation loop, no idle drift and no scrambled ring; the picture is drawn once after each action"
   ],
   "support": "Widely available (canvas 2D, pointer events); the webcam needs HTTPS and permission",
+  "codepen": "https://codepen.io/thegeekwithme/pen/qEmGNbN",
   "added": "2026-12-14"
 }

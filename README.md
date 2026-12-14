@@ -81,7 +81,7 @@ It works two ways:
 | Component | What you learn | JS | Demo |
 | --- | --- | --- | --- |
 | [Animated Underlines](components/effects/animated-underlines) | `background-size`, `linear-gradient`, `transition` | none | [CodePen](https://codepen.io/thegeekwithme/pen/JoNzvxq) |
-| [ASCII Lens](components/effects/ascii-lens) | `canvas 2D`, `getImageData`, `brightness to character ramp`, `clip path lens`, `getUserMedia` | a few lines |  |
+| [ASCII Lens](components/effects/ascii-lens) | `canvas 2D`, `getImageData`, `brightness to character ramp`, `clip path lens`, `getUserMedia` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/qEmGNbN) |
 | [Black Hole Grid](components/effects/black-hole-grid) | `canvas 2D`, `inverse-square gravity`, `spring physics`, `pointer and keyboard events` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/WbjWMNE) |
 | [Logo Marquee](components/effects/logo-marquee) | `@keyframes`, `mask-image`, `animation-play-state` | none |  |
 | [Particle Text](components/effects/particle-text) | `canvas fillText`, `getImageData`, `spring physics`, `requestAnimationFrame` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/ogWVdVv) |

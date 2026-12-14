@@ -2,6 +2,8 @@
 
 > عکسی که از حروف ساخته شده
 
+**Live demo:** [open on CodePen](https://codepen.io/thegeekwithme/pen/qEmGNbN)
+
 A photo, upload or live webcam redrawn as colored text characters on a canvas, with a round lens that reveals the real picture under the pointer.
 
 ## How it works

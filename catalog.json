@@ -326,6 +326,7 @@
         "prefers-reduced-motion: no animation loop, no idle drift and no scrambled ring; the picture is drawn once after each action"
       ],
       "support": "Widely available (canvas 2D, pointer events); the webcam needs HTTPS and permission",
+      "codepen": "https://codepen.io/thegeekwithme/pen/qEmGNbN",
       "added": "2026-12-14",
       "path": "components/effects/ascii-lens",
       "reel": null
