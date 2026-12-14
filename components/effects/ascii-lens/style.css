@@ -1,0 +1,81 @@
+/* Demo stage: only centers the demo on the page */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+.stage {
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: #0b0d12;
+  display: grid;
+  place-items: center;
+  font-family: system-ui, sans-serif;
+}
+
+/* Component */
+
+.ascii {
+  --ascii-from: #f472b6; /* character color on the left */
+  --ascii-to: #818cf8; /* character color on the right */
+  --ascii-bg: #07080c;
+  width: min(620px, 94vw);
+  display: grid;
+  gap: 12px;
+  justify-items: center;
+}
+.ascii-canvas {
+  width: 100%;
+  aspect-ratio: 1;
+  display: block;
+  border-radius: 20px;
+  background: var(--ascii-bg);
+  cursor: none;
+  touch-action: none; /* a finger moves the lens instead of scrolling */
+}
+.ascii-canvas:focus-visible {
+  outline: 2px solid var(--ascii-to);
+  outline-offset: 4px;
+}
+.ascii-hint {
+  margin: 0;
+  font: 500 13px/1.4 system-ui, sans-serif;
+  color: #7c8299;
+  text-align: center;
+}
+.ascii-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+.ascii-btn {
+  position: relative;
+  font: 600 15px/1 system-ui, sans-serif;
+  color: #c9cee0;
+  background: #151a25;
+  border: 1px solid #252b3a;
+  border-radius: 999px;
+  padding: 10px 18px;
+  cursor: pointer;
+}
+.ascii-btn:hover,
+.ascii-btn[aria-pressed="true"] {
+  border-color: var(--ascii-from);
+}
+.ascii-btn:focus-visible,
+.ascii-btn:focus-within {
+  outline: 2px solid var(--ascii-to);
+  outline-offset: 3px;
+}
+/* The file input stays in the tab order but is invisible; the label is the button. */
+.ascii-btn input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+  width: 100%;
+}

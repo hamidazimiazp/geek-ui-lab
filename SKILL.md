@@ -63,6 +63,7 @@ A kit of small, framework-free UI components. Each one is a folder with plain `i
 ### Effects
 
 - `animated-underlines` (components/effects/animated-underlines): Link underlines drawn with background-size gradients.
+- `ascii-lens` (components/effects/ascii-lens): A photo, upload or live webcam redrawn as colored text characters on a canvas, with a round lens that reveals the real picture under the pointer.
 - `black-hole-grid` (components/effects/black-hole-grid): A spacetime grid that bends toward a black hole under the pointer, with a click shockwave, built from gravity plus springs on a canvas.
 - `logo-marquee` (components/effects/logo-marquee): Infinite logo strip with faded edges and pause on hover.
 - `particle-text` (components/effects/particle-text): Text drawn as canvas particles that scatter from the pointer, spring back, and morph into a new word.

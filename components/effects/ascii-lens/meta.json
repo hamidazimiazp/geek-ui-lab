@@ -1,0 +1,34 @@
+{
+  "id": "ascii-lens",
+  "name": "ASCII Lens",
+  "fa": "عکسی که از حروف ساخته شده",
+  "category": "effects",
+  "summary": "A photo, upload or live webcam redrawn as colored text characters on a canvas, with a round lens that reveals the real picture under the pointer.",
+  "techniques": [
+    "canvas 2D",
+    "getImageData",
+    "brightness to character ramp",
+    "clip path lens",
+    "getUserMedia"
+  ],
+  "js": true,
+  "files": ["index.html", "style.css", "script.js"],
+  "use_when": [
+    "A hacker, retro or terminal style hero that turns a portrait or product shot into text",
+    "Teaching how images are just numbers: pixels, brightness and getImageData"
+  ],
+  "customize": [
+    "Sharpness: CELLS in script.js (characters per row)",
+    "Shading: RAMP, the characters from dark to bright",
+    "Lens size and scramble ring: LENS and NOISE",
+    "Your picture: set source to any <img>, <video> or <canvas>",
+    "Colors (hex): --ascii-from, --ascii-to and --ascii-bg on .ascii"
+  ],
+  "a11y": [
+    "The canvas has role=img, an aria-label and tabindex=0: arrow keys move the lens (Shift = faster), + and - change its size",
+    "Your photo, Webcam and Invert are real controls with a visible focus ring; Webcam and Invert expose aria-pressed",
+    "prefers-reduced-motion: no animation loop, no idle drift and no scrambled ring; the picture is drawn once after each action"
+  ],
+  "support": "Widely available (canvas 2D, pointer events); the webcam needs HTTPS and permission",
+  "added": "2026-12-14"
+}

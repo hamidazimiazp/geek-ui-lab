@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ASCII Lens | Geek UI Lab</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="stage">
+      <div class="ascii">
+        <canvas
+          class="ascii-canvas"
+          tabindex="0"
+          role="img"
+          aria-label="A picture drawn only with text characters. A round lens shows the real picture underneath. Move the pointer or use the arrow keys to move the lens, plus and minus change its size."
+        ></canvas>
+        <p class="ascii-hint">Move the lens to see the real picture</p>
+        <div class="ascii-actions">
+          <label class="ascii-btn">
+            Your photo
+            <input type="file" accept="image/*" data-action="file" />
+          </label>
+          <button type="button" class="ascii-btn" data-action="camera">Webcam</button>
+          <button type="button" class="ascii-btn" data-action="invert">Invert</button>
+        </div>
+      </div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
