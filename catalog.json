@@ -143,7 +143,7 @@
         "Decorative foil and glare layers are aria-hidden"
       ],
       "support": "Widely available (3D transforms, mix-blend-mode, pointer events); gyroscope on phones, iOS asks for permission",
-      "codepen": "",
+      "codepen": "https://codepen.io/thegeekwithme/pen/jEmorgE",
       "added": "2026-12-14",
       "path": "components/cards/holo-card",
       "reel": null
@@ -410,7 +410,7 @@
         "The microphone is only measured, never played back, so there is no feedback loop"
       ],
       "support": "Widely available (Web Audio API, canvas 2D); the microphone needs HTTPS and permission",
-      "codepen": "",
+      "codepen": "https://codepen.io/thegeekwithme/pen/bNWyePP",
       "added": "2026-12-14",
       "path": "components/effects/audio-visualizer",
       "reel": null

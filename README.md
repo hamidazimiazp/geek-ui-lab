@@ -41,7 +41,7 @@ It works two ways:
 | Component | What you learn | JS | Demo |
 | --- | --- | --- | --- |
 | [Container Query Card](components/cards/container-query-card) | `container-type`, `@container` | none | [CodePen](https://codepen.io/thegeekwithme/pen/vEmPjbN) |
-| [Holographic Card](components/cards/holo-card) | `CSS 3D transforms (perspective, rotateX/Y)`, `CSS custom properties from JS`, `mix-blend-mode color-dodge`, `repeating-linear-gradient foil`, `pointer events`, `DeviceOrientation` | a few lines |  |
+| [Holographic Card](components/cards/holo-card) | `CSS 3D transforms (perspective, rotateX/Y)`, `CSS custom properties from JS`, `mix-blend-mode color-dodge`, `repeating-linear-gradient foil`, `pointer events`, `DeviceOrientation` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/jEmorgE) |
 | [Rotating Gradient Border](components/cards/rotating-gradient-border) | `conic-gradient`, `@keyframes`, `inset` | none | [CodePen](https://codepen.io/thegeekwithme/pen/qEmvYgz) |
 | [Spotlight Cards](components/cards/spotlight-cards) | `radial-gradient`, `custom properties`, `pointermove` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/yybwjZj) |
 
@@ -83,7 +83,7 @@ It works two ways:
 | --- | --- | --- | --- |
 | [Animated Underlines](components/effects/animated-underlines) | `background-size`, `linear-gradient`, `transition` | none | [CodePen](https://codepen.io/thegeekwithme/pen/JoNzvxq) |
 | [ASCII Lens](components/effects/ascii-lens) | `canvas 2D`, `getImageData`, `brightness to character ramp`, `clip path lens`, `getUserMedia` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/qEmGNbN) |
-| [Audio Visualizer](components/effects/audio-visualizer) | `Web Audio API`, `AnalyserNode`, `FFT getByteFrequencyData`, `getByteTimeDomainData`, `canvas 2D`, `getUserMedia` | a few lines |  |
+| [Audio Visualizer](components/effects/audio-visualizer) | `Web Audio API`, `AnalyserNode`, `FFT getByteFrequencyData`, `getByteTimeDomainData`, `canvas 2D`, `getUserMedia` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/bNWyePP) |
 | [Black Hole Grid](components/effects/black-hole-grid) | `canvas 2D`, `inverse-square gravity`, `spring physics`, `pointer and keyboard events` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/WbjWMNE) |
 | [Logo Marquee](components/effects/logo-marquee) | `@keyframes`, `mask-image`, `animation-play-state` | none |  |
 | [Particle Text](components/effects/particle-text) | `canvas fillText`, `getImageData`, `spring physics`, `requestAnimationFrame` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/ogWVdVv) |

@@ -2,6 +2,8 @@
 
 > کارت هولوگرافیک سه‌بعدی
 
+**Live demo:** [open on CodePen](https://codepen.io/thegeekwithme/pen/jEmorgE)
+
 A trading-card style card that tilts in 3D toward the pointer (or the phone's gyroscope) while a rainbow foil and a glare slide across it.
 
 ## How it works

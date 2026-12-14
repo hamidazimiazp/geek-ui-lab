@@ -2,6 +2,8 @@
 
 > موزیکی که می‌شه دیدش
 
+**Live demo:** [open on CodePen](https://codepen.io/thegeekwithme/pen/bNWyePP)
+
 A circular visualizer that turns any sound (a built-in beat, your own song or the microphone) into bars around a ring, with a waveform and a core that pulses with the bass.
 
 ## How it works

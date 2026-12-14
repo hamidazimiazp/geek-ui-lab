@@ -35,6 +35,6 @@
     "The microphone is only measured, never played back, so there is no feedback loop"
   ],
   "support": "Widely available (Web Audio API, canvas 2D); the microphone needs HTTPS and permission",
-  "codepen": "",
+  "codepen": "https://codepen.io/thegeekwithme/pen/bNWyePP",
   "added": "2026-12-14"
 }
