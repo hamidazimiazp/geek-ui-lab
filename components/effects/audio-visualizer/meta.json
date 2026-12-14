@@ -1,0 +1,40 @@
+{
+  "id": "audio-visualizer",
+  "name": "Audio Visualizer",
+  "fa": "موزیکی که می‌شه دیدش",
+  "category": "effects",
+  "summary": "A circular visualizer that turns any sound (a built-in beat, your own song or the microphone) into bars around a ring, with a waveform and a core that pulses with the bass.",
+  "techniques": [
+    "Web Audio API",
+    "AnalyserNode",
+    "FFT getByteFrequencyData",
+    "getByteTimeDomainData",
+    "canvas 2D",
+    "getUserMedia"
+  ],
+  "js": true,
+  "files": [
+    "index.html",
+    "style.css",
+    "script.js"
+  ],
+  "use_when": [
+    "A music player, podcast or voice-recording UI that should feel alive",
+    "Teaching that sound is just numbers: frequencies and samples from an AnalyserNode"
+  ],
+  "customize": [
+    "Number of bars: BARS in script.js",
+    "Detail: FFT (analyser size, a power of two)",
+    "Colors (hex): --viz-from (bass) and --viz-to (treble) on .viz",
+    "Your sound: connect any AudioNode (audio element, mic, oscillator) to the analyser"
+  ],
+  "a11y": [
+    "The canvas has role=img and an aria-label; a live status line says what is playing",
+    "Play beat and Microphone are real buttons with aria-pressed; the song picker is a labeled file input; all have a visible focus ring",
+    "prefers-reduced-motion: the center no longer pulses and the analyser smooths more, so bars move gently",
+    "The microphone is only measured, never played back, so there is no feedback loop"
+  ],
+  "support": "Widely available (Web Audio API, canvas 2D); the microphone needs HTTPS and permission",
+  "codepen": "",
+  "added": "2026-12-14"
+}

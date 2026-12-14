@@ -1,0 +1,40 @@
+{
+  "id": "holo-card",
+  "name": "Holographic Card",
+  "fa": "کارت هولوگرافیک سه‌بعدی",
+  "category": "cards",
+  "summary": "A trading-card style card that tilts in 3D toward the pointer (or the phone's gyroscope) while a rainbow foil and a glare slide across it.",
+  "techniques": [
+    "CSS 3D transforms (perspective, rotateX/Y)",
+    "CSS custom properties from JS",
+    "mix-blend-mode color-dodge",
+    "repeating-linear-gradient foil",
+    "pointer events",
+    "DeviceOrientation"
+  ],
+  "js": true,
+  "files": [
+    "index.html",
+    "style.css",
+    "script.js"
+  ],
+  "use_when": [
+    "A premium product, membership or NFT-style collectible card",
+    "Pricing tiers or achievements that should feel special to touch"
+  ],
+  "customize": [
+    "Tilt strength: MAX in script.js and perspective on .holo-wrap",
+    "Foil colors: the stops of the first repeating-linear-gradient in .holo-foil",
+    "Foil strength: opacity and filter on .holo-foil",
+    "Card content: anything inside .holo-face"
+  ],
+  "a11y": [
+    "The card is focusable with an aria-label; arrow keys tilt it, Escape resets it",
+    "Visible focus ring on the card",
+    "prefers-reduced-motion: no 3D tilt and no easing; the foil still follows the pointer",
+    "Decorative foil and glare layers are aria-hidden"
+  ],
+  "support": "Widely available (3D transforms, mix-blend-mode, pointer events); gyroscope on phones, iOS asks for permission",
+  "codepen": "",
+  "added": "2026-12-14"
+}

@@ -35,6 +35,7 @@ A kit of small, framework-free UI components. Each one is a folder with plain `i
 ### Cards
 
 - `container-query-card` (components/cards/container-query-card): A card that changes layout from the width of its container, not the screen.
+- `holo-card` (components/cards/holo-card): A trading-card style card that tilts in 3D toward the pointer (or the phone's gyroscope) while a rainbow foil and a glare slide across it.
 - `rotating-gradient-border` (components/cards/rotating-gradient-border): A card with an animated conic-gradient border.
 - `spotlight-cards` (components/cards/spotlight-cards): Dark cards with a radial light that follows the pointer across the grid.
 
@@ -64,6 +65,7 @@ A kit of small, framework-free UI components. Each one is a folder with plain `i
 
 - `animated-underlines` (components/effects/animated-underlines): Link underlines drawn with background-size gradients.
 - `ascii-lens` (components/effects/ascii-lens): A photo, upload or live webcam redrawn as colored text characters on a canvas, with a round lens that reveals the real picture under the pointer.
+- `audio-visualizer` (components/effects/audio-visualizer): A circular visualizer that turns any sound (a built-in beat, your own song or the microphone) into bars around a ring, with a waveform and a core that pulses with the bass.
 - `black-hole-grid` (components/effects/black-hole-grid): A spacetime grid that bends toward a black hole under the pointer, with a click shockwave, built from gravity plus springs on a canvas.
 - `logo-marquee` (components/effects/logo-marquee): Infinite logo strip with faded edges and pause on hover.
 - `particle-text` (components/effects/particle-text): Text drawn as canvas particles that scatter from the pointer, spring back, and morph into a new word.

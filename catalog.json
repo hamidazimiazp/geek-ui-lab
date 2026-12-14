@@ -3,7 +3,7 @@
   "description": "Modern, dependency-free UI components. Copy the markup inside <main class=\"stage\"> and the CSS under /* Component */.",
   "repository": "https://github.com/hamidazimiazp/geek-ui-lab",
   "counts": {
-    "ready": 16,
+    "ready": 18,
     "planned": 42
   },
   "categories": [
@@ -17,7 +17,7 @@
       "id": "cards",
       "name": "Cards",
       "fa": "کارت‌ها",
-      "count": 3
+      "count": 4
     },
     {
       "id": "forms",
@@ -59,7 +59,7 @@
       "id": "effects",
       "name": "Effects",
       "fa": "افکت‌ها",
-      "count": 6
+      "count": 7
     },
     {
       "id": "text",
@@ -105,6 +105,48 @@
         "number": 1,
         "date": "2026-12-05"
       }
+    },
+    {
+      "id": "holo-card",
+      "name": "Holographic Card",
+      "fa": "کارت هولوگرافیک سه‌بعدی",
+      "category": "cards",
+      "summary": "A trading-card style card that tilts in 3D toward the pointer (or the phone's gyroscope) while a rainbow foil and a glare slide across it.",
+      "techniques": [
+        "CSS 3D transforms (perspective, rotateX/Y)",
+        "CSS custom properties from JS",
+        "mix-blend-mode color-dodge",
+        "repeating-linear-gradient foil",
+        "pointer events",
+        "DeviceOrientation"
+      ],
+      "js": true,
+      "files": [
+        "index.html",
+        "style.css",
+        "script.js"
+      ],
+      "use_when": [
+        "A premium product, membership or NFT-style collectible card",
+        "Pricing tiers or achievements that should feel special to touch"
+      ],
+      "customize": [
+        "Tilt strength: MAX in script.js and perspective on .holo-wrap",
+        "Foil colors: the stops of the first repeating-linear-gradient in .holo-foil",
+        "Foil strength: opacity and filter on .holo-foil",
+        "Card content: anything inside .holo-face"
+      ],
+      "a11y": [
+        "The card is focusable with an aria-label; arrow keys tilt it, Escape resets it",
+        "Visible focus ring on the card",
+        "prefers-reduced-motion: no 3D tilt and no easing; the foil still follows the pointer",
+        "Decorative foil and glare layers are aria-hidden"
+      ],
+      "support": "Widely available (3D transforms, mix-blend-mode, pointer events); gyroscope on phones, iOS asks for permission",
+      "codepen": "",
+      "added": "2026-12-14",
+      "path": "components/cards/holo-card",
+      "reel": null
     },
     {
       "id": "rotating-gradient-border",
@@ -329,6 +371,48 @@
       "codepen": "https://codepen.io/thegeekwithme/pen/qEmGNbN",
       "added": "2026-12-14",
       "path": "components/effects/ascii-lens",
+      "reel": null
+    },
+    {
+      "id": "audio-visualizer",
+      "name": "Audio Visualizer",
+      "fa": "موزیکی که می‌شه دیدش",
+      "category": "effects",
+      "summary": "A circular visualizer that turns any sound (a built-in beat, your own song or the microphone) into bars around a ring, with a waveform and a core that pulses with the bass.",
+      "techniques": [
+        "Web Audio API",
+        "AnalyserNode",
+        "FFT getByteFrequencyData",
+        "getByteTimeDomainData",
+        "canvas 2D",
+        "getUserMedia"
+      ],
+      "js": true,
+      "files": [
+        "index.html",
+        "style.css",
+        "script.js"
+      ],
+      "use_when": [
+        "A music player, podcast or voice-recording UI that should feel alive",
+        "Teaching that sound is just numbers: frequencies and samples from an AnalyserNode"
+      ],
+      "customize": [
+        "Number of bars: BARS in script.js",
+        "Detail: FFT (analyser size, a power of two)",
+        "Colors (hex): --viz-from (bass) and --viz-to (treble) on .viz",
+        "Your sound: connect any AudioNode (audio element, mic, oscillator) to the analyser"
+      ],
+      "a11y": [
+        "The canvas has role=img and an aria-label; a live status line says what is playing",
+        "Play beat and Microphone are real buttons with aria-pressed; the song picker is a labeled file input; all have a visible focus ring",
+        "prefers-reduced-motion: the center no longer pulses and the analyser smooths more, so bars move gently",
+        "The microphone is only measured, never played back, so there is no feedback loop"
+      ],
+      "support": "Widely available (Web Audio API, canvas 2D); the microphone needs HTTPS and permission",
+      "codepen": "",
+      "added": "2026-12-14",
+      "path": "components/effects/audio-visualizer",
       "reel": null
     },
     {

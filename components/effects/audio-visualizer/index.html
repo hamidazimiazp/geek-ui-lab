@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Audio Visualizer | Geek UI Lab</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="stage">
+      <div class="viz">
+        <canvas
+          class="viz-canvas"
+          role="img"
+          aria-label="Circular audio visualizer: bars around a ring grow with each frequency of the sound, and the center pulses with the bass."
+        ></canvas>
+        <p class="viz-status" aria-live="polite">Press Play beat, pick a song or use your mic</p>
+        <div class="viz-actions">
+          <button type="button" class="viz-btn" data-action="beat" aria-pressed="false">Play beat</button>
+          <label class="viz-btn">
+            Your song
+            <input type="file" accept="audio/*" data-action="file" />
+          </label>
+          <button type="button" class="viz-btn" data-action="mic" aria-pressed="false">Microphone</button>
+        </div>
+        <audio class="viz-audio" controls hidden></audio>
+      </div>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

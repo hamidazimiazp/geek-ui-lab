@@ -13,7 +13,7 @@ It works two ways:
 > کیت کامپوننت‌های رابط کاربری پیج geek.with.me. هر کامپوننت یک پوشه است: `index.html` رو باز کن و کد رو بخون. همین ریپو یک اسکیل هم هست که هوش مصنوعی‌ها (Claude، Codex، Gemini) می‌تونن نصبش کنن و از کامپوننت‌هاش استفاده کنن.
 
 <!-- progress:start -->
-**16 ready** · 38 planned · 10 categories. Full plan: [docs/ROADMAP.md](docs/ROADMAP.md)
+**18 ready** · 36 planned · 10 categories. Full plan: [docs/ROADMAP.md](docs/ROADMAP.md)
 <!-- progress:end -->
 
 ## Categories
@@ -22,14 +22,14 @@ It works two ways:
 | Category | Ready | Planned |
 | --- | --- | --- |
 | Buttons · دکمه‌ها | 0 | 6 |
-| Cards · کارت‌ها | 3 | 3 |
+| Cards · کارت‌ها | 4 | 3 |
 | Forms · فرم‌ها | 1 | 6 |
 | Navigation · ناوبری | 0 | 5 |
 | Overlays · پاپ‌آپ و مودال | 1 | 4 |
 | Feedback · بازخورد و وضعیت | 2 | 4 |
 | Data display · نمایش داده | 2 | 3 |
 | Layout · چیدمان | 1 | 4 |
-| Effects · افکت‌ها | 6 | 4 |
+| Effects · افکت‌ها | 7 | 4 |
 | Text · تایپوگرافی | 0 | 3 |
 <!-- categories:end -->
 
@@ -41,6 +41,7 @@ It works two ways:
 | Component | What you learn | JS | Demo |
 | --- | --- | --- | --- |
 | [Container Query Card](components/cards/container-query-card) | `container-type`, `@container` | none | [CodePen](https://codepen.io/thegeekwithme/pen/vEmPjbN) |
+| [Holographic Card](components/cards/holo-card) | `CSS 3D transforms (perspective, rotateX/Y)`, `CSS custom properties from JS`, `mix-blend-mode color-dodge`, `repeating-linear-gradient foil`, `pointer events`, `DeviceOrientation` | a few lines |  |
 | [Rotating Gradient Border](components/cards/rotating-gradient-border) | `conic-gradient`, `@keyframes`, `inset` | none | [CodePen](https://codepen.io/thegeekwithme/pen/qEmvYgz) |
 | [Spotlight Cards](components/cards/spotlight-cards) | `radial-gradient`, `custom properties`, `pointermove` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/yybwjZj) |
 
@@ -82,6 +83,7 @@ It works two ways:
 | --- | --- | --- | --- |
 | [Animated Underlines](components/effects/animated-underlines) | `background-size`, `linear-gradient`, `transition` | none | [CodePen](https://codepen.io/thegeekwithme/pen/JoNzvxq) |
 | [ASCII Lens](components/effects/ascii-lens) | `canvas 2D`, `getImageData`, `brightness to character ramp`, `clip path lens`, `getUserMedia` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/qEmGNbN) |
+| [Audio Visualizer](components/effects/audio-visualizer) | `Web Audio API`, `AnalyserNode`, `FFT getByteFrequencyData`, `getByteTimeDomainData`, `canvas 2D`, `getUserMedia` | a few lines |  |
 | [Black Hole Grid](components/effects/black-hole-grid) | `canvas 2D`, `inverse-square gravity`, `spring physics`, `pointer and keyboard events` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/WbjWMNE) |
 | [Logo Marquee](components/effects/logo-marquee) | `@keyframes`, `mask-image`, `animation-play-state` | none |  |
 | [Particle Text](components/effects/particle-text) | `canvas fillText`, `getImageData`, `spring physics`, `requestAnimationFrame` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/ogWVdVv) |

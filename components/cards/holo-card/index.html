@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Holographic Card | Geek UI Lab</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="stage">
+      <div class="holo-wrap">
+        <article
+          class="holo"
+          tabindex="0"
+          aria-label="Holographic card: Geek UI Lab, rare holo number 12. Move the pointer over it or use the arrow keys to tilt it."
+        >
+          <div class="holo-face">
+            <header class="holo-head">
+              <span>GEEK UI LAB</span>
+              <span>★ 12</span>
+            </header>
+            <div class="holo-art" aria-hidden="true">
+              <svg viewBox="0 0 100 100">
+                <polygon points="50,6 90,28 90,72 50,94 10,72 10,28" />
+                <polygon points="50,22 76,37 76,63 50,78 24,63 24,37" />
+                <text x="50" y="58">&lt;/&gt;</text>
+              </svg>
+            </div>
+            <h2 class="holo-name">Rare Holo</h2>
+            <p class="holo-text">CSS 3D + pointer events. The foil is only gradients and blend modes.</p>
+          </div>
+          <div class="holo-foil" aria-hidden="true"></div>
+          <div class="holo-glare" aria-hidden="true"></div>
+        </article>
+      </div>
+      <button type="button" class="holo-gyro" hidden>Tilt with your phone</button>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
