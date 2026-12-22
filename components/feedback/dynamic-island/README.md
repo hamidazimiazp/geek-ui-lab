@@ -2,6 +2,8 @@
 
 > کپسول زنده مثل Dynamic Island آیفون
 
+**Live demo:** [open on CodePen](https://codepen.io/thegeekwithme/pen/bNWXEOb)
+
 A black pill that springs into any size to show music, a call or a finished task, and splits into two blobs like a drop of water.
 
 ## How it works

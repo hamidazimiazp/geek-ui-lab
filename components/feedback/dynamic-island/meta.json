@@ -33,6 +33,6 @@
     "prefers-reduced-motion: the island switches instantly, no spring and no looping bars"
   ],
   "support": "Baseline since December 2023 (linear() easing); SVG filters on HTML work in all modern browsers",
-  "codepen": "",
+  "codepen": "https://codepen.io/thegeekwithme/pen/bNWXEOb",
   "added": "2026-12-22"
 }

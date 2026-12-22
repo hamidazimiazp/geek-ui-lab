@@ -62,7 +62,7 @@ It works two ways:
 | Component | What you learn | JS | Demo |
 | --- | --- | --- | --- |
 | [CSS Counter Stepper](components/feedback/css-counter-stepper) | `counter-reset`, `counter()`, `::before` | a few lines |  |
-| [Dynamic Island](components/feedback/dynamic-island) | `CSS linear() spring easing`, `offsetWidth / offsetHeight measuring`, `SVG goo filter (feGaussianBlur + feColorMatrix)`, `blur + scale crossfade`, `CSS custom properties from JS` | a few lines |  |
+| [Dynamic Island](components/feedback/dynamic-island) | `CSS linear() spring easing`, `offsetWidth / offsetHeight measuring`, `SVG goo filter (feGaussianBlur + feColorMatrix)`, `blur + scale crossfade`, `CSS custom properties from JS` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/bNWXEOb) |
 | [Stacked Toasts](components/feedback/stacked-toasts) | `custom properties`, `calc()`, `transition` | none |  |
 
 ### Data display · نمایش داده
@@ -86,7 +86,7 @@ It works two ways:
 | [ASCII Lens](components/effects/ascii-lens) | `canvas 2D`, `getImageData`, `brightness to character ramp`, `clip path lens`, `getUserMedia` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/qEmGNbN) |
 | [Audio Visualizer](components/effects/audio-visualizer) | `Web Audio API`, `AnalyserNode`, `FFT getByteFrequencyData`, `getByteTimeDomainData`, `canvas 2D`, `getUserMedia` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/bNWyePP) |
 | [Black Hole Grid](components/effects/black-hole-grid) | `canvas 2D`, `inverse-square gravity`, `spring physics`, `pointer and keyboard events` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/WbjWMNE) |
-| [Dust Delete](components/effects/dust-delete) | `SVG feTurbulence noise`, `SVG feDisplacementMap`, `feColorMatrix threshold`, `cloneNode + clip-path slices`, `requestAnimationFrame`, `FLIP list animation` | a few lines |  |
+| [Dust Delete](components/effects/dust-delete) | `SVG feTurbulence noise`, `SVG feDisplacementMap`, `feColorMatrix threshold`, `cloneNode + clip-path slices`, `requestAnimationFrame`, `FLIP list animation` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/Qwveyzb) |
 | [Logo Marquee](components/effects/logo-marquee) | `@keyframes`, `mask-image`, `animation-play-state` | none |  |
 | [Particle Text](components/effects/particle-text) | `canvas fillText`, `getImageData`, `spring physics`, `requestAnimationFrame` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/ogWVdVv) |
 | [Tearable Cloth](components/effects/tearable-cloth) | `canvas 2D`, `Verlet integration`, `distance constraints`, `pointer events` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/pvPYBqa) |

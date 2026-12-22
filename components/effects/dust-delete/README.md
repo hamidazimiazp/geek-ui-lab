@@ -2,6 +2,8 @@
 
 > حذفی که پودر می‌شه
 
+**Live demo:** [open on CodePen](https://codepen.io/thegeekwithme/pen/Qwveyzb)
+
 Delete any HTML element by turning it into dust, column by column, and bring it back with undo. No canvas and no screenshot, only an SVG filter.
 
 ## How it works

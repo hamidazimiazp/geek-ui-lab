@@ -490,7 +490,7 @@
         "prefers-reduced-motion: no dust and no sliding, the row is just removed"
       ],
       "support": "All modern browsers (SVG filters on HTML). The filter runs on the CPU in some browsers, so keep it to small elements like rows and cards",
-      "codepen": "",
+      "codepen": "https://codepen.io/thegeekwithme/pen/Qwveyzb",
       "added": "2026-12-22",
       "path": "components/effects/dust-delete",
       "reel": null
@@ -680,7 +680,7 @@
         "prefers-reduced-motion: the island switches instantly, no spring and no looping bars"
       ],
       "support": "Baseline since December 2023 (linear() easing); SVG filters on HTML work in all modern browsers",
-      "codepen": "",
+      "codepen": "https://codepen.io/thegeekwithme/pen/bNWXEOb",
       "added": "2026-12-22",
       "path": "components/feedback/dynamic-island",
       "reel": null
