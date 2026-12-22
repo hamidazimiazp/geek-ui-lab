@@ -50,6 +50,7 @@ A kit of small, framework-free UI components. Each one is a folder with plain `i
 ### Feedback
 
 - `css-counter-stepper` (components/feedback/css-counter-stepper): Checkout stepper numbered by CSS counters.
+- `dynamic-island` (components/feedback/dynamic-island): A black pill that springs into any size to show music, a call or a finished task, and splits into two blobs like a drop of water.
 - `stacked-toasts` (components/feedback/stacked-toasts): Toast stack that fans out on hover, driven by one --i variable.
 
 ### Data display
@@ -67,6 +68,7 @@ A kit of small, framework-free UI components. Each one is a folder with plain `i
 - `ascii-lens` (components/effects/ascii-lens): A photo, upload or live webcam redrawn as colored text characters on a canvas, with a round lens that reveals the real picture under the pointer.
 - `audio-visualizer` (components/effects/audio-visualizer): A circular visualizer that turns any sound (a built-in beat, your own song or the microphone) into bars around a ring, with a waveform and a core that pulses with the bass.
 - `black-hole-grid` (components/effects/black-hole-grid): A spacetime grid that bends toward a black hole under the pointer, with a click shockwave, built from gravity plus springs on a canvas.
+- `dust-delete` (components/effects/dust-delete): Delete any HTML element by turning it into dust, column by column, and bring it back with undo. No canvas and no screenshot, only an SVG filter.
 - `logo-marquee` (components/effects/logo-marquee): Infinite logo strip with faded edges and pause on hover.
 - `particle-text` (components/effects/particle-text): Text drawn as canvas particles that scatter from the pointer, spring back, and morph into a new word.
 - `tearable-cloth` (components/effects/tearable-cloth): A hanging cloth mesh simulated with Verlet physics: drag to pull it, swipe fast to tear it apart.

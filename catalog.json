@@ -3,7 +3,7 @@
   "description": "Modern, dependency-free UI components. Copy the markup inside <main class=\"stage\"> and the CSS under /* Component */.",
   "repository": "https://github.com/hamidazimiazp/geek-ui-lab",
   "counts": {
-    "ready": 18,
+    "ready": 20,
     "planned": 42
   },
   "categories": [
@@ -41,7 +41,7 @@
       "id": "feedback",
       "name": "Feedback",
       "fa": "بازخورد و وضعیت",
-      "count": 2
+      "count": 3
     },
     {
       "id": "data-display",
@@ -59,7 +59,7 @@
       "id": "effects",
       "name": "Effects",
       "fa": "افکت‌ها",
-      "count": 7
+      "count": 8
     },
     {
       "id": "text",
@@ -455,6 +455,47 @@
       "reel": null
     },
     {
+      "id": "dust-delete",
+      "name": "Dust Delete",
+      "fa": "حذفی که پودر می‌شه",
+      "category": "effects",
+      "summary": "Delete any HTML element by turning it into dust, column by column, and bring it back with undo. No canvas and no screenshot, only an SVG filter.",
+      "techniques": [
+        "SVG feTurbulence noise",
+        "SVG feDisplacementMap",
+        "feColorMatrix threshold",
+        "cloneNode + clip-path slices",
+        "requestAnimationFrame",
+        "FLIP list animation"
+      ],
+      "js": true,
+      "files": [
+        "index.html",
+        "style.css",
+        "script.js"
+      ],
+      "use_when": [
+        "Deleting a file, message or card should feel final (and fun)",
+        "Easter eggs and playful empty states"
+      ],
+      "customize": [
+        "Number of columns, speed and distance: SLICES, DURATION and SPREAD in script.js",
+        "Wind direction: the translate() in paint()",
+        "Grain size: baseFrequency (higher = finer)",
+        "Use it on your own element: await snap(el), then remove it; unsnap(el) plays it backwards"
+      ],
+      "a11y": [
+        "The dust is inert and only a copy; the real element stays in the page until it is removed",
+        "Focus moves to the next delete button, and a status message announces delete and restore",
+        "prefers-reduced-motion: no dust and no sliding, the row is just removed"
+      ],
+      "support": "All modern browsers (SVG filters on HTML). The filter runs on the CPU in some browsers, so keep it to small elements like rows and cards",
+      "codepen": "",
+      "added": "2026-12-22",
+      "path": "components/effects/dust-delete",
+      "reel": null
+    },
+    {
       "id": "logo-marquee",
       "name": "Logo Marquee",
       "fa": "نوار لوگوی بی‌پایان",
@@ -603,6 +644,46 @@
         "number": 12,
         "date": "2027-01-13"
       }
+    },
+    {
+      "id": "dynamic-island",
+      "name": "Dynamic Island",
+      "fa": "کپسول زنده مثل Dynamic Island آیفون",
+      "category": "feedback",
+      "summary": "A black pill that springs into any size to show music, a call or a finished task, and splits into two blobs like a drop of water.",
+      "techniques": [
+        "CSS linear() spring easing",
+        "offsetWidth / offsetHeight measuring",
+        "SVG goo filter (feGaussianBlur + feColorMatrix)",
+        "blur + scale crossfade",
+        "CSS custom properties from JS"
+      ],
+      "js": true,
+      "files": [
+        "index.html",
+        "style.css",
+        "script.js"
+      ],
+      "use_when": [
+        "Live status in a web app: uploads, deploys, calls, now playing",
+        "A compact notification that grows only when it has something to say"
+      ],
+      "customize": [
+        "Bounce: the --spring linear() curve and --time on .island",
+        "Distance between the two blobs: --gap",
+        "New state: add an .island-view with a data-name, no size needed, it is measured",
+        "Goo thickness: stdDeviation in the #island-goo filter"
+      ],
+      "a11y": [
+        "Views live in a role=\"status\" region; hidden views use visibility: hidden, so only the active one is read",
+        "State buttons are real buttons with aria-pressed and a visible focus ring",
+        "prefers-reduced-motion: the island switches instantly, no spring and no looping bars"
+      ],
+      "support": "Baseline since December 2023 (linear() easing); SVG filters on HTML work in all modern browsers",
+      "codepen": "",
+      "added": "2026-12-22",
+      "path": "components/feedback/dynamic-island",
+      "reel": null
     },
     {
       "id": "stacked-toasts",

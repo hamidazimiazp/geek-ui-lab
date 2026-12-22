@@ -1,0 +1,38 @@
+{
+  "id": "dynamic-island",
+  "name": "Dynamic Island",
+  "fa": "کپسول زنده مثل Dynamic Island آیفون",
+  "category": "feedback",
+  "summary": "A black pill that springs into any size to show music, a call or a finished task, and splits into two blobs like a drop of water.",
+  "techniques": [
+    "CSS linear() spring easing",
+    "offsetWidth / offsetHeight measuring",
+    "SVG goo filter (feGaussianBlur + feColorMatrix)",
+    "blur + scale crossfade",
+    "CSS custom properties from JS"
+  ],
+  "js": true,
+  "files": [
+    "index.html",
+    "style.css",
+    "script.js"
+  ],
+  "use_when": [
+    "Live status in a web app: uploads, deploys, calls, now playing",
+    "A compact notification that grows only when it has something to say"
+  ],
+  "customize": [
+    "Bounce: the --spring linear() curve and --time on .island",
+    "Distance between the two blobs: --gap",
+    "New state: add an .island-view with a data-name, no size needed, it is measured",
+    "Goo thickness: stdDeviation in the #island-goo filter"
+  ],
+  "a11y": [
+    "Views live in a role=\"status\" region; hidden views use visibility: hidden, so only the active one is read",
+    "State buttons are real buttons with aria-pressed and a visible focus ring",
+    "prefers-reduced-motion: the island switches instantly, no spring and no looping bars"
+  ],
+  "support": "Baseline since December 2023 (linear() easing); SVG filters on HTML work in all modern browsers",
+  "codepen": "",
+  "added": "2026-12-22"
+}

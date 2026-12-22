@@ -1,0 +1,133 @@
+/* Demo stage: a small file list to delete from */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+.stage {
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: #0b0d12;
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 20px;
+  padding: 24px;
+  overflow: hidden;
+  font-family: system-ui, sans-serif;
+}
+.files {
+  display: grid;
+  align-content: start;
+  gap: 12px;
+  width: min(360px, 100%);
+  height: 264px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.file {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  height: 80px;
+  padding: 14px;
+  border-radius: 20px;
+  color: #e8eaf2;
+  background: #1a2030;
+  border: 1px solid #2f374c;
+}
+.file-icon {
+  display: grid;
+  place-items: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 13px;
+  font: 800 15px/1 ui-monospace, "JetBrains Mono", monospace;
+  color: #0b0d12;
+  background: var(--c);
+}
+.file-text {
+  flex: 1;
+  display: grid;
+  gap: 3px;
+}
+.file-text b {
+  font-size: 17px;
+}
+.file-text small {
+  font-size: 14px;
+  color: #9aa1b6;
+}
+.file-delete {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 13px;
+  color: #ff8f8f;
+  background: #3a1f2a;
+  cursor: pointer;
+}
+.file-delete svg {
+  width: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.undo {
+  font: 600 15px/1 system-ui, sans-serif;
+  color: #0b0d12;
+  background: #fff;
+  border: 0;
+  border-radius: 999px;
+  padding: 13px 24px;
+  cursor: pointer;
+}
+.undo:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+:is(.file, .file-delete, .undo):focus-visible {
+  outline: 3px solid #818cf8;
+  outline-offset: 3px;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+/* Component */
+
+/* Holds the slices, exactly on top of the deleted element */
+.dust {
+  position: fixed;
+  z-index: 10;
+  pointer-events: none;
+}
+.dust-slice {
+  position: absolute;
+  top: 0;
+  height: 100%;
+}
+/* Each slice carries a full copy of the element, cut to its own column */
+.dust-slice > * {
+  position: absolute;
+  top: 0;
+  margin: 0;
+}
+.dust-defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+}

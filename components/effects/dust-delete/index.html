@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dust Delete | Geek UI Lab</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="stage">
+      <ul class="files" aria-label="Files">
+        <li class="file" tabindex="-1">
+          <span class="file-icon" style="--c: #f472b6" aria-hidden="true">JS</span>
+          <span class="file-text"><b>node_modules</b><small>1.4 GB</small></span>
+          <button class="file-delete" type="button" aria-label="Delete node_modules">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v5M14 11v5" /></svg>
+          </button>
+        </li>
+        <li class="file" tabindex="-1">
+          <span class="file-icon" style="--c: #ffd60a" aria-hidden="true">ZIP</span>
+          <span class="file-text"><b>final_v2_FINAL.zip</b><small>86 MB</small></span>
+          <button class="file-delete" type="button" aria-label="Delete final_v2_FINAL.zip">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v5M14 11v5" /></svg>
+          </button>
+        </li>
+        <li class="file" tabindex="-1">
+          <span class="file-icon" style="--c: #5eead4" aria-hidden="true">LOG</span>
+          <span class="file-text"><b>friday-deploy.log</b><small>999 errors</small></span>
+          <button class="file-delete" type="button" aria-label="Delete friday-deploy.log">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13M10 11v5M14 11v5" /></svg>
+          </button>
+        </li>
+      </ul>
+      <button class="undo" type="button" disabled>Undo</button>
+      <p class="sr-only" role="status"></p>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

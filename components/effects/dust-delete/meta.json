@@ -1,0 +1,39 @@
+{
+  "id": "dust-delete",
+  "name": "Dust Delete",
+  "fa": "حذفی که پودر می‌شه",
+  "category": "effects",
+  "summary": "Delete any HTML element by turning it into dust, column by column, and bring it back with undo. No canvas and no screenshot, only an SVG filter.",
+  "techniques": [
+    "SVG feTurbulence noise",
+    "SVG feDisplacementMap",
+    "feColorMatrix threshold",
+    "cloneNode + clip-path slices",
+    "requestAnimationFrame",
+    "FLIP list animation"
+  ],
+  "js": true,
+  "files": [
+    "index.html",
+    "style.css",
+    "script.js"
+  ],
+  "use_when": [
+    "Deleting a file, message or card should feel final (and fun)",
+    "Easter eggs and playful empty states"
+  ],
+  "customize": [
+    "Number of columns, speed and distance: SLICES, DURATION and SPREAD in script.js",
+    "Wind direction: the translate() in paint()",
+    "Grain size: baseFrequency (higher = finer)",
+    "Use it on your own element: await snap(el), then remove it; unsnap(el) plays it backwards"
+  ],
+  "a11y": [
+    "The dust is inert and only a copy; the real element stays in the page until it is removed",
+    "Focus moves to the next delete button, and a status message announces delete and restore",
+    "prefers-reduced-motion: no dust and no sliding, the row is just removed"
+  ],
+  "support": "All modern browsers (SVG filters on HTML). The filter runs on the CPU in some browsers, so keep it to small elements like rows and cards",
+  "codepen": "",
+  "added": "2026-12-22"
+}
