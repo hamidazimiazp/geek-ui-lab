@@ -1,0 +1,114 @@
+/* Demo stage: centers the gallery */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+.stage {
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: #0b0d12;
+  color: #e8eaf2;
+  font-family: system-ui, sans-serif;
+}
+
+/* Component */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  width: min(420px, 100%);
+}
+.art {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+}
+.tile {
+  padding: 0;
+  border: 0;
+  border-radius: 18px;
+  overflow: hidden;
+  background: none;
+  cursor: pointer;
+}
+.viewer {
+  width: min(420px, 100% - 32px);
+  padding: 0;
+  border: 0;
+  border-radius: 28px;
+  overflow: hidden;
+  color: inherit;
+  background: #171c29;
+}
+.viewer::backdrop {
+  background: rgb(11 13 18 / 0.8);
+}
+.viewer-text {
+  padding: 20px 24px 26px;
+}
+.viewer-text h2 {
+  margin: 0 0 6px;
+  font-size: 26px;
+}
+.viewer-text p {
+  margin: 0;
+  color: #9aa1b6;
+}
+.viewer-close {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  color: #fff;
+  background: rgb(11 13 18 / 0.6);
+  cursor: pointer;
+}
+.viewer-close svg {
+  width: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+}
+:is(.tile, .viewer-close):focus-visible {
+  outline: 3px solid #f472b6;
+  outline-offset: 3px;
+}
+
+/* The picture has the same name before and after, so the browser morphs it */
+::view-transition-group(picture) {
+  animation-duration: 0.5s;
+  animation-timing-function: cubic-bezier(0.3, 1.25, 0.4, 1);
+}
+/* Both pictures are square: stretch them with the box, clip the corners */
+::view-transition-image-pair(picture) {
+  border-radius: 22px;
+  overflow: hidden;
+}
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+  }
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}

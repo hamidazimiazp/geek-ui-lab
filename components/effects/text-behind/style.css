@@ -1,0 +1,46 @@
+/* Demo stage: the scene fills the page (on tall phones it stays a poster) */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+.stage {
+  height: 100vh;
+  height: 100dvh;
+  display: grid;
+  align-items: center;
+  background: #0c0820;
+}
+
+/* Component */
+.depth {
+  --x: 0; /* pointer, from -1 (left) to 1 (right) */
+  --y: 0;
+  --move: 34px; /* how far a layer with --d: 1 travels */
+  position: relative;
+  height: min(100%, 120vw);
+  overflow: hidden;
+  isolation: isolate;
+  container-type: size;
+}
+/* Layers are stacked in HTML order. --d is the depth: 0 is far away, 1 is close */
+.depth-layer {
+  position: absolute;
+  inset: -50px;
+  width: calc(100% + 100px);
+  height: calc(100% + 100px);
+  translate: calc(var(--x) * var(--d) * -1 * var(--move)) calc(var(--y) * var(--d) * -0.6 * var(--move));
+  will-change: translate;
+}
+.depth-text {
+  display: grid;
+  justify-items: center;
+  align-content: start;
+  padding-top: calc(50px + 25cqh);
+  font: 900 min(34cqw, 48cqh) / 1 system-ui, sans-serif;
+  letter-spacing: -0.03em;
+  color: #fff;
+}

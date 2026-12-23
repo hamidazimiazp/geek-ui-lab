@@ -1,0 +1,38 @@
+{
+  "id": "magnetic-dock",
+  "name": "Magnetic Dock",
+  "fa": "داک مک با آیکون‌های مغناطیسی",
+  "category": "navigation",
+  "summary": "A macOS style dock: icons grow under the pointer and push their neighbours aside, smoothly.",
+  "techniques": [
+    "cosine falloff",
+    "custom property --s",
+    "real width instead of transform",
+    "requestAnimationFrame easing",
+    "backdrop-filter"
+  ],
+  "js": true,
+  "files": [
+    "index.html",
+    "style.css",
+    "script.js"
+  ],
+  "use_when": [
+    "App launchers, portfolio navigation, tool pickers",
+    "A small set of icons (5 to 9) that should feel alive"
+  ],
+  "customize": [
+    "Biggest size: MAX; how far it reaches: REACH",
+    "Softness: 0.22 in update() (lower = slower)",
+    "Icon size: --size on .dock",
+    "Icon colors: --a and --b on each .dock-item"
+  ],
+  "a11y": [
+    "Links in a labelled <nav>; every icon has a text label",
+    "Keyboard focus magnifies the icon like the pointer does",
+    "prefers-reduced-motion: no growing and no bounce"
+  ],
+  "support": "All modern browsers (backdrop-filter: Baseline since September 2024)",
+  "codepen": "",
+  "added": "2026-12-23"
+}

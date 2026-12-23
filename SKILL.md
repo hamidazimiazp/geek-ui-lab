@@ -43,6 +43,10 @@ A kit of small, framework-free UI components. Each one is a folder with plain `i
 
 - `floating-labels` (components/forms/floating-labels): Inputs whose labels float up, with CSS-only validation colors, a check mark and an error hint.
 
+### Navigation
+
+- `magnetic-dock` (components/navigation/magnetic-dock): A macOS style dock: icons grow under the pointer and push their neighbours aside, smoothly.
+
 ### Overlays
 
 - `popover-share-sheet` (components/overlays/popover-share-sheet): Share sheet built with the Popover API and an entry animation.
@@ -69,9 +73,12 @@ A kit of small, framework-free UI components. Each one is a folder with plain `i
 - `audio-visualizer` (components/effects/audio-visualizer): A circular visualizer that turns any sound (a built-in beat, your own song or the microphone) into bars around a ring, with a waveform and a core that pulses with the bass.
 - `black-hole-grid` (components/effects/black-hole-grid): A spacetime grid that bends toward a black hole under the pointer, with a click shockwave, built from gravity plus springs on a canvas.
 - `dust-delete` (components/effects/dust-delete): Delete any HTML element by turning it into dust, column by column, and bring it back with undo. No canvas and no screenshot, only an SVG filter.
+- `liquid-metal` (components/effects/liquid-metal): A word made of chrome that melts into drops and follows the pointer. One small WebGL shader, no 3D model and no library.
 - `logo-marquee` (components/effects/logo-marquee): Infinite logo strip with faded edges and pause on hover.
 - `particle-text` (components/effects/particle-text): Text drawn as canvas particles that scatter from the pointer, spring back, and morph into a new word.
 - `tearable-cloth` (components/effects/tearable-cloth): A hanging cloth mesh simulated with Verlet physics: drag to pull it, swipe fast to tear it apart.
+- `text-behind` (components/effects/text-behind): Text standing inside a picture: behind the mountain, in front of the sky. Layers move by depth with the pointer.
+- `view-transition-gallery` (components/effects/view-transition-gallery): A picture grid where the small picture grows into the open view and back, with the View Transition API and no position math.
 <!-- index:end -->
 
 ## Files

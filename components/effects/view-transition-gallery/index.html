@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>View Transition Gallery | Geek UI Lab</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Demo pictures. Use <img> in your project -->
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <symbol id="dunes" viewBox="0 0 400 400"><path fill="#ff6b3d" d="M0 0h400v400H0z"/><circle cx="270" cy="130" r="62" fill="#ffe3a3"/><path fill="#e0402f" d="M0 230Q110 150 220 225T400 200V400H0z"/><path fill="#a3223a" d="M0 300Q130 210 250 290T400 270V400H0z"/><path fill="#5c1238" d="M0 360Q160 270 400 350V400H0z"/></symbol>
+      <symbol id="planet" viewBox="0 0 400 400"><path fill="#1b1464" d="M0 0h400v400H0z"/><g fill="#fff"><circle cx="60" cy="70" r="3"/><circle cx="330" cy="50" r="4"/><circle cx="90" cy="320" r="4"/><circle cx="350" cy="300" r="3"/><circle cx="200" cy="45" r="2"/></g><g transform="rotate(-20 200 205)"><ellipse cx="200" cy="205" rx="165" ry="42" fill="none" stroke="#ffd166" stroke-width="14"/><circle cx="200" cy="205" r="92" fill="#ff5fa2"/><path fill="#ff8fc0" d="M112 180q88 26 176 0a92 92 0 0 0-176 0z"/><path fill="none" stroke="#ffd166" stroke-width="14" d="M35 205a165 42 0 0 0 330 0"/></g></symbol>
+      <symbol id="tide" viewBox="0 0 400 400"><path fill="#0a4d68" d="M0 0h400v400H0z"/><circle cx="200" cy="140" r="70" fill="#f8f4e3"/><circle cx="228" cy="124" r="60" fill="#0a4d68"/><path fill="#088395" d="M0 240q50-40 100 0t100 0 100 0 100 0v160H0z"/><path fill="#05bfdb" d="M0 295q50-40 100 0t100 0 100 0 100 0v105H0z"/><path fill="#a8f0f5" d="M0 350q50-40 100 0t100 0 100 0 100 0v50H0z"/></symbol>
+      <symbol id="grid" viewBox="0 0 400 400"><path fill="#2b0a3d" d="M0 0h400v400H0z"/><circle cx="200" cy="190" r="110" fill="#ffb000"/><path stroke="#2b0a3d" stroke-width="10" d="M80 170h240M80 200h240M80 226h240"/><path fill="#12021f" d="M0 250h400v150H0z"/><path stroke="#ff2e97" stroke-width="4" fill="none" d="M0 250h400M0 278h400M0 316h400M0 366h400M200 250v150M160 250L90 400M240 250l70 150M110 250L-60 400M290 250l170 150M50 250l-250 150M350 250l250 150"/></symbol>
+      <symbol id="shapes" viewBox="0 0 400 400"><path fill="#ffd60a" d="M0 0h400v400H0z"/><circle cx="130" cy="130" r="88" fill="#3a5bff"/><path fill="#ff3d81" d="M400 150v250H150z"/><path fill="#111" d="M40 270h110v90H40z"/><path fill="none" stroke="#fff" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" d="M215 85l35-35 35 35 35-35 35 35"/><circle cx="285" cy="300" r="42" fill="#ffd60a"/></symbol>
+      <symbol id="forest" viewBox="0 0 400 400"><path fill="#c9f2c7" d="M0 0h400v400H0z"/><circle cx="110" cy="110" r="50" fill="#fff"/><path fill="#73c088" d="M0 260q200-90 400 0v140H0z"/><path fill="#1f7a55" d="M60 320l45-140 45 140zM250 320l45-160 45 160z"/><path fill="#0f4f3c" d="M140 350l60-190 60 190zM-10 360l45-130 45 130zM320 360l45-130 45 130z"/><path fill="#0a332a" d="M0 345h400v55H0z"/></symbol>
+    </svg>
+    <main class="stage">
+      <div class="gallery">
+        <button class="tile" type="button" data-art="dunes" data-title="Red Dunes" data-text="Sand, heat and one lonely sun." aria-haspopup="dialog">
+          <svg class="art" aria-hidden="true"><use href="#dunes" /></svg>
+          <span class="sr-only">Open Red Dunes</span>
+        </button>
+        <button class="tile" type="button" data-art="planet" data-title="Ring World" data-text="A small planet with a big ring." aria-haspopup="dialog">
+          <svg class="art" aria-hidden="true"><use href="#planet" /></svg>
+          <span class="sr-only">Open Ring World</span>
+        </button>
+        <button class="tile" type="button" data-art="tide" data-title="Night Tide" data-text="The moon pulls, the sea answers." aria-haspopup="dialog">
+          <svg class="art" aria-hidden="true"><use href="#tide" /></svg>
+          <span class="sr-only">Open Night Tide</span>
+        </button>
+        <button class="tile" type="button" data-art="grid" data-title="Sunset Drive" data-text="Straight ahead since 1984." aria-haspopup="dialog">
+          <svg class="art" aria-hidden="true"><use href="#grid" /></svg>
+          <span class="sr-only">Open Sunset Drive</span>
+        </button>
+        <button class="tile" type="button" data-art="shapes" data-title="Loud Shapes" data-text="Paper, scissors and no plan." aria-haspopup="dialog">
+          <svg class="art" aria-hidden="true"><use href="#shapes" /></svg>
+          <span class="sr-only">Open Loud Shapes</span>
+        </button>
+        <button class="tile" type="button" data-art="forest" data-title="Green Hour" data-text="Five trees and a quiet morning." aria-haspopup="dialog">
+          <svg class="art" aria-hidden="true"><use href="#forest" /></svg>
+          <span class="sr-only">Open Green Hour</span>
+        </button>
+      </div>
+      <dialog class="viewer" aria-labelledby="viewer-title">
+        <svg class="art" aria-hidden="true"><use /></svg>
+        <div class="viewer-text">
+          <h2 id="viewer-title"></h2>
+          <p></p>
+        </div>
+        <button class="viewer-close" type="button" aria-label="Close">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
+        </button>
+      </dialog>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

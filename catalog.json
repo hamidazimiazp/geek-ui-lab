@@ -3,8 +3,8 @@
   "description": "Modern, dependency-free UI components. Copy the markup inside <main class=\"stage\"> and the CSS under /* Component */.",
   "repository": "https://github.com/hamidazimiazp/geek-ui-lab",
   "counts": {
-    "ready": 20,
-    "planned": 42
+    "ready": 24,
+    "planned": 41
   },
   "categories": [
     {
@@ -29,7 +29,7 @@
       "id": "navigation",
       "name": "Navigation",
       "fa": "ناوبری",
-      "count": 0
+      "count": 1
     },
     {
       "id": "overlays",
@@ -59,7 +59,7 @@
       "id": "effects",
       "name": "Effects",
       "fa": "افکت‌ها",
-      "count": 8
+      "count": 11
     },
     {
       "id": "text",
@@ -496,6 +496,46 @@
       "reel": null
     },
     {
+      "id": "liquid-metal",
+      "name": "Liquid Metal",
+      "fa": "متنی از فلز مایع",
+      "category": "effects",
+      "summary": "A word made of chrome that melts into drops and follows the pointer. One small WebGL shader, no 3D model and no library.",
+      "techniques": [
+        "WebGL fragment shader",
+        "metaballs (one shared field)",
+        "blurred text as a height map",
+        "surface normals from the slope",
+        "fake environment reflection"
+      ],
+      "js": true,
+      "files": [
+        "index.html",
+        "style.css",
+        "script.js"
+      ],
+      "use_when": [
+        "A hero title or logo that should feel physical",
+        "Launch pages, portfolios, music and event sites"
+      ],
+      "customize": [
+        "The word: data-text on .metal (keep the .metal-text heading the same)",
+        "Metal colors: sky and ground in room()",
+        "Number of drops: DROPS; their size: the radius in the demo part",
+        "Draw it yourself: liquidMetal(canvas, text).draw(seconds, drops)"
+      ],
+      "a11y": [
+        "The word is a real heading; the canvas is hidden from screen readers",
+        "prefers-reduced-motion: one still frame, no drops",
+        "Without WebGL the plain text is shown"
+      ],
+      "support": "All modern browsers (WebGL 1). It stops drawing when it is off screen",
+      "codepen": "",
+      "added": "2026-12-23",
+      "path": "components/effects/liquid-metal",
+      "reel": null
+    },
+    {
       "id": "logo-marquee",
       "name": "Logo Marquee",
       "fa": "نوار لوگوی بی‌پایان",
@@ -608,6 +648,88 @@
       "added": "2026-12-09",
       "path": "components/effects/tearable-cloth",
       "reel": null
+    },
+    {
+      "id": "text-behind",
+      "name": "Text Behind",
+      "fa": "متنی که می‌ره پشت کوه",
+      "category": "effects",
+      "summary": "Text standing inside a picture: behind the mountain, in front of the sky. Layers move by depth with the pointer.",
+      "techniques": [
+        "stacked layers",
+        "custom properties (--x, --y, --d)",
+        "translate + calc()",
+        "container query units",
+        "pointermove"
+      ],
+      "js": true,
+      "files": [
+        "index.html",
+        "style.css",
+        "script.js"
+      ],
+      "use_when": [
+        "Hero sections with a landscape, a product or a person",
+        "Posters and covers that need depth without 3D"
+      ],
+      "customize": [
+        "Depth of a layer: --d (0 is far, 1 is close)",
+        "Strength: --move on .depth",
+        "Your own photo: use the photo as the back layer and a cut-out PNG of the subject as the front layer",
+        "Text position: padding-top on .depth-text"
+      ],
+      "a11y": [
+        "The scene has role=\"img\" and one label that describes it",
+        "prefers-reduced-motion: the layers stay still",
+        "The effect is only decoration, nothing depends on the pointer"
+      ],
+      "support": "All modern browsers (container query units: Baseline since February 2023)",
+      "codepen": "",
+      "added": "2026-12-23",
+      "path": "components/effects/text-behind",
+      "reel": null
+    },
+    {
+      "id": "view-transition-gallery",
+      "name": "View Transition Gallery",
+      "fa": "گالری با View Transitions",
+      "category": "effects",
+      "summary": "A picture grid where the small picture grows into the open view and back, with the View Transition API and no position math.",
+      "techniques": [
+        "document.startViewTransition()",
+        "view-transition-name",
+        "::view-transition-group",
+        "<dialog>"
+      ],
+      "js": true,
+      "files": [
+        "index.html",
+        "style.css",
+        "script.js"
+      ],
+      "use_when": [
+        "Photo galleries, product grids and playlists",
+        "Any list where an item opens into a bigger view"
+      ],
+      "customize": [
+        "Speed and spring: ::view-transition-group(picture)",
+        "Use <img> instead of the demo SVG pictures",
+        "Columns: grid-template-columns on .gallery",
+        "morph(from, to, change) works for any two elements"
+      ],
+      "a11y": [
+        "Tiles are buttons, the viewer is a modal <dialog>: focus stays inside and returns to the tile",
+        "Escape, the close button and the backdrop all close it",
+        "prefers-reduced-motion: it opens instantly"
+      ],
+      "support": "View Transitions: Baseline since October 2025. Older browsers open the picture without the animation",
+      "codepen": "",
+      "added": "2026-12-23",
+      "path": "components/effects/view-transition-gallery",
+      "reel": {
+        "number": 31,
+        "date": "2027-03-20"
+      }
     },
     {
       "id": "css-counter-stepper",
@@ -794,6 +916,46 @@
         "number": 7,
         "date": "2026-12-26"
       }
+    },
+    {
+      "id": "magnetic-dock",
+      "name": "Magnetic Dock",
+      "fa": "داک مک با آیکون‌های مغناطیسی",
+      "category": "navigation",
+      "summary": "A macOS style dock: icons grow under the pointer and push their neighbours aside, smoothly.",
+      "techniques": [
+        "cosine falloff",
+        "custom property --s",
+        "real width instead of transform",
+        "requestAnimationFrame easing",
+        "backdrop-filter"
+      ],
+      "js": true,
+      "files": [
+        "index.html",
+        "style.css",
+        "script.js"
+      ],
+      "use_when": [
+        "App launchers, portfolio navigation, tool pickers",
+        "A small set of icons (5 to 9) that should feel alive"
+      ],
+      "customize": [
+        "Biggest size: MAX; how far it reaches: REACH",
+        "Softness: 0.22 in update() (lower = slower)",
+        "Icon size: --size on .dock",
+        "Icon colors: --a and --b on each .dock-item"
+      ],
+      "a11y": [
+        "Links in a labelled <nav>; every icon has a text label",
+        "Keyboard focus magnifies the icon like the pointer does",
+        "prefers-reduced-motion: no growing and no bounce"
+      ],
+      "support": "All modern browsers (backdrop-filter: Baseline since September 2024)",
+      "codepen": "",
+      "added": "2026-12-23",
+      "path": "components/navigation/magnetic-dock",
+      "reel": null
     },
     {
       "id": "popover-share-sheet",

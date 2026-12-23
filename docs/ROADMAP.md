@@ -38,7 +38,7 @@ Generated from `roadmap.json` by `scripts/build.mjs`. Do not edit by hand.
 | 28 | 2027-03-10 | feedback | Badge Bump | `@keyframes`, `animation restart`, `aria-live` | ⏳ |
 | 29 | 2027-03-13 | data-display | Avatar Stack | `negative margin`, `outline`, `:hover` | ⏳ |
 | 30 | 2027-03-17 | layout | Auto-fit Grid | `repeat(auto-fit)`, `minmax()`, `min()` | ⏳ |
-| 31 | 2027-03-20 | effects | View Transition Gallery | `startViewTransition()`, `view-transition-name` | ⏳ |
+| 31 | 2027-03-20 | effects | [View Transition Gallery](../components/effects/view-transition-gallery) | `startViewTransition()`, `view-transition-name` | ✅ |
 | 32 | 2027-03-24 | text | Drop Cap | `initial-letter`, `::first-letter` | ⏳ |
 | 33 | 2027-03-27 | buttons | Hold to Confirm | `:active`, `transform-origin`, `transitionend` | ⏳ |
 | 34 | 2027-03-31 | cards | Product Swatch Card | `:has()`, `radio inputs`, `custom properties` | ⏳ |
@@ -73,7 +73,7 @@ Generated from `roadmap.json` by `scripts/build.mjs`. Do not edit by hand.
 - **Feedback** (2/6): ✅ Stacked Toasts, ✅ CSS Counter Stepper, Skeleton Loader, Badge Bump, Dismissible Banner, Success Check
 - **Data display** (2/5): ✅ Details FAQ, ✅ Before/After Compare, Responsive Table, Avatar Stack, Count-up Stats
 - **Layout** (1/5): ✅ Bento Grid, Masonry Columns, Auto-fit Grid, Sticky Sidebar, Fluid Type Scale
-- **Effects** (2/6): ✅ Animated Underlines, ✅ Logo Marquee, Scroll Reveal, View Transition Gallery, Grain Gradient, Morphing Blob
+- **Effects** (3/6): ✅ Animated Underlines, ✅ Logo Marquee, Scroll Reveal, ✅ View Transition Gallery, Grain Gradient, Morphing Blob
 - **Text** (0/3): Balanced Headings, Drop Cap, Read More Clamp
 
 ## Carousels

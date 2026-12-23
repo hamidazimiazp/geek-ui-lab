@@ -13,7 +13,7 @@ It works two ways:
 > کیت کامپوننت‌های رابط کاربری پیج geek.with.me. هر کامپوننت یک پوشه است: `index.html` رو باز کن و کد رو بخون. همین ریپو یک اسکیل هم هست که هوش مصنوعی‌ها (Claude، Codex، Gemini) می‌تونن نصبش کنن و از کامپوننت‌هاش استفاده کنن.
 
 <!-- progress:start -->
-**20 ready** · 34 planned · 10 categories. Full plan: [docs/ROADMAP.md](docs/ROADMAP.md)
+**24 ready** · 30 planned · 10 categories. Full plan: [docs/ROADMAP.md](docs/ROADMAP.md)
 <!-- progress:end -->
 
 ## Categories
@@ -24,12 +24,12 @@ It works two ways:
 | Buttons · دکمه‌ها | 0 | 6 |
 | Cards · کارت‌ها | 4 | 3 |
 | Forms · فرم‌ها | 1 | 6 |
-| Navigation · ناوبری | 0 | 5 |
+| Navigation · ناوبری | 1 | 5 |
 | Overlays · پاپ‌آپ و مودال | 1 | 4 |
 | Feedback · بازخورد و وضعیت | 3 | 4 |
 | Data display · نمایش داده | 2 | 3 |
 | Layout · چیدمان | 1 | 4 |
-| Effects · افکت‌ها | 8 | 4 |
+| Effects · افکت‌ها | 11 | 3 |
 | Text · تایپوگرافی | 0 | 3 |
 <!-- categories:end -->
 
@@ -50,6 +50,12 @@ It works two ways:
 | Component | What you learn | JS | Demo |
 | --- | --- | --- | --- |
 | [Floating Labels](components/forms/floating-labels) | `:placeholder-shown`, `:user-invalid / :user-valid`, `:has()`, `sibling selector + ~` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/EamMLrr) |
+
+### Navigation · ناوبری
+
+| Component | What you learn | JS | Demo |
+| --- | --- | --- | --- |
+| [Magnetic Dock](components/navigation/magnetic-dock) | `cosine falloff`, `custom property --s`, `real width instead of transform`, `requestAnimationFrame easing`, `backdrop-filter` | a few lines |  |
 
 ### Overlays · پاپ‌آپ و مودال
 
@@ -87,9 +93,12 @@ It works two ways:
 | [Audio Visualizer](components/effects/audio-visualizer) | `Web Audio API`, `AnalyserNode`, `FFT getByteFrequencyData`, `getByteTimeDomainData`, `canvas 2D`, `getUserMedia` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/bNWyePP) |
 | [Black Hole Grid](components/effects/black-hole-grid) | `canvas 2D`, `inverse-square gravity`, `spring physics`, `pointer and keyboard events` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/WbjWMNE) |
 | [Dust Delete](components/effects/dust-delete) | `SVG feTurbulence noise`, `SVG feDisplacementMap`, `feColorMatrix threshold`, `cloneNode + clip-path slices`, `requestAnimationFrame`, `FLIP list animation` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/Qwveyzb) |
+| [Liquid Metal](components/effects/liquid-metal) | `WebGL fragment shader`, `metaballs (one shared field)`, `blurred text as a height map`, `surface normals from the slope`, `fake environment reflection` | a few lines |  |
 | [Logo Marquee](components/effects/logo-marquee) | `@keyframes`, `mask-image`, `animation-play-state` | none |  |
 | [Particle Text](components/effects/particle-text) | `canvas fillText`, `getImageData`, `spring physics`, `requestAnimationFrame` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/ogWVdVv) |
 | [Tearable Cloth](components/effects/tearable-cloth) | `canvas 2D`, `Verlet integration`, `distance constraints`, `pointer events` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/pvPYBqa) |
+| [Text Behind](components/effects/text-behind) | `stacked layers`, `custom properties (--x, --y, --d)`, `translate + calc()`, `container query units`, `pointermove` | a few lines |  |
+| [View Transition Gallery](components/effects/view-transition-gallery) | `document.startViewTransition()`, `view-transition-name`, `::view-transition-group`, `<dialog>` | a few lines |  |
 <!-- components:end -->
 
 ## Use it with AI
