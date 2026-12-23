@@ -530,7 +530,7 @@
         "Without WebGL the plain text is shown"
       ],
       "support": "All modern browsers (WebGL 1). It stops drawing when it is off screen",
-      "codepen": "",
+      "codepen": "https://codepen.io/thegeekwithme/pen/emWqWYW",
       "added": "2026-12-23",
       "path": "components/effects/liquid-metal",
       "reel": null
@@ -684,7 +684,7 @@
         "The effect is only decoration, nothing depends on the pointer"
       ],
       "support": "All modern browsers (container query units: Baseline since February 2023)",
-      "codepen": "",
+      "codepen": "https://codepen.io/thegeekwithme/pen/Eamqmxb",
       "added": "2026-12-23",
       "path": "components/effects/text-behind",
       "reel": null
@@ -723,7 +723,7 @@
         "prefers-reduced-motion: it opens instantly"
       ],
       "support": "View Transitions: Baseline since October 2025. Older browsers open the picture without the animation",
-      "codepen": "",
+      "codepen": "https://codepen.io/thegeekwithme/pen/LEywyYr",
       "added": "2026-12-23",
       "path": "components/effects/view-transition-gallery",
       "reel": {
@@ -952,7 +952,7 @@
         "prefers-reduced-motion: no growing and no bounce"
       ],
       "support": "All modern browsers (backdrop-filter: Baseline since September 2024)",
-      "codepen": "",
+      "codepen": "https://codepen.io/thegeekwithme/pen/ogWKWNM",
       "added": "2026-12-23",
       "path": "components/navigation/magnetic-dock",
       "reel": null

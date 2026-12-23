@@ -2,6 +2,8 @@
 
 > متنی از فلز مایع
 
+**Live demo:** [open on CodePen](https://codepen.io/thegeekwithme/pen/emWqWYW)
+
 A word made of chrome that melts into drops and follows the pointer. One small WebGL shader, no 3D model and no library.
 
 ## How it works

@@ -55,7 +55,7 @@ It works two ways:
 
 | Component | What you learn | JS | Demo |
 | --- | --- | --- | --- |
-| [Magnetic Dock](components/navigation/magnetic-dock) | `cosine falloff`, `custom property --s`, `real width instead of transform`, `requestAnimationFrame easing`, `backdrop-filter` | a few lines |  |
+| [Magnetic Dock](components/navigation/magnetic-dock) | `cosine falloff`, `custom property --s`, `real width instead of transform`, `requestAnimationFrame easing`, `backdrop-filter` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/ogWKWNM) |
 
 ### Overlays · پاپ‌آپ و مودال
 
@@ -93,12 +93,12 @@ It works two ways:
 | [Audio Visualizer](components/effects/audio-visualizer) | `Web Audio API`, `AnalyserNode`, `FFT getByteFrequencyData`, `getByteTimeDomainData`, `canvas 2D`, `getUserMedia` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/bNWyePP) |
 | [Black Hole Grid](components/effects/black-hole-grid) | `canvas 2D`, `inverse-square gravity`, `spring physics`, `pointer and keyboard events` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/WbjWMNE) |
 | [Dust Delete](components/effects/dust-delete) | `SVG feTurbulence noise`, `SVG feDisplacementMap`, `feColorMatrix threshold`, `cloneNode + clip-path slices`, `requestAnimationFrame`, `FLIP list animation` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/Qwveyzb) |
-| [Liquid Metal](components/effects/liquid-metal) | `WebGL fragment shader`, `metaballs (one shared field)`, `blurred text as a height map`, `surface normals from the slope`, `fake environment reflection` | a few lines |  |
+| [Liquid Metal](components/effects/liquid-metal) | `WebGL fragment shader`, `metaballs (one shared field)`, `blurred text as a height map`, `surface normals from the slope`, `fake environment reflection` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/emWqWYW) |
 | [Logo Marquee](components/effects/logo-marquee) | `@keyframes`, `mask-image`, `animation-play-state` | none |  |
 | [Particle Text](components/effects/particle-text) | `canvas fillText`, `getImageData`, `spring physics`, `requestAnimationFrame` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/ogWVdVv) |
 | [Tearable Cloth](components/effects/tearable-cloth) | `canvas 2D`, `Verlet integration`, `distance constraints`, `pointer events` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/pvPYBqa) |
-| [Text Behind](components/effects/text-behind) | `stacked layers`, `custom properties (--x, --y, --d)`, `translate + calc()`, `container query units`, `pointermove` | a few lines |  |
-| [View Transition Gallery](components/effects/view-transition-gallery) | `document.startViewTransition()`, `view-transition-name`, `::view-transition-group`, `<dialog>` | a few lines |  |
+| [Text Behind](components/effects/text-behind) | `stacked layers`, `custom properties (--x, --y, --d)`, `translate + calc()`, `container query units`, `pointermove` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/Eamqmxb) |
+| [View Transition Gallery](components/effects/view-transition-gallery) | `document.startViewTransition()`, `view-transition-name`, `::view-transition-group`, `<dialog>` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/LEywyYr) |
 <!-- components:end -->
 
 ## Use it with AI

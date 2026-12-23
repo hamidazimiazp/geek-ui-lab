@@ -33,6 +33,6 @@
     "Without WebGL the plain text is shown"
   ],
   "support": "All modern browsers (WebGL 1). It stops drawing when it is off screen",
-  "codepen": "",
+  "codepen": "https://codepen.io/thegeekwithme/pen/emWqWYW",
   "added": "2026-12-23"
 }

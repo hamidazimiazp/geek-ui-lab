@@ -32,6 +32,6 @@
     "prefers-reduced-motion: it opens instantly"
   ],
   "support": "View Transitions: Baseline since October 2025. Older browsers open the picture without the animation",
-  "codepen": "",
+  "codepen": "https://codepen.io/thegeekwithme/pen/LEywyYr",
   "added": "2026-12-23"
 }

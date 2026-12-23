@@ -2,6 +2,8 @@
 
 > داک مک با آیکون‌های مغناطیسی
 
+**Live demo:** [open on CodePen](https://codepen.io/thegeekwithme/pen/ogWKWNM)
+
 A macOS style dock: icons grow under the pointer and push their neighbours aside, smoothly.
 
 ## How it works
