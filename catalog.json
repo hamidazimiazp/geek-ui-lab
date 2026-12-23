@@ -249,6 +249,7 @@
         "A real range input: keyboard arrows and touch work; aria-label describes it"
       ],
       "support": "Widely available",
+      "codepen": "https://codepen.io/thegeekwithme/pen/ogWKWmr",
       "added": "2026-12-01",
       "path": "components/data-display/before-after-compare",
       "reel": {
@@ -564,6 +565,7 @@
         "Pauses on hover and stops for reduced motion"
       ],
       "support": "Widely available",
+      "codepen": "https://codepen.io/thegeekwithme/pen/ZYKgKwo",
       "added": "2026-12-01",
       "path": "components/effects/logo-marquee",
       "reel": {
@@ -760,6 +762,7 @@
         "In a real flow steps are usually display-only; the click handler is for the demo"
       ],
       "support": "Widely available",
+      "codepen": "https://codepen.io/thegeekwithme/pen/azWeWXP",
       "added": "2026-12-01",
       "path": "components/feedback/css-counter-stepper",
       "reel": {
@@ -834,6 +837,7 @@
         "The stack is a role=status live region; new toasts are announced"
       ],
       "support": "Widely available",
+      "codepen": "https://codepen.io/thegeekwithme/pen/JoNgNxz",
       "added": "2026-12-01",
       "path": "components/feedback/stacked-toasts",
       "reel": {
@@ -910,6 +914,7 @@
         "Keep the DOM order meaningful; the grid map only changes visual order"
       ],
       "support": "Grid: widely available. Container queries: Baseline 2023",
+      "codepen": "https://codepen.io/thegeekwithme/pen/yybmbZp",
       "added": "2026-12-01",
       "path": "components/layout/bento-grid",
       "reel": {
@@ -985,6 +990,7 @@
         "Each target is a real link with an aria-label"
       ],
       "support": "Popover API and @starting-style: Baseline 2024",
+      "codepen": "https://codepen.io/thegeekwithme/pen/RNVXVdP",
       "added": "2026-12-01",
       "path": "components/overlays/popover-share-sheet",
       "reel": {

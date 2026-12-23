@@ -2,6 +2,8 @@
 
 > مراحل خرید با شمارنده‌های CSS
 
+**Live demo:** [open on CodePen](https://codepen.io/thegeekwithme/pen/azWeWXP)
+
 Checkout stepper numbered by CSS counters.
 
 ## Key techniques

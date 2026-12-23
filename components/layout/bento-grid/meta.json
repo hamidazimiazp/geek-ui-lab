@@ -25,5 +25,6 @@
     "Keep the DOM order meaningful; the grid map only changes visual order"
   ],
   "support": "Grid: widely available. Container queries: Baseline 2023",
+  "codepen": "https://codepen.io/thegeekwithme/pen/yybmbZp",
   "added": "2026-12-01"
 }

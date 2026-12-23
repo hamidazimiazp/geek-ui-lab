@@ -2,6 +2,8 @@
 
 > مقایسه‌ی قبل و بعد
 
+**Live demo:** [open on CodePen](https://codepen.io/thegeekwithme/pen/ogWKWmr)
+
 Image compare slider powered by clip-path and a range input.
 
 ## Key techniques

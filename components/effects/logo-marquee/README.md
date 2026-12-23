@@ -2,6 +2,8 @@
 
 > نوار لوگوی بی‌پایان
 
+**Live demo:** [open on CodePen](https://codepen.io/thegeekwithme/pen/ZYKgKwo)
+
 Infinite logo strip with faded edges and pause on hover.
 
 ## Key techniques

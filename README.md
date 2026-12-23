@@ -61,28 +61,28 @@ It works two ways:
 
 | Component | What you learn | JS | Demo |
 | --- | --- | --- | --- |
-| [Popover Share Sheet](components/overlays/popover-share-sheet) | `popover`, `popovertarget`, `@starting-style` | none |  |
+| [Popover Share Sheet](components/overlays/popover-share-sheet) | `popover`, `popovertarget`, `@starting-style` | none | [CodePen](https://codepen.io/thegeekwithme/pen/RNVXVdP) |
 
 ### Feedback · بازخورد و وضعیت
 
 | Component | What you learn | JS | Demo |
 | --- | --- | --- | --- |
-| [CSS Counter Stepper](components/feedback/css-counter-stepper) | `counter-reset`, `counter()`, `::before` | a few lines |  |
+| [CSS Counter Stepper](components/feedback/css-counter-stepper) | `counter-reset`, `counter()`, `::before` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/azWeWXP) |
 | [Dynamic Island](components/feedback/dynamic-island) | `CSS linear() spring easing`, `offsetWidth / offsetHeight measuring`, `SVG goo filter (feGaussianBlur + feColorMatrix)`, `blur + scale crossfade`, `CSS custom properties from JS` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/bNWXEOb) |
-| [Stacked Toasts](components/feedback/stacked-toasts) | `custom properties`, `calc()`, `transition` | none |  |
+| [Stacked Toasts](components/feedback/stacked-toasts) | `custom properties`, `calc()`, `transition` | none | [CodePen](https://codepen.io/thegeekwithme/pen/JoNgNxz) |
 
 ### Data display · نمایش داده
 
 | Component | What you learn | JS | Demo |
 | --- | --- | --- | --- |
-| [Before/After Compare](components/data-display/before-after-compare) | `clip-path: inset()`, `input[type=range]`, `custom properties` | a few lines |  |
+| [Before/After Compare](components/data-display/before-after-compare) | `clip-path: inset()`, `input[type=range]`, `custom properties` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/ogWKWmr) |
 | [Details FAQ](components/data-display/details-faq) | `<details name>`, `[open]`, `::details-content`, `interpolate-size` | none | [CodePen](https://codepen.io/thegeekwithme/pen/PwmLeVb) |
 
 ### Layout · چیدمان
 
 | Component | What you learn | JS | Demo |
 | --- | --- | --- | --- |
-| [Bento Grid](components/layout/bento-grid) | `grid-template-areas`, `@container`, `minmax()` | none |  |
+| [Bento Grid](components/layout/bento-grid) | `grid-template-areas`, `@container`, `minmax()` | none | [CodePen](https://codepen.io/thegeekwithme/pen/yybmbZp) |
 
 ### Effects · افکت‌ها
 
@@ -94,7 +94,7 @@ It works two ways:
 | [Black Hole Grid](components/effects/black-hole-grid) | `canvas 2D`, `inverse-square gravity`, `spring physics`, `pointer and keyboard events` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/WbjWMNE) |
 | [Dust Delete](components/effects/dust-delete) | `SVG feTurbulence noise`, `SVG feDisplacementMap`, `feColorMatrix threshold`, `cloneNode + clip-path slices`, `requestAnimationFrame`, `FLIP list animation` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/Qwveyzb) |
 | [Liquid Metal](components/effects/liquid-metal) | `WebGL fragment shader`, `metaballs (one shared field)`, `blurred text as a height map`, `surface normals from the slope`, `fake environment reflection` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/emWqWYW) |
-| [Logo Marquee](components/effects/logo-marquee) | `@keyframes`, `mask-image`, `animation-play-state` | none |  |
+| [Logo Marquee](components/effects/logo-marquee) | `@keyframes`, `mask-image`, `animation-play-state` | none | [CodePen](https://codepen.io/thegeekwithme/pen/ZYKgKwo) |
 | [Particle Text](components/effects/particle-text) | `canvas fillText`, `getImageData`, `spring physics`, `requestAnimationFrame` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/ogWVdVv) |
 | [Tearable Cloth](components/effects/tearable-cloth) | `canvas 2D`, `Verlet integration`, `distance constraints`, `pointer events` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/pvPYBqa) |
 | [Text Behind](components/effects/text-behind) | `stacked layers`, `custom properties (--x, --y, --d)`, `translate + calc()`, `container query units`, `pointermove` | a few lines | [CodePen](https://codepen.io/thegeekwithme/pen/Eamqmxb) |

@@ -26,5 +26,6 @@
     "Each target is a real link with an aria-label"
   ],
   "support": "Popover API and @starting-style: Baseline 2024",
+  "codepen": "https://codepen.io/thegeekwithme/pen/RNVXVdP",
   "added": "2026-12-01"
 }

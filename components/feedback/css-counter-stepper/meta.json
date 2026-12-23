@@ -27,5 +27,6 @@
     "In a real flow steps are usually display-only; the click handler is for the demo"
   ],
   "support": "Widely available",
+  "codepen": "https://codepen.io/thegeekwithme/pen/azWeWXP",
   "added": "2026-12-01"
 }

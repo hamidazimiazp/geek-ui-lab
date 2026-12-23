@@ -2,6 +2,8 @@
 
 > چیدمان Bento با grid-template-areas
 
+**Live demo:** [open on CodePen](https://codepen.io/thegeekwithme/pen/yybmbZp)
+
 Dashboard bento layout from grid-template-areas, remapped in small containers.
 
 ## Key techniques

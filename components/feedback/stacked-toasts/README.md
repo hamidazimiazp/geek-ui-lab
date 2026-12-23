@@ -2,6 +2,8 @@
 
 > اعلان‌های روی هم که باز میشن
 
+**Live demo:** [open on CodePen](https://codepen.io/thegeekwithme/pen/JoNgNxz)
+
 Toast stack that fans out on hover, driven by one --i variable.
 
 ## Key techniques
